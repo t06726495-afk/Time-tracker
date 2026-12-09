@@ -1,9 +1,12 @@
 # HANDOFF
 
 ## Status (2026-12-09)
-- Research done; plan in PLAN.md, waiting for approval.
-- Brother channel analysis BLOCKED: link was a placeholder "[LINK]".
+- Research done. The plan in PLAN.md is still waiting for approval.
+- Brother channel analysis is BLOCKED: the link was a placeholder "[LINK]".
+- Re-edited the user's "Geno -> Mendoza" Short (v2) and sent it with a thumbnail. It KEEPS NFL broadcast footage, which the user chose knowing the claim risk.
+  Still unconfirmed: that the Geno clips are interceptions, and which game this Mendoza TD is from.
 
 ## Next
-1. Get the brother channel link and the chosen name.
-2. Script videos 1-5 for approval.
+1. Get the brother channel link and the chosen channel name.
+2. Get numbers on the v2 Short after 48h and log them in LESSONS.md.
+3. Script footage-free videos 1-5 for approval.
