@@ -17,3 +17,8 @@
 - The 7s Jets clip (0cd96af8) wasn't used: it's the same play as the 22s Jets clip.
 - Sound: only a whoosh on each cut (made here). Like/subscribe animation at about 75%.
 - Reusable build script pattern is in the scratchpad (tp5/build.sh). Save it to the repo once the template is approved.
+
+## 2026-12-10: Jeanty top plays v2 (sent)
+- Restyled to match the user's sports-ranking example: 3-line multi-color Anton title with emoji, slots 1-4 on the left with funny colored labels, no "VS" labels, no subtitles.
+- Broncos: switched to the live play (not the replay). That leaves 3 plays: #4 Jets, #3 Seahawks, #2 Broncos TD; #1 is "??? YOU TELL ME".
+- Anton font (OFL) downloaded to the scratchpad. Overlay script: tp6/ov.py.
