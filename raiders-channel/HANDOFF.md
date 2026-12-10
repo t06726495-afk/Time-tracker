@@ -10,3 +10,10 @@
 1. Get the brother channel link and the chosen channel name.
 2. Get numbers on the v2 Short after 48h and log them in LESSONS.md.
 3. Script footage-free videos 1-5 for approval.
+
+## 2026-12-10: Jeanty top plays Short (v1 sent)
+- Ranking format: 5 slots, #1 left as "???" so it becomes comment bait. Order: Jets, Seahawks, Broncos run, Broncos TD.
+- Subtitles were transcribed from the broadcast commentary; the name is spelled Jeanty.
+- The 7s Jets clip (0cd96af8) wasn't used: it's the same play as the 22s Jets clip.
+- Sound: only a whoosh on each cut (made here). Like/subscribe animation at about 75%.
+- Reusable build script pattern is in the scratchpad (tp5/build.sh). Save it to the repo once the template is approved.
