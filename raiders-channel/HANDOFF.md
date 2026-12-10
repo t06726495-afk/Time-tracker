@@ -22,3 +22,7 @@
 - Restyled to match the user's sports-ranking example: 3-line multi-color Anton title with emoji, slots 1-4 on the left with funny colored labels, no "VS" labels, no subtitles.
 - Broncos: switched to the live play (not the replay). That leaves 3 plays: #4 Jets, #3 Seahawks, #2 Broncos TD; #1 is "??? YOU TELL ME".
 - Anton font (OFL) downloaded to the scratchpad. Overlay script: tp6/ov.py.
+
+## 2026-12-10: Jeanty top plays v3 (sent)
+- All 4 plays: #5 Jets, #4 Seahawks, #3 Broncos run, #2 Broncos TD pass. #1 is left blank and never revealed; the video ends straight on the TD and loops back to the start, with a whoosh on the loop cut.
+- The user's Broncos file only has the run as a REPLAY (0-4.5s); the live run isn't in it. Ask for a recording of the live run if they want it swapped.
