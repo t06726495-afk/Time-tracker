@@ -26,3 +26,4 @@
 ## 2026-12-10: Jeanty top plays v3 (sent)
 - All 4 plays: #5 Jets, #4 Seahawks, #3 Broncos run, #2 Broncos TD pass. #1 is left blank and never revealed; the video ends straight on the TD and loops back to the start, with a whoosh on the loop cut.
 - The user's Broncos file only has the run as a REPLAY (0-4.5s); the live run isn't in it. Ask for a recording of the live run if they want it swapped.
+- v4 (2026-12-10): #3 is now the live Broncos run (the user's clip b414aa39, 3rd & 3, 3.3-16.2s). 42s total, loops back to the start.
