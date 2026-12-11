@@ -28,3 +28,8 @@
 - The user's Broncos file only has the run as a REPLAY (0-4.5s); the live run isn't in it. Ask for a recording of the live run if they want it swapped.
 - v4 (2026-12-10): #3 is now the live Broncos run (the user's clip b414aa39, 3rd & 3, 3.3-16.2s). 42s total, loops back to the start.
 - v5 (2026-12-10): ends right as Jeanty reaches the end zone; like/subscribe animation at the start of the last clip, sped to 2s. 39.6s total. Final candidate.
+
+## 2026-12-11: Bowers top plays v1 (sent)
+- Same ranking format, new colors (white/silver/cyan title, gold numbers). #5 Jets diving TD, #4 Chiefs TD, #3 Jaguars catch, #2 Broncos jump-ball TD, #1 blank, loops back to the start.
+- Commentary names Bowers on the Broncos, Chiefs and Jaguars plays. Jets catcher not confirmed by audio (looks like #89). The Broncos TD is from his rookie year, so the title avoids "this year".
+- The user is moving to a new channel (the old one got ~0 impressions). Keywords and bio are in CHANNEL.md.
