@@ -10,3 +10,6 @@
 - Claim and face in the first 2s. The biggest drop is at 0:05-0:12, so no recap there.
 - The middle builds. End on an arguable question that loops back to the start.
 - One sticker at ~75%. Reply to every comment in the first hour.
+
+## Log
+- 2026-12-11: First 2 Shorts (Mendoza Geno-edit, Jeanty top plays) both got ~0 views. Both were public, passed checks and had no claim shown. Both used NFL broadcast footage. The user plans a new channel. Open question: is the cause the footage (reused/unoriginal content) or the brand-new channel? Test: one footage-free Short.
