@@ -33,3 +33,4 @@
 - Same ranking format, new colors (white/silver/cyan title, gold numbers). #5 Jets diving TD, #4 Chiefs TD, #3 Jaguars catch, #2 Broncos jump-ball TD, #1 blank, loops back to the start.
 - Commentary names Bowers on the Broncos, Chiefs and Jaguars plays. Jets catcher not confirmed by audio (looks like #89). The Broncos TD is from his rookie year, so the title avoids "this year".
 - The user is moving to a new channel (the old one got ~0 impressions). Keywords and bio are in CHANNEL.md.
+- Bowers v2: ranking list moved BELOW the video (y 1380-1700) so it no longer covers the plays; sticker to its right. Use this layout from now on.

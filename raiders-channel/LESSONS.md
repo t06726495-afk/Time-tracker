@@ -13,3 +13,4 @@
 
 ## Log
 - 2026-12-11: First 2 Shorts (Mendoza Geno-edit, Jeanty top plays) both got ~0 views. Both were public, passed checks and had no claim shown. Both used NFL broadcast footage. The user plans a new channel. Open question: is the cause the footage (reused/unoriginal content) or the brand-new channel? Test: one footage-free Short.
+- 2026-12-11: The ranking list overlaid on the video hid the plays. Keep it in the space below the video.
