@@ -34,3 +34,9 @@
 - Commentary names Bowers on the Broncos, Chiefs and Jaguars plays. Jets catcher not confirmed by audio (looks like #89). The Broncos TD is from his rookie year, so the title avoids "this year".
 - The user is moving to a new channel (the old one got ~0 impressions). Keywords and bio are in CHANNEL.md.
 - Bowers v2: ranking list moved BELOW the video (y 1380-1700) so it no longer covers the plays; sticker to its right. Use this layout from now on.
+
+## 2026-12-12: Derek Carr edit (user's own edit, reformatted)
+- Converted from 1080x1440 with black bars to full 9:16: the video band is zoomed to 1240px tall and crops the sides, but Carr stays in frame in every shot checked. Blurred fill top and bottom.
+- Lyric captions in the soccer-edit style: lowercase italic, word-by-word build, "everywhere" big in red. Timed with whisper (medium) word timestamps.
+- The user's baked-in subscribe button got cropped off the left edge, so I re-added their like/subscribe animation at 14.0s for 2s, bottom-right.
+- Higher-quality export (CRF 16, keyframe every 1s, single pass) to cut down YouTube glitches.
