@@ -40,3 +40,9 @@
 - Lyric captions in the soccer-edit style: lowercase italic, word-by-word build, "everywhere" big in red. Timed with whisper (medium) word timestamps.
 - The user's baked-in subscribe button got cropped off the left edge, so I re-added their like/subscribe animation at 14.0s for 2s, bottom-right.
 - Higher-quality export (CRF 16, keyframe every 1s, single pass) to cut down YouTube glitches.
+
+## 2026-12-16: Josh Jacobs top runs v1 (sent)
+- Same ranking layout (list below the video). #5 Broncos TD, #4 Chiefs TD, #3 Seahawks long TD, #2 86-yd OT walk-off at Seattle (full 29s run), #1 blank, loops.
+- New colors: white/silver title, orange-red "RUNS", gold subline, white numbers. Exported in one pass at CRF 16 with a keyframe every second.
+- The user's clips had NO audio track, so the only sound is the whooshes. Offer a music bed if they want one.
+- Overlay script: tp8/ov.py (scratchpad).
