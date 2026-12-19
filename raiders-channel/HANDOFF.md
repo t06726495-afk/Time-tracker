@@ -56,3 +56,5 @@
 - Like/subscribe sticker at 15.35-17.10s (trimmed before its cursor-only tail), bottom-right.
 - Source limit: the clips are 592px tall, so the square is a ~1.9x upscale. Grain and sharpening hide some of it.
 - No on-screen end question (the aura format has none); the question is in the caption and pinned comment instead.
+- v2 (2026-12-19): like/subscribe sticker removed at the user's request. Added the handle tag "@daily_raiderzzz" in the reference's "HD" style: small white Inter Display Medium Italic with an RGB split, centred at 73% of the square's height. It appears on the drop (5.25s), fades out 6.15-6.45. For aura edits, use the handle tag instead of the sticker.
+
