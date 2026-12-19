@@ -66,3 +66,4 @@
 - Text: "POV / STEAL OF THE DRAFT" the whole time; "4TH ROUND. PICK 101." from 11.64s.
 - Left out: a second angle of the Alabama breakup, repeat angles of the Vandy and NC State plays, and compilation A ~0:22-0:26 (a phone notification is visible).
 - Renderer: scratchpad mc/render2.py. 60fps, CRF 16, 41 MB. No sticker.
+- v2 (2026-12-19): "POV / STEAL OF THE DRAFT" now shows only for the first 1.88s (first 2 clips), at the user's request. Fixed clip 3 (Alabama sideline close-up): it now starts at 39.40s; 39.00 was still on a wide shot.
