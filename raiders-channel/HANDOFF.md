@@ -58,3 +58,11 @@
 - No on-screen end question (the aura format has none); the question is in the caption and pinned comment instead.
 - v2 (2026-12-19): like/subscribe sticker removed at the user's request. Added the handle tag "@daily_raiderzzz" in the reference's "HD" style: small white Inter Display Medium Italic with an RGB split, centred at 73% of the square's height. It appears on the drop (5.25s), fades out 6.15-6.45. For aura edits, use the handle tag instead of the sticker.
 
+
+## 2026-12-19: Jermod McCoy "POV: steal of the draft" edit v1 (sent)
+- Facts checked: Raiders traded up for McCoy at No. 101 (Round 4) in the 2026 draft; he slid over knee concerns (Raiders.com, NFL.com, ABC7). He wore #3 at Tennessee (utsports.com roster).
+- Song: National Treasures (Drake), from the user's Instagram music-picker recording (scratchpad mc/song_full.wav). That recording loops at ~30.5s; usable 0.8-30s. Edit uses song 0.81-14.51 (13.7s), starting on "Out in the six, I'm a national treasure".
+- All Tennessee footage (user's 2 YouTube compilations). Intro 0-4.44s: 5 close-ups, cuts every ~0.93s, soft zoom-blur. Drop at 4.44s ("R.I.P. Kobe" line): flash/punch/shake + @daily_raiderzzz tag. Then Alabama leap, Vandy sideline dive, Oklahoma flip, shush, NC State hit, NC State punch-out, Florida breakup, helmet tap, Florida celebration. Zoom-blur and whip-pan transitions.
+- Text: "POV / STEAL OF THE DRAFT" the whole time; "4TH ROUND. PICK 101." from 11.64s.
+- Left out: a second angle of the Alabama breakup, repeat angles of the Vandy and NC State plays, and compilation A ~0:22-0:26 (a phone notification is visible).
+- Renderer: scratchpad mc/render2.py. 60fps, CRF 16, 41 MB. No sticker.
