@@ -47,7 +47,12 @@
 - The user's clips had NO audio track, so the only sound is the whooshes. Offer a music bed if they want one.
 - Overlay script: tp8/ov.py (scratchpad).
 
-## 2026-12-19: "Best TE in the league" edit (McBride -> Bowers), waiting on clips
-- Song: taken from the user's reference video (scratchpad bow/song.wav), 20s, ~96 BPM, beat drop at 5.27s.
-- Plan: McBride 0-5.27s (setup text "YOU'RE THE BEST TIGHT END IN THE LEAGUE"), hard cut on the drop to Bowers 5.27-20s, cuts on beats (bow/beats.txt), with flashes, zoom punches, shake, grade and speed ramps.
-- Need: 3-4 McBride clips and 12-15 Bowers clips, with audio and at full quality.
+## 2026-12-19: "Best TE in the league" aura edit v1 (McBride -> Bowers), sent
+- Song: Fancy (Iggy Azalea ft. Charli XCX), taken from the user's reference video (scratchpad bow/song.wav), 20s, ~96 BPM. Cuts sit on the onsets (librosa beat - 0.02s); the drop is at 5.25s.
+- Layout copies the reference: square 1080x1080 video centred on a black 9:16 frame (y 420-1500). Small red "POV" over white Anton "YOU'RE THE BEST TIGHT END IN THE LEAGUE" with an RGB split that pulses on the beat, shown 0-5.25s only.
+- McBride 0-5.25 (walk-up, helmet, end-zone catch vs Seahawks, celebration, McBRIDE 85 back). Drop: white flash, zoom punch and shake into Bowers: yell under the lights, nameplate, Chargers diving TD, Ravens, low angle, Falcons, Broncos (home), Chiefs leap, Denver sideline TD, run-out, BOWERS 89, helmet close-up. Loops back to the start.
+- No replays: every clip was scene-cut checked; one moment per game. Left out: the Chargers end-zone angle (42-46s), the Jaguars multi-angle play (0-23s), the Rams clip (a block, not a catch) and the 1:13-1:30 Chiefs footage.
+- Renderer: scratchpad te/render.py (OpenCV): sub-pixel zoom/pan, beat bumps, flashes, bloom, S-curve, split tone, radial chromatic aberration, vignette, grain. Exported at 60fps (the source is ~24fps film in a 60fps screen recording), CRF 16, 62 MB.
+- Like/subscribe sticker at 15.35-17.10s (trimmed before its cursor-only tail), bottom-right.
+- Source limit: the clips are 592px tall, so the square is a ~1.9x upscale. Grain and sharpening hide some of it.
+- No on-screen end question (the aura format has none); the question is in the caption and pinned comment instead.
