@@ -89,3 +89,9 @@
 - New in the renderer: impact "hits" (flash/punch/shake) in the middle of a clip, on the actual catch/contact frame, lined up with a song onset. Per-source crops: a square from the IG carousel band (y 720-1505, x 0-1030), and a 540px column from the fan video.
 - Shot boundaries checked with scdet. Every clip ends before the next angle/replay starts (e.g. Oklahoma replay at 55.84, Vandy at 31.49, NC State at 67.91).
 - Renderer: scratchpad mc3/render3.py. 60fps, CRF 16, 69 MB. Cover = tunnel photo of #28 with POV text (McCoy_steal_v3_cover.jpg).
+- v4 (2026-12-19), at the user's request: shorter, 15.6s (song 0.81-16.42, ends as the "charges like COVID" line finishes, so it loops back to the intro).
+  - Removed 3 Tennessee clips: the NC State punch-out, the Florida leap and the Florida celebration.
+  - Removed the Raiders tunnel still. The Broncos breakup now opens the Raiders section with the bigger flash.
+  - Removed the "4TH ROUND. PICK 101." end text; the user puts that in the description. Ends on a plain clip: #28 holding the INT ball while the crowd goes up.
+  - Order: intro close-ups -> Alabama drop -> Vandy INT -> Oklahoma flip -> NC State hit -> shush -> Broncos PBU -> #28 walk-off -> 49ers PBU -> Chargers INT -> celebration.
+  - Renderer: scratchpad mc3/render4.py. 52 MB. The tunnel cover is not in the video anymore, so it is for the Instagram cover upload only.
