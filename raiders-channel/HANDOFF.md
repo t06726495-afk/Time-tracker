@@ -46,3 +46,8 @@
 - New colors: white/silver title, orange-red "RUNS", gold subline, white numbers. Exported in one pass at CRF 16 with a keyframe every second.
 - The user's clips had NO audio track, so the only sound is the whooshes. Offer a music bed if they want one.
 - Overlay script: tp8/ov.py (scratchpad).
+
+## 2026-12-19: "Best TE in the league" edit (McBride -> Bowers), waiting on clips
+- Song: taken from the user's reference video (scratchpad bow/song.wav), 20s, ~96 BPM, beat drop at 5.27s.
+- Plan: McBride 0-5.27s (setup text "YOU'RE THE BEST TIGHT END IN THE LEAGUE"), hard cut on the drop to Bowers 5.27-20s, cuts on beats (bow/beats.txt), with flashes, zoom punches, shake, grade and speed ramps.
+- Need: 3-4 McBride clips and 12-15 Bowers clips, with audio and at full quality.
