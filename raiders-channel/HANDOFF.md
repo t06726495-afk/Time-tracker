@@ -67,3 +67,25 @@
 - Left out: a second angle of the Alabama breakup, repeat angles of the Vandy and NC State plays, and compilation A ~0:22-0:26 (a phone notification is visible).
 - Renderer: scratchpad mc/render2.py. 60fps, CRF 16, 41 MB. No sticker.
 - v2 (2026-12-19): "POV / STEAL OF THE DRAFT" now shows only for the first 1.88s (first 2 clips), at the user's request. Fixed clip 3 (Alabama sideline close-up): it now starts at 39.40s; 39.00 was still on a wide shot.
+
+## 2026-12-19: Jermod McCoy "steal of the draft" v3 (rebuilt, sent)
+- User feedback on v2: some coverage clips cut before he actually made the play. Wanted each play shown through the moment, celebrations shown celebrating, Tennessee first then Raiders, and better overall.
+- New Raiders clips from the user: Broncos end-zone breakup and 49ers sideline breakup (from McCoy's own IG carousel, broadcast footage), plus a fan video of his Chargers INT, with the celebration (raidersunitedkingdom). I zoomed in on the jersey to confirm the Broncos defender is #28.
+- Fact checked: his first NFL interception came Dec 13, 2026 vs the Chargers, a diving end-zone pick of Herbert (KLTV 12/14, Yahoo, Review-Journal, BVM Sports 12/17). His Raiders number is #28.
+- Song 0.81-21.52 (20.7s), ending at the end of the "They hate me so much" line so it loops.
+- Timeline (video seconds):
+  - 0-3.7: intro close-ups (standing, black uniform, Alabama sideline, Florida stare). The POV line runs 0-1.88s.
+  - 3.7-5.6: the ball in the air, then the drop lands as his hand reaches it vs Alabama (4.44). The @daily_raiderzzz tag shows on the drop.
+  - Then the Tennessee plays, each through the finish:
+    - Vandy diving INT, through the landing
+    - Oklahoma breakup + flip
+    - NC State hit, through the takedown
+    - NC State punch-out at 1.4x (the source is ~16fps slow-mo), until the ball is on the ground
+    - Florida leap at the sideline, running off
+    - Florida celebration close-up
+    - shush
+  - 13.98: Raiders. Tunnel photo of #28 with a big flash, Broncos end-zone breakup (zoomed 2x) until the ball is loose, #28 walking off past the Broncos sideline, 49ers sideline breakup (1.7x zoom), Chargers INT + flip, then the celebration with the ball while the crowd goes up.
+  - "4TH ROUND. PICK 101." from 19.09 (as he lands with the INT) to the end.
+- New in the renderer: impact "hits" (flash/punch/shake) in the middle of a clip, on the actual catch/contact frame, lined up with a song onset. Per-source crops: a square from the IG carousel band (y 720-1505, x 0-1030), and a 540px column from the fan video.
+- Shot boundaries checked with scdet. Every clip ends before the next angle/replay starts (e.g. Oklahoma replay at 55.84, Vandy at 31.49, NC State at 67.91).
+- Renderer: scratchpad mc3/render3.py. 60fps, CRF 16, 69 MB. Cover = tunnel photo of #28 with POV text (McCoy_steal_v3_cover.jpg).

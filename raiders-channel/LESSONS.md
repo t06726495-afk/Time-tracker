@@ -17,3 +17,5 @@
 - 2026-12-19: Aura edits: copy the reference layout (here a square video on black) rather than forcing full 9:16. With 592px sources, a square crop is a ~1.9x upscale, not ~3.2x, and looks sharper.
 - 2026-12-19: Compilation clips often repeat one play from 2-3 angles. Scene-cut check every range and keep one moment per game when the user says no replays.
 - 2026-12-19: Screen-recorded film is ~24fps inside a 60fps file. Export at 60fps to keep the cadence smooth; don't slow-mo it without interpolation (0.5x gives 12fps).
+- 2026-12-19: A coverage play isn't shown until the ball arrives. Find the contact frame (frame-accurate grabs every 0.07-0.1s), end the clip after the breakup or landing, and put the flash/punch ON that frame instead of on the cut. Cut-on-beat alone chopped plays off early in McCoy v2.
+- 2026-12-19: Wide broadcast shots (all-22 / end-zone camera) need ~1.7-2x zoom with tracking keyframes, or the players are specks on a phone.
