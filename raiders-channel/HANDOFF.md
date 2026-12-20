@@ -121,3 +121,4 @@
 - Lyric timings from faster-whisper (small model) word stamps on jj/ref.wav (saved in jj/words.txt).
 - Renderer: scratchpad jj/render_cool.py (= head.py + _trans.py + _helpers.py + tail.py). 60fps, CRF 16, 70 MB, -11.2 LUFS. Cover: Jeanty_to_Jacobs_cover.jpg, a split with Jeanty on top, Jacobs below, and "the cool kids" across the seam.
 - Known nit: the first caption word fades in over the first 3 frames.
+- v2 (2026-12-20), at the user's request: cut the first 0.30s. The reference audio has 0.00-0.31s of leftover sound from before the song, then silence until the drum + "Yeah" at ~0.40. Now video frame 18 on, audio from 0.37, so it opens on the drum hit and on a clean #2 helmet frame. 14.93s, 69 MB.
