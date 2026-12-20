@@ -19,3 +19,5 @@
 - 2026-12-19: Screen-recorded film is ~24fps inside a 60fps file. Export at 60fps to keep the cadence smooth; don't slow-mo it without interpolation (0.5x gives 12fps).
 - 2026-12-19: A coverage play isn't shown until the ball arrives. Find the contact frame (frame-accurate grabs every 0.07-0.1s), end the clip after the breakup or landing, and put the flash/punch ON that frame instead of on the cut. Cut-on-beat alone chopped plays off early in McCoy v2.
 - 2026-12-19: Wide broadcast shots (all-22 / end-zone camera) need ~1.7-2x zoom with tracking keyframes, or the players are specks on a phone.
+- 2026-12-20: Webm screen recordings at 1340x755 need an even crop (1340x754) for rgb24 piping, or the frame reshape fails. Check odd heights before rendering.
+- 2026-12-20: Nostalgia lyric edits ("then vs now"): put the switch to the legend on the chorus downbeat and end the cut after a full lyric line, so the loop restarts on the first line.

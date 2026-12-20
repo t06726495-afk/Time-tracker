@@ -95,3 +95,29 @@
   - Removed the "4TH ROUND. PICK 101." end text; the user puts that in the description. Ends on a plain clip: #28 holding the INT ball while the crowd goes up.
   - Order: intro close-ups -> Alabama drop -> Vandy INT -> Oklahoma flip -> NC State hit -> shush -> Broncos PBU -> #28 walk-off -> 49ers PBU -> Chargers INT -> celebration.
   - Renderer: scratchpad mc3/render4.py. 52 MB. The tunnel cover is not in the video anymore, so it is for the Instagram cover upload only.
+
+## 2026-12-20: Jeanty -> Jacobs "the cool kids" (v1, sent)
+- Reference from the user: an IG nostalgia edit set to "Cool Kids" by Echosmith (Kyren Williams, then Todd Gurley). The user's request: the same edit with Ashton Jeanty (#2, now) first, then Raiders-era Josh Jacobs (#28) from the chorus. Audio taken from the reference video, as with Bowers.
+- Song 0.07-15.30 of the reference audio (15.2s). It ends right after "they seem to fit in", so it loops back to "yeah they're invincible". The switch to Jacobs lands at 7.80, on the chorus ("I wish that I could be like the cool kids"), with a big white flash.
+- Copied from the reference:
+  - square video on black
+  - desaturated, contrasty, cool grade
+  - motion-blur cuts
+  - small lowercase italic lyric captions in the middle, built word by word. Key words in red: invincible, background, cool kids, fit in.
+  - a small @daily_raiderzzz tag at the bottom of the square for the whole video, like the reference's maker tag. There is no separate drop tag and no sticker.
+- Jeanty clips:
+  - Broncos close-up by the 8:44 clock (the hook)
+  - close angle of the 3rd-and-3 run behind his blockers. The wide angle of that run is NOT used.
+  - Seahawks run
+  - Jets run
+  - Jets celebration with #89
+  - Broncos TD run past the diving defender, then into the end zone
+- Jacobs clips:
+  - Seahawks OT walk-off, the close sideline shot (live)
+  - Chiefs broken tackle
+  - Broncos run past #31 into the end zone
+  - Seahawks long TD: the sideline run, then the close-up crossing the goal line and the "JACOBS 28" celebration (the end shot)
+- No replay of the same play from another angle.
+- Lyric timings from faster-whisper (small model) word stamps on jj/ref.wav (saved in jj/words.txt).
+- Renderer: scratchpad jj/render_cool.py (= head.py + _trans.py + _helpers.py + tail.py). 60fps, CRF 16, 70 MB, -11.2 LUFS. Cover: Jeanty_to_Jacobs_cover.jpg, a split with Jeanty on top, Jacobs below, and "the cool kids" across the seam.
+- Known nit: the first caption word fades in over the first 3 frames.
