@@ -122,3 +122,24 @@
 - Renderer: scratchpad jj/render_cool.py (= head.py + _trans.py + _helpers.py + tail.py). 60fps, CRF 16, 70 MB, -11.2 LUFS. Cover: Jeanty_to_Jacobs_cover.jpg, a split with Jeanty on top, Jacobs below, and "the cool kids" across the seam.
 - Known nit: the first caption word fades in over the first 3 frames.
 - v2 (2026-12-20), at the user's request: cut the first 0.30s. The reference audio has 0.00-0.31s of leftover sound from before the song, then silence until the drum + "Yeah" at ~0.40. Now video frame 18 on, audio from 0.37, so it opens on the drum hit and on a clean #2 helmet frame. 14.93s, 69 MB.
+
+## 2026-12-21: "Raiders young stars" narrated with Chatterbox (v1, sent)
+- The user sent their own 45s video: a stat card for Mendoza, Jeanty, Bowers and McCoy ("all 24 or younger"), then one clip each from the Dec 20, 2026 Broncos game, then "Who's the best of the four?". They asked for narration by a realistic 20-30-year-old fan voice, using open-source Chatterbox (no ElevenLabs).
+- Fact check (all Dec 20-21, 2026 sources: Las Vegas Sun, KLTV 12/21, Athlon, NBC Sports PFT, raiders.com recap, Silver and Black Pride). Broncos 31, Raiders 30. Mendoza: 224 passing yards, 2 TD, a 56-yard TD run, 70 rushing yards. Jeanty: 4 catches, 86 yards, TD (the shovel pass in the clip). Bowers: 9 catches, 110 yards. McCoy: 2 INTs off Bo Nix, both led to Raiders field goals (KLTV). Ages: Bowers born 12/13/2002 (24), Jeanty 12/2/2003 (23), Mendoza 10/1/2003 (23), McCoy 8/16/2005 (21).
+- Script and placement (video seconds):
+  - 0.15 "The Raiders' future is already here, and none of them are over twenty-four."
+  - 4.6 "Fernando Mendoza threw for two twenty-four and two scores. But watch this. Third and two, Broncos up four, and the rookie keeps it."
+  - 12.9 "Fifty-six yards, all the way to the house." The broadcast TD call (16.2) is left in the gap.
+  - 18.6 "Then Ashton Jeanty on the shovel pass. Four catches, eighty-six yards, and the touchdown."
+  - 25.65 "Brock Bowers? Nine catches, a hundred and ten yards. Linebackers can't run with him, and safeties can't bring him down."
+  - 35.85 "And the rookie corner, Jermod McCoy, picked off Bo Nix twice. Both turned into points." "picked off" lands on the INT.
+  - 42.75 "So who's the best of the four?" (matches the end text, loops)
+- Voice: the default Chatterbox voice reads as higher/feminine (F0 ~163 Hz). I used Kokoro's synthetic am_michael voice (an open voice pack, not a real person) as the reference clip and cloned it with Chatterbox: exaggeration 0.55-0.7, cfg_weight 0.45, seed 11 (seed 21 for the L1/L4/L5 retakes). F0 ~125 Hz. Every line was checked with whisper. Spell Jeanty "Jeen-tee" and write "Raiders future" with no apostrophe, or the model mumbles them.
+- Mix: the voice is EQ'd and compressed. The game commentary stays, sidechain-ducked about 15 dB under the voice (threshold 0.05, ratio 3), so the crowd and the calls come back between lines. -13.4 LUFS. The video stream is copied untouched. File: Raiders_young_stars_narrated.mp4.
+- Rebuilding the tools (the scratchpad is temporary):
+  - python3.13 venv; torch 2.6.0 + torchaudio from PyPI (download.pytorch.org is blocked)
+  - chatterbox-tts 0.1.7 --no-deps + its deps (skip gradio/pykakasi/spacy-pkuseg)
+  - setuptools<81 (perth watermarker needs pkg_resources)
+  - kokoro 0.9.4 + misaki 0.9.4 with --ignore-requires-python, spacy 3.8 + en_core_web_sm
+  - Hugging Face downloads work
+  - Speed: ~5x realtime on 4 CPU cores

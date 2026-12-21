@@ -22,3 +22,4 @@
 - 2026-12-20: Webm screen recordings at 1340x755 need an even crop (1340x754) for rgb24 piping, or the frame reshape fails. Check odd heights before rendering.
 - 2026-12-20: Nostalgia lyric edits ("then vs now"): put the switch to the legend on the chorus downbeat and end the cut after a full lyric line, so the loop restarts on the first line.
 - 2026-12-20: Audio ripped from a screen recording of a reel can start with a tail of the previous video. Check the first second's RMS for a silence gap and start just after it, on the first real hit.
+- 2026-12-21: AI narration over broadcast clips: write lines to fit each clip's length (~3 words/sec), leave gaps for the big broadcast calls, and sidechain-duck the game audio ~15 dB instead of muting it. Check every TTS line with whisper; names (Jeanty, Brock) often need respelling or a retake.
