@@ -143,3 +143,14 @@
   - kokoro 0.9.4 + misaki 0.9.4 with --ignore-requires-python, spacy 3.8 + en_core_web_sm
   - Hugging Face downloads work
   - Speed: ~5x realtime on 4 CPU cores
+- v2 (2026-12-21), user feedback: Jeanty is pronounced "gen-tee", the opening should be more baity, and the Kokoro-cloned voice sounded too AI.
+  - Switched to Chatterbox's own built-in voice: no reference clip, exaggeration 0.5-0.55, cfg 0.45. Read calmly it is male (F0 ~125-140 Hz). My first test read it hyped at 163 Hz and I wrongly called it feminine. The Turbo model's built-in voice IS female (~209 Hz); don't use it for this.
+  - New opener: "The Raiders have the best young core in the NFL. Prove me wrong in the comments." Jeanty is written "Jen-tee" (whisper hears "Genti").
+  - Chosen takes: lines2 L1_s17, L2_s17, L3b_s5, L4_s17, L5_s5, L6_s5, L7_s5.
+  - New timing, cued to the plays:
+    - "touchdown" lands as Jeanty reaches the end zone (24.4)
+    - Bowers starts at 27.4, so the broadcast line "one of the best tight ends in football, without a doubt" plays in the gap
+    - "picked off" lands on the INT (38.8)
+    - the broadcast's "one man to beat" and the TD call ("miracle") play in the gaps
+  - Lighter compression and a faint room echo, so the voice sounds less studio-dry. -14.2 LUFS. File: Raiders_young_stars_narrated_v2.mp4.
+  - The most realistic option left: clone a 15-30s clip of the user's own voice (or a friend's, with their OK).
