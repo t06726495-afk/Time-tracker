@@ -154,3 +154,17 @@
     - the broadcast's "one man to beat" and the TD call ("miracle") play in the gaps
   - Lighter compression and a faint room echo, so the voice sounds less studio-dry. -14.2 LUFS. File: Raiders_young_stars_narrated_v2.mp4.
   - The most realistic option left: clone a 15-30s clip of the user's own voice (or a friend's, with their OK).
+
+## 2026-12-22: "Mark my words" Super Bowl prediction (v1, sent)
+- The user picked the "save this / prediction" format and asked for: "Mark my words, the Raiders are winning a Super Bowl with this core", then explain how good they are, like the young-stars narration.
+- Built on the user's young-stars video, restyled so it isn't a straight repost:
+  - The old top text is blacked out and replaced with the user's white-box style: "Mark my words 🏆 / Raiders win a Super Bowl / with this core", plus a small gray "DEC 2026 PREDICTION" tag (the receipt).
+  - Word-by-word narration captions in the empty bottom space (y 1620): uppercase Inter ExtraBold, the active word in yellow. Name pairs stay together; captions are capped at 940px wide.
+  - From 42.3s it cuts back to the four-player card (held) for the closer, so it ends on the card and loops to the card.
+  - The stat cards are kept from the user's video.
+- Narration (Chatterbox built-in voice):
+  - opener N1 (lines3/N1_s17): "Mark my words. The Raiders are winning a Super Bowl with this core."
+  - the explanation lines from narration v2: L2_s17, L3b_s5, L4_s17, L5_s5, L6_s5, at the same times (keeps "touchdown" and "picked off" on the plays)
+  - closer: N7a_s29 "And none of them are over twenty-four." at 42.35, then N7b_s5 "Screenshot this. When they lift that trophy, I want my flowers. Tell me I'm wrong." at 45.0
+- Game audio ducked as before and faded out at the cut to the card, so the closer is voice only. 49.6s, -14.1 LUFS, 30 MB.
+- Renderer: scratchpad sb/render_sb.py (words.json comes from sb/words.py: whisper word stamps with name spelling fixes). File: Raiders_SuperBowl_prediction.mp4.
