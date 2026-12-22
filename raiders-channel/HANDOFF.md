@@ -200,3 +200,11 @@
 - Rebuild (mascots/, with SRC set): mkplan.py (timeline, captions, audio mix) -> timing.py -> mkspec.py -> lips.py -> shoot.js in 4 parts -> host.py "video k/4" in 4 parts -> concat + loudnorm.
 - Voice takes (Chatterbox built-in): N1_s17, H2_s17, H3_s17, G_s29, H4d_s17, H5_s29, B2_s5 (cut to start at "Jermod"), H7_s17, H8_s29, H9_s17.
 - Known: Bones' tallest spike clips at the top of his frame when he bounces. Fix the viewBox in chars.js if he gets used.
+
+### v2 of the Regular Guy host video: new hook (sent 2026-12-22)
+- User: "Needs a much better and snappy hook". v1 took 3.7s to finish the claim and 7.35s to reach the first play.
+- New hook: "The 5-9 Raiders are winning a Super Bowl. Don't laugh. Nobody on this list is over twenty-four." Claim done by ~2.2s, first play at 4.68s. Total 41.5s, -14.4 LUFS. Files: Raiders_host_v2.mp4, Raiders_host_cover_v2.jpg.
+- Visuals: the stat sheet is still frame 1 (punch-in), the guy is big and centered, "5-9" slams at 0.20, the trophy + "SUPER BOWL" at 1.46, face punch-in on "DON'T LAUGH" at 2.28, ages fire 0.17s apart from 3.08. Thump on the first two slams, whoosh at the start and on cuts.
+- "Mark my words" is no longer spoken. The headline on the first and last screens is now "The 5-9 Raiders will win a Super Bowl with this core".
+- 5-9 checked: 5-8 on the game's scoreboard plus the 31-30 loss on Dec 20 (recaps say 5-9). ONLY TRUE UNTIL THE NEXT GAME (vs Titans). Re-check before reusing.
+- Everything after the hook is v1, moved up 2.67s. Hook takes, trims and hit times are in mascots/hook.json; big close-up frames come from shoot.js at 900px into fr_big/.

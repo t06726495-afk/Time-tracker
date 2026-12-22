@@ -3,7 +3,7 @@ import json, sys, re, difflib, subprocess, numpy as np
 from misaki import en
 FPS = 30
 spec = json.load(open(sys.argv[1])); g2p = en.G2P(trf=False, british=False, fallback=None)
-LEX = {'ashton': 'æʃtən', 'jeanty': 'dʒɛnti', 'jermod': 'dʒɜɹmɑd', 'mccoy': 'məkOY', 'nix': 'nɪks', 'mendoza': 'mɛndOzə', 'bowers': 'bWəɹz', 'crosby': 'kɹɔzbi', 'fernando': 'fəɹnændO', 'mccaffrey': 'məkæfɹi', 'afc': 'AɛfsI', '9': 'nIn', '10': 'tɛn', '24': 'twɛntifɔɹ', '110': 'əhʌndɹədəntɛn', '56-yard': 'fɪftisɪksjɑɹd'}
+LEX = {'ashton': 'æʃtən', 'jeanty': 'dʒɛnti', 'jermod': 'dʒɜɹmɑd', 'mccoy': 'məkOY', 'nix': 'nɪks', 'mendoza': 'mɛndOzə', 'bowers': 'bWəɹz', 'crosby': 'kɹɔzbi', 'fernando': 'fəɹnændO', 'mccaffrey': 'məkæfɹi', 'afc': 'AɛfsI', '9': 'nIn', '10': 'tɛn', '24': 'twɛntifɔɹ', '110': 'əhʌndɹədəntɛn', '5-9': 'fIvəndnIn', '56-yard': 'fɪftisɪksjɑɹd'}
 def phon(w):
     k = re.sub(r"[^a-z0-9'-]", '', w.lower())
     if k in LEX: return LEX[k]
@@ -65,7 +65,7 @@ for a0, a1 in spec.get('look', []): look[(t >= a0) & (t < a1)] = 1      # watchi
 for a0, a1 in spec.get('frown', []): frown[(t >= a0) & (t < a1)] = 1
 look = spring(look, 2.6, .8); frown = spring(frown, 3, .7)
 arm = spring(arm, 2.4, .62); hs = spring(hit, 4, .5); e2 = smooth(env, .06)
-blink = np.zeros(n); tb = rng.uniform(.5, 1.2)
+blink = np.zeros(n); tb = max(rng.uniform(.5, 1.2), spec.get('blink0', 0))
 while tb < n / FPS:
     blink = np.maximum(blink, np.clip(1.25 - np.abs(t - tb) / .062, 0, 1)); tb += rng.uniform(1.6, 3.4)
 out = []

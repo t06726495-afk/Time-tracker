@@ -30,3 +30,5 @@
 - 2026-12-22: Spoken stats must match the stat sheet on screen (sheet: Jeanty 125 total; 86 is receiving only). If they differ, say the sheet's number or name the stat.
 - 2026-12-22: Cartoon hand with one finger up: draw the three curled fingers and the thumb, or it can be read as a middle finger.
 - 2026-12-22: ffmpeg "apad,atrim" into amix can run forever. Use apad=whole_dur=N plus -t N. In shell wait loops, pgrep -f matches its own command line.
+- 2026-12-22: Hook standard: the full claim in about 2 seconds, a visual change every ~1 second, first play before 5 seconds. A contradiction (5-9 record vs "winning a Super Bowl") beats a plain claim like "Mark my words".
+- 2026-12-22: Set HF_HUB_OFFLINE=1 for Chatterbox once the model is cached; the online check can hang. Don't pipe a script that still has to write files into `head`.

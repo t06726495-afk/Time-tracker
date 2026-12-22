@@ -27,6 +27,12 @@ CARD_Y = 335
 HEAD = np.zeros((230, W, 4), np.uint8); y = 0
 for t, s, e in (('Mark my words', 60, '🏆'), ('Raiders win a Super Bowl with this core', 44, None)):
     p = pill(t, s, emoji=e); x = (W - p.shape[1]) // 2; r = HEAD[y:y + p.shape[0], x:x + p.shape[1]]; a = p[..., 3:] / 255.; r[..., :3] = r[..., :3] * (1 - a) + p[..., :3] * a; r[..., 3] = np.maximum(r[..., 3], p[..., 3]); y += p.shape[0] - 4
+def head2(rows):
+    o = np.zeros((230, W, 4), np.uint8); y = 0
+    for t, s, e in rows:
+        p = pill(t, s, emoji=e); x = (W - p.shape[1]) // 2; r = o[y:y + p.shape[0], x:x + p.shape[1]]; a = p[..., 3:] / 255.; r[..., :3] = r[..., :3] * (1 - a) + p[..., :3] * a; r[..., 3] = np.maximum(r[..., 3], p[..., 3]); y += p.shape[0] - 4
+    return o
+HOOKHEAD = head2((('The 5-9 Raiders will win', 58, None), ('a Super Bowl with this core', 58, '🏆')))
 SMALL = pill('Raiders win a Super Bowl with this core', 42, emoji='🏆')
 AGE = {i: pill(f'AGE {a}', 40, (0, 0, 0), (255, 216, 77), (20, 6), 14) for i, a in enumerate(P['ages'])}
 NEED = [pill(t, 62, (255, 255, 255), (20, 22, 27), (34, 16), 22) for t in P['needs']]
@@ -37,16 +43,30 @@ POPS = [(a, b, pill(t, 46, (0, 0, 0), (255, 216, 77), (26, 12), 18)) for a, b, t
 STAT = {i: grab(t)[1345:1505].copy() for i, t in P['stat_t'].items()}
 # ---- character
 K = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))
-def sticker(f):
-    im = cv2.cvtColor(cv2.imread(f, cv2.IMREAD_UNCHANGED), cv2.COLOR_BGRA2RGBA); p = 12; im = cv2.copyMakeBorder(im, p, 0, p, p, cv2.BORDER_CONSTANT)
-    a = im[..., 3].astype(np.float32) / 255; o = cv2.GaussianBlur(cv2.dilate(im[..., 3], K), (0, 0), .9).astype(np.float32) / 255; A = np.maximum(a, o)
-    rgb = im[..., :3] * a[..., None] + np.array([232, 236, 242], np.float32) * (1 - a[..., None]); fade = np.clip((im.shape[0] - np.arange(im.shape[0])) / 70, 0, 1)[:, None]
+def sticker(f, big=1.0):
+    im = cv2.cvtColor(cv2.imread(f, cv2.IMREAD_UNCHANGED), cv2.COLOR_BGRA2RGBA); p = int(12 * big); im = cv2.copyMakeBorder(im, p, 0, p, p, cv2.BORDER_CONSTANT)
+    a = im[..., 3].astype(np.float32) / 255; o = cv2.GaussianBlur(cv2.dilate(im[..., 3], K if big == 1 else cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(15 * big) | 1,) * 2)), (0, 0), .9).astype(np.float32) / 255; A = np.maximum(a, o)
+    rgb = im[..., :3] * a[..., None] + np.array([232, 236, 242], np.float32) * (1 - a[..., None]); fade = np.clip((im.shape[0] - np.arange(im.shape[0])) / (70 * big), 0, 1)[:, None]
     return np.dstack([rgb, A * fade * 255]).clip(0, 255).astype(np.uint8)
 files = sorted(glob.glob('fr_host/*.png')); last = (-1, None)
 def char(i):
     global last
     if last[0] != i: last = (i, sticker(files[min(i, len(files) - 1)]))
     return last[1]
+HK = P.get('hook'); BF = sorted(glob.glob('fr_big/*.png')) if HK else []; blast = (-1, None); BIGK = 900 / 560
+def bigchar(i):
+    global blast
+    if blast[0] != i: blast = (i, sticker(BF[min(i, len(BF) - 1)], BIGK))
+    return blast[1]
+def slam_text(txt, sz, col, rot=0, emoji=False, stroke=16):
+    f = F('ExtraBold', sz)
+    while f.getlength(txt) > 990: sz -= 4; f = F('ExtraBold', sz)
+    a, b = f.getmetrics(); eh = 250 if emoji else 0; im = Image.new('RGBA', (int(f.getlength(txt)) + 90, a + b + 60 + eh)); d = ImageDraw.Draw(im)
+    if emoji:
+        e = Image.new('RGBA', (136, 128)); ImageDraw.Draw(e).text((0, 0), P['trophy'], font=ImageFont.truetype(P['emoji'], 109), embedded_color=True); e = e.resize((276, 260), Image.LANCZOS); im.alpha_composite(e, ((im.width - 276) // 2, 6))
+    d.text((45, 24 + eh), txt, font=f, fill=col, stroke_width=stroke, stroke_fill='black'); return np.array(im.rotate(rot, Image.BICUBIC, expand=True))
+SLAM = [(HK['num'], slam_text('5-9', 440, (255, 66, 60), 5)), (HK['bowl'], slam_text('SUPER BOWL', 210, (255, 216, 77), 0, True)), (HK['laugh'], slam_text("DON'T LAUGH", 190, (255, 255, 255), -4))] if HK else []
+def mix(a, b, u): return a + (b - a) * ease(u)
 # ---- captions: chunks are hand-split in the plan with "|"
 WD = json.load(open('host_track.json'))['words']; chunks = []; k = 0
 for L in P['lines']:
@@ -95,9 +115,16 @@ for i in range(f0, f1):
             on = [j for j, a in enumerate(S['ages']) if T >= a]
             if on and T < S['ages'][-1] + .75:
                 f = np.full(len(CARD), .38, np.float32); r = ROW[on[-1]]; f[r[0]:r[1]] = 1.0; c = (c * f[:, None, None]).astype(np.uint8)
+        hk = HK if si == 0 else None
+        if hk:
+            on = [q for q in SLAM if T >= q[0]] if T < hk['list'] else []
+            if on: c = (c * (1 - .80 * min(1, (T - SLAM[0][0]) / .06))).astype(np.uint8)
+            if T < .28: z = 1 + .16 * (1 - ease(T / .28)); c = cv2.warpAffine(c, np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * len(c) / 2]]), (W, len(c)), flags=cv2.INTER_CUBIC)
         nd = S.get('needs'); dim = ease((T - nd[0] + .25) / .25) * (1 - ease((T - S['clear']) / .25)) if nd else 0
         if dim > 0: c = (c * (1 - .91 * dim)).astype(np.uint8)
-        fr[CARD_Y:CARD_Y + len(c)] = c; over(fr, HEAD, 0, 118)
+        fr[CARD_Y:CARD_Y + len(c)] = c; over(fr, HOOKHEAD if HK else HEAD, 0, 118)
+        if hk and on:
+            t0, im = on[-1]; u = min(1, (T - t0) / .12); p = scaled(im, 1.75 - .75 * u ** 2 + .035 * max(0, T - t0 - .12)); over(fr, p, W // 2 - p.shape[1] // 2, CARD_Y + 397 - p.shape[0] // 2, min(1, .25 + u))
         for j, a in enumerate(S.get('ages', [])):
             if T >= a: p = scaled(AGE[j], max(.05, back((T - a) / .22))); over(fr, p, 955 - p.shape[1] // 2, CARD_Y + ROW[j][0] + 138 - p.shape[0] // 2)
         if dim > 0:
@@ -113,9 +140,22 @@ for i in range(f0, f1):
     # section change: quick flash + settle
     if si and dt < .10: fr = cv2.addWeighted(fr, 1, np.full_like(fr, 255), .30 * (1 - dt / .10), 0)
     if si and SEC[si - 1]['kind'] != S['kind']: CY = int(round((1125 if CY == 1085 else 1085) + (CY - (1125 if CY == 1085 else 1085)) * ease(dt / .25)))
-    over(fr, char(i // 2), 14, CY)
+    if HK and T < HK['list'] + .20:
+        z = 1.22 if T < HK['laugh'] else 1.62; z = mix(1.34, 1.22, T / .3) if T < .3 else z
+        if HK['laugh'] <= T < HK['laugh'] + .12: z = mix(1.22, 1.62, (T - HK['laugh']) / .12)
+        bw = 584; x = 540 - bw * z / 2; y = CY + 6
+        if T >= HK['list']: u = (T - HK['list']) / .20; z = mix(1.62, 1.0, u); x = mix(540 - bw * 1.62 / 2, 14, u); y = mix(CY + 6, CY, u)
+        b = bigchar(i // 2); over(fr, scaled(b, z * bw / b.shape[1]), int(x), int(y))
+    else: over(fr, char(i // 2), 14, CY)
     for ci, c in enumerate(chunks):
+        if HK and T < HK['list'] - .02: break
         e = min(chunks[ci + 1][0]['s'] if ci + 1 < len(chunks) else END, c[-1]['e'] + .5)
         if c[0]['s'] <= T + .02 < e or (ci == 0 and T < c[0]['s']): over(fr, cap(ci, max([q for q, w in enumerate(c) if w['s'] <= T + .02] or [0])), 600, CY + 90)
+    if HK and T < HK['list']:                    # hit: flash + shake on every slam
+        for t0, _ in SLAM:
+            q = T - t0
+            if 0.05 <= q < .30:
+                a = 16 * (1 - (q - .05) / .25); fr = cv2.warpAffine(fr, np.float32([[1, 0, a * np.sin(q * 95)], [0, 1, a * np.cos(q * 80)]]), (W, H))
+                if q < .12: fr = cv2.addWeighted(fr, 1, np.full_like(fr, 255), .22 * (1 - (q - .05) / .07), 0)
     enc.stdin.write(fr.tobytes())
 enc.stdin.close(); enc.wait(); print(sys.argv[4], f1 - f0)
