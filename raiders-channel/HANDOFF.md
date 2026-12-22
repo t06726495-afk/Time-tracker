@@ -168,3 +168,20 @@
   - closer: N7a_s29 "And none of them are over twenty-four." at 42.35, then N7b_s5 "Screenshot this. When they lift that trophy, I want my flowers. Tell me I'm wrong." at 45.0
 - Game audio ducked as before and faded out at the cut to the card, so the closer is voice only. 49.6s, -14.1 LUFS, 30 MB.
 - Renderer: scratchpad sb/render_sb.py (words.json comes from sb/words.py: whisper word stamps with name spelling fixes). File: Raiders_SuperBowl_prediction.mp4.
+
+## 2026-12-22: Talking mascots, 3 options (sent, waiting for the user's pick)
+- Why: the user liked a face-cam creator reel (a person talking over the stat card, giving opinions, comparisons and team needs). They asked if an animated mascot in the corner would be weird, then asked for "a few different animated people": a Raiders-style mascot, a normal guy, and one of my choice.
+- All three are original drawings. No team logo, shield, helmet, eyepatch or crossed swords. Keep it that way: this is a fan page.
+  1. The Captain: old pirate captain, football pin on the hat, raises a hook. Voice: Chatterbox built-in, pitched to 0.88, bass boost.
+  2. The Regular Guy: curly hair, stubble, black hoodie, points a finger. Voice: Chatterbox built-in, no pitch change.
+  3. Bones: skeleton superfan, spiked shoulder pads, #1 foam finger. Voice: pitched to 0.94 with a short hollow echo.
+- Sample: Mascot_options.mp4 (14.0s, 1080x1920, 60fps, ~-15.6 LUFS). Lineup picture: mascots/lineup.png.
+- Layout: header y 172, footage y 345-1155, character bottom-left under the footage, captions to its right. Everything sits higher than in the prediction video so the app's username and caption don't cover it.
+- Rebuild (code in mascots/):
+  1. timing.py: whisper word times. Run with the system python3.
+  2. A spec json per line: wav, words, timing, hits (punch words), arm (raise times), seed, out.
+  3. lips.py: words -> phonemes (misaki) -> mouth shapes, plus blinks, brows and head motion at 30fps. Run in the Chatterbox venv. Add new player names to LEX.
+  4. shoot.js: renders transparent PNG frames with Playwright. page.html needs Anton.ttf next to it (foam finger text).
+  5. SRC=<video> compose.py: footage + character + captions. Expects frames in fr_<name>/ and <name>_track.json.
+- Facts in the lines were already checked for the earlier videos (McCoy 4th-round pick, 2 INTs off Bo Nix). "Three-down weapon" and the Super Bowl call are opinion.
+- Next: the user picks one (or asks for changes), then build the full take in the reference style. The script was already sent in chat.

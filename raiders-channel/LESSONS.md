@@ -24,3 +24,6 @@
 - 2026-12-20: Audio ripped from a screen recording of a reel can start with a tail of the previous video. Check the first second's RMS for a silence gap and start just after it, on the first real hit.
 - 2026-12-21: AI narration over broadcast clips: write lines to fit each clip's length (~3 words/sec), leave gaps for the big broadcast calls, and sidechain-duck the game audio ~15 dB instead of muting it. Check every TTS line with whisper; names (Jeanty, Brock) often need respelling or a retake.
 - 2026-12-21: Cloning a TTS voice (e.g. Kokoro) as the reference makes Chatterbox sound more AI, not less. Use its built-in voice or a real recording from someone who consents. Judge a voice's gender from a calm read, not a hyped line (excitement raises F0 by 30+ Hz).
+- 2026-12-22: "This is kinda what I was looking for" was a face-cam opinion take. The user wants personality (comparisons, team needs, hot takes), not stats read over highlights.
+- 2026-12-22: Talking characters: drive the mouth from phonemes at whisper word times, scaled by loudness. Loudness alone looks like flapping. Hold "m/b/p" closed and lead the audio by ~30 ms.
+- 2026-12-22: Keep faces and captions above y ~1650. Shorts, Reels and TikTok cover the bottom with the username and caption.
