@@ -185,3 +185,18 @@
   5. SRC=<video> compose.py: footage + character + captions. Expects frames in fr_<name>/ and <name>_track.json.
 - Facts in the lines were already checked for the earlier videos (McCoy 4th-round pick, 2 INTs off Bo Nix). "Three-down weapon" and the Super Bowl call are opinion.
 - Next: the user picks one (or asks for changes), then build the full take in the reference style. The script was already sent in chat.
+
+## 2026-12-22: Regular Guy host video v1 (sent)
+- The user picked the Regular Guy: "Use the regular guy but still start with the stat sheets". File: Raiders_host_v1.mp4 (44.2s, 1080x1920, 60fps, -14.2 LUFS, 36 MB) plus Raiders_host_cover.jpg.
+- Structure:
+  - 0-7.35: opens on the user's four-player stat sheet, guy underneath. "AGE 23/23/24/21" tags pop in on "not one of them is over twenty-four".
+  - 7.35: Bowers. 14.25: Jeanty. 20.65: Mendoza. 30.45: McCoy. Each player's stat row is pinned above his clip. Tracking zoom ~1.4x so the players aren't specks.
+  - 37.75-44.2: back to the stat sheet. "WHAT'S MISSING: a true WR1 / fix the O-line / fix the D-line", then "Tell me I'm wrong", which loops into "Mark my words".
+- "Fourth-round pick" lands on the frame of McCoy's INT. The guy goes quiet and looks up at the play for the broadcast calls. The @daily_raiderzzz tag shows on "Follow".
+- Facts checked 2026-12-22:
+  - Jeanty vs Broncos: 125 scrimmage yds (39 rush + 86 rec), 1 TD (CBS, NBC, Yahoo). Matches the stat sheet.
+  - Jeanty 688 receiving yds leads all RBs; McCaffrey second with 663 (Yahoo, StatMuse; 550 before Week 15 + 113 vs the Chargers). TRUE THROUGH WEEK 15 ONLY. Re-check before reusing.
+  - "Best tight end", "three-down weapon" and the Super Bowl call are opinion.
+- Rebuild (mascots/, with SRC set): mkplan.py (timeline, captions, audio mix) -> timing.py -> mkspec.py -> lips.py -> shoot.js in 4 parts -> host.py "video k/4" in 4 parts -> concat + loudnorm.
+- Voice takes (Chatterbox built-in): N1_s17, H2_s17, H3_s17, G_s29, H4d_s17, H5_s29, B2_s5 (cut to start at "Jermod"), H7_s17, H8_s29, H9_s17.
+- Known: Bones' tallest spike clips at the top of his frame when he bounces. Fix the viewBox in chars.js if he gets used.

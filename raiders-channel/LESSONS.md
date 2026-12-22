@@ -27,3 +27,6 @@
 - 2026-12-22: "This is kinda what I was looking for" was a face-cam opinion take. The user wants personality (comparisons, team needs, hot takes), not stats read over highlights.
 - 2026-12-22: Talking characters: drive the mouth from phonemes at whisper word times, scaled by loudness. Loudness alone looks like flapping. Hold "m/b/p" closed and lead the audio by ~30 ms.
 - 2026-12-22: Keep faces and captions above y ~1650. Shorts, Reels and TikTok cover the bottom with the username and caption.
+- 2026-12-22: Spoken stats must match the stat sheet on screen (sheet: Jeanty 125 total; 86 is receiving only). If they differ, say the sheet's number or name the stat.
+- 2026-12-22: Cartoon hand with one finger up: draw the three curled fingers and the thumb, or it can be read as a middle finger.
+- 2026-12-22: ffmpeg "apad,atrim" into amix can run forever. Use apad=whole_dur=N plus -t N. In shell wait loops, pgrep -f matches its own command line.
