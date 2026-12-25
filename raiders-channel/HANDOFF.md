@@ -222,3 +222,8 @@
 - Facts (Dec 20 game, Broncos 31-30): Mendoza 17/24, 224 yds, 2 TD, 1 INT, 70 rush yds and the 56-yd TD. Nix 30/42, 326 yds, 3 TD, 2 INT. Nix had the bigger passing day, so the take is framed as opinion and the video concedes the pick and the loss. No Nix numbers on screen. Both QBs listed healthy on Dec 25.
 - Rebuild (mascots/, SRC set): takes in ../cb/lines6 -> timing.py tm.json -> nixplan.py 67 67 17 29 -> lips.py nix_spec.json -> shoot.js at 560 (fr_nix) and 900 (fr_nixbig) -> nix.py "video k/4" x4 -> concat + loudnorm.
 - Next: compare its retention with host v2 after 48h.
+
+### v2 of Mendoza > Bo Nix (sent 2026-12-25)
+- User: too much quiet time while Mendoza runs; wanted lines like "look at him break tackles, there aren't many QBs that can do that". File: Mendoza_vs_Nix_v2.mp4 (18.8s, -14.3 LUFS). Same cover.
+- Added: 5.22 "Look at him break tackles." (as the first defender dives), 6.86 "There aren't many quarterbacks that can do that.", 10.18 "And he's still on his feet!" (the stumble). The Nix question moved to 11.62. He is quiet only for the broadcast's "one man to beat" (~9-10s) and the TD call (~14-15.5s). Longest gap is 1.5s; it was 5.5s in v1.
+- Takes, in order: nixplan.py M1_s67 M2_s67 R2c_s17 R3_s17 R4_s17 M3_s17 M4_s29. R2c is exaggeration .45, R3 .6, R4 .7, all seed 17.

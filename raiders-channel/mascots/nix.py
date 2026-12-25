@@ -55,7 +55,7 @@ assert k == len(WD), (k, len(WD))
 cache = {}
 def cap(ci, act):
     if (ci, act) in cache: return cache[ci, act]
-    c = chunks[ci]; BW = 395; im = Image.new('RGBA', (BW + 24, 420)); d = ImageDraw.Draw(im); tx = [w['w'].upper().strip('.,') for w in c]; size = 80
+    c = chunks[ci]; BW = 395; im = Image.new('RGBA', (BW + 24, 420)); d = ImageDraw.Draw(im); tx = [w['w'].upper().strip('.,').replace('QBS', 'QBs') for w in c]; size = 80
     while max(F('ExtraBold', size).getlength(t) for t in tx) > BW: size -= 2
     f = F('ExtraBold', size); lines = [[]]
     for q, t in enumerate(tx):

@@ -36,3 +36,5 @@
 - 2026-12-25: Rage bait that Raiders fans still like: aim it at a rival, let the play make the case, and admit the obvious comeback ourselves ("he threw the pick, you won, and?"). Don't hide it or fake a stat.
 - 2026-12-25: Check the installed skills (short-form-video-script, hook-writer, contrarian-and-opinion, capcut) before writing a script. Skip their publishing steps: no connectors.
 - 2026-12-25: Listen for homophones when picking takes: one take said "he won" instead of "you won". Whisper on the raw take catches it.
+- 2026-12-25: The host should react through the whole play, not just watch it. Keep his silent gaps under ~1.5s, tie each line to what is happening on that frame, and only go quiet for the one or two biggest announcer calls.
+- 2026-12-25: Short excited lines at Chatterbox exaggeration .7 jump to ~215 Hz and sound like a different person. Use ~.45 for short lines and compare the pitch with his other takes (~120-165 Hz).
