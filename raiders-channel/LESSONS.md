@@ -38,3 +38,5 @@
 - 2026-12-25: Listen for homophones when picking takes: one take said "he won" instead of "you won". Whisper on the raw take catches it.
 - 2026-12-25: The host should react through the whole play, not just watch it. Keep his silent gaps under ~1.5s, tie each line to what is happening on that frame, and only go quiet for the one or two biggest announcer calls.
 - 2026-12-25: Short excited lines at Chatterbox exaggeration .7 jump to ~215 Hz and sound like a different person. Use ~.45 for short lines and compare the pitch with his other takes (~120-165 Hz).
+- 2026-12-25: The user prefers an ending that states the take plainly ("the Raiders have the better QB") over a sarcastic one ("And?"). Put the question in the pinned comment instead.
+- 2026-12-25: Don't end on a frozen frame. Slow down the last bit of live footage with minterpolate instead.

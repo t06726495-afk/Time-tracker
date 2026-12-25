@@ -227,3 +227,10 @@
 - User: too much quiet time while Mendoza runs; wanted lines like "look at him break tackles, there aren't many QBs that can do that". File: Mendoza_vs_Nix_v2.mp4 (18.8s, -14.3 LUFS). Same cover.
 - Added: 5.22 "Look at him break tackles." (as the first defender dives), 6.86 "There aren't many quarterbacks that can do that.", 10.18 "And he's still on his feet!" (the stumble). The Nix question moved to 11.62. He is quiet only for the broadcast's "one man to beat" (~9-10s) and the TD call (~14-15.5s). Longest gap is 1.5s; it was 5.5s in v1.
 - Takes, in order: nixplan.py M1_s67 M2_s67 R2c_s17 R3_s17 R4_s17 M3_s17 M4_s29. R2c is exaggeration .45, R3 .6, R4 .7, all seed 17.
+
+### v3 of Mendoza > Bo Nix: new ending (sent 2026-12-25)
+- User: drop "Yeah, he threw the pick. Yeah, you won. And?" and say "The Broncos might have won, but the Raiders have the better QB". File: Mendoza_vs_Nix_v3.mp4 (18.4s, -14.2 LUFS). Same cover.
+- Ending line: 15.54, take E2_s67 (exaggeration .6). On screen: "BRONCOS / MIGHT HAVE WON", then "RAIDERS HAVE THE / BETTER QB". It loops into "I'd take Mendoza over Bo Nix."
+- The frozen end frame is gone. The ending plays the celebration in slow motion (teammates pick him up, the ref signals TD). The source cuts to the next play at 18.18, so 18.12 is the last usable frame.
+- slow.mp4 must exist next to nix.py: ffmpeg -ss 17.35 -t 0.77 -i $SRC -vf "crop=1080:810:0:504,mpdecimate,setpts=4.6*(PTS-STARTPTS),minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:vsbmc=1" -an -c:v libx264 -crf 10 -g 1 -pix_fmt yuv420p slow.mp4
+- Takes, in order: nixplan.py M1_s67 M2_s67 R2c_s17 R3_s17 R4_s17 M3_s17 E2_s67.

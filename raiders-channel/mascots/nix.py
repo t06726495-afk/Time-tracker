@@ -85,7 +85,7 @@ enc = subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-
 HEAD = pill("I'd take Mendoza over Bo Nix", 60)
 s = grab(8); ROWIM = s[1345:1505].copy(); s2 = s[1540:1605].copy()                     # his stat row and the "+ 70 rush yds, 1 rush TD" line
 CUT, C0, FZ, END4 = P['cut'], P['src0'], P['freeze'], P['srcend']                      # sheet->clip, clip start in the source, freeze time
-SL = [(t, slam_text(x, z, tuple(c), r)) for t, x, z, c, r in P['slams']]; EL = [(t, slam_text(x, z, tuple(c), r)) for t, x, z, c, r in P['endslams']]
+SL = [(t, slam_text(x, z, tuple(c), r)) for t, x, z, c, r in P['slams']]; EL = [(t, slam_text(x, z, tuple(c), r), y, g, h) for t, x, z, c, r, y, g, h in P['endslams']]
 ASK = pill('DOES NIX SCORE HERE?', 62, (0, 0, 0), (255, 216, 77), (30, 14), 20); TAG = pill('ROOKIE #15', 44, (0, 0, 0), (255, 216, 77), (20, 8), 14); HND = pill('@daily_raiderzzz', 46, (0, 0, 0), (255, 255, 255), (24, 10), 16)
 def callcap(txt):                                                        # what the announcer says, in silver so it reads as a different voice
     td = txt[0] == 'T'; f = F('ExtraBold', 74 if td else 62); BW = 440; lines = ['']
@@ -105,6 +105,9 @@ def shake(fr, q):
 def slam(fr, t0, im, T, x, y):
     u = min(1, (T - t0) / .12); p = scaled(im, 1.75 - .75 * u ** 2 + .02 * max(0, T - t0 - .12)); over(fr, p, x - p.shape[1] // 2, y - p.shape[0] // 2, min(1, .25 + u))
 def guy(fr, i, z, x, y): b = bigchar(i); over(fr, scaled(b, z * 584 / b.shape[1]), int(x), int(y))
+class Slow(Clip):                                                       # celebration slowed to fill the ending (slow.mp4: src 17.35-18.12 at 1/4.6 speed, motion-interpolated)
+    def __init__(s, t): s.p = subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',f'{t:.4f}','-i','slow.mp4','-f','rawvideo','-pix_fmt','rgb24','-'], stdout=subprocess.PIPE); s.f = None
+slow = None
 CAM = P['cam']; MK = P['mark']; clip = None; held = None
 for i in range(f0, f1):
     T = i / FPS; fr = np.zeros((H, W, 3), np.uint8); over(fr, HEAD, (W - HEAD.shape[1]) // 2, 122)
@@ -121,9 +124,11 @@ for i in range(f0, f1):
             if T >= FZ: held = clip.next()
         st = min(T, FZ) - CUT
         if T < FZ: held = clip.next()
+        if T >= FZ:
+            slow = slow or Slow(T - FZ); held = slow.next()
         img = camera(held, dict(cam=CAM), C0 + st)
         if T >= FZ:                                                   # freeze: slow push in, dim, answer slams
-            q = T - FZ; z = 1 + .05 * q; img = cv2.warpAffine(img, np.float32([[z, 0, (1 - z) * W * .47], [0, z, (1 - z) * 405]]), (W, 810)); img = (img * (1 - .55 * ease(q / .25))).astype(np.uint8)
+            q = T - FZ; z = 1 + .05 * q; img = cv2.warpAffine(img, np.float32([[z, 0, (1 - z) * W * .47], [0, z, (1 - z) * 405]]), (W, 810)); img = (img * (1 - .48 * ease(q / .25))).astype(np.uint8)
         fr[382:1192] = img; u = back((T - CUT) / .3); xo = int((1 - u) * 500); a, b = max(0, -xo), max(0, xo); w = W - a - b; fr[212:372, b:b + w] = ROWIM[:, a:a + w]
         S0 = C0 + st
         if S0 < P['markend']:                                         # tag and arrow over Mendoza before the snap goes off
@@ -137,8 +142,9 @@ for i in range(f0, f1):
         elif T >= FZ - .06: z = mix(1.0, P['endz'], (T - FZ + .06) / .16); guy(fr, i // 2, z, mix(14, 540 - 292 * P['endz'], (T - FZ + .06) / .16), 1128)
         else: over(fr, char(i // 2), 14, 1125)
         on = [q for q in EL if T >= q[0]]
-        if on: slam(fr, on[-1][0], on[-1][1], T, W // 2, 770)
-        for t0, _ in EL: fr = shake(fr, T - t0)
+        for t0, q, y, g, h in on:
+            if g == on[-1][3]: slam(fr, t0, q, T, W // 2, y)
+        for t0, q, y, g, h in EL: fr = shake(fr, T - t0) if h else fr
     if CUT <= T < FZ - .06:
         for a, b, q in CALL:
             if a <= T < b: p = scaled(q, .9 + .1 * back((T - a) / .18)); over(fr, p, 585, 1215 + (420 - p.shape[0]) // 2)
