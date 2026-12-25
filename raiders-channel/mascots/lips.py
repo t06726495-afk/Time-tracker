@@ -68,6 +68,7 @@ arm = spring(arm, 2.4, .62); hs = spring(hit, 4, .5); e2 = smooth(env, .06)
 blink = np.zeros(n); tb = max(rng.uniform(.5, 1.2), spec.get('blink0', 0))
 while tb < n / FPS:
     blink = np.maximum(blink, np.clip(1.25 - np.abs(t - tb) / .062, 0, 1)); tb += rng.uniform(1.6, 3.4)
+for a0, a1 in spec.get('noblink', []): blink[(t >= a0) & (t < a1)] = 0
 out = []
 for i in range(n):
     out.append(dict(w=round(fr[i,0],1), h=round(float(fr[i,1]*loud[i]),1), teeth=round(fr[i,2],2), tongue=round(fr[i,3],2), bot=int(fr[i,4] > .5), smile=round(float(.6 + .55*look[i] - .5*frown[i]),2),

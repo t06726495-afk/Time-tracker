@@ -208,3 +208,17 @@
 - "Mark my words" is no longer spoken. The headline on the first and last screens is now "The 5-9 Raiders will win a Super Bowl with this core".
 - 5-9 checked: 5-8 on the game's scoreboard plus the 31-30 loss on Dec 20 (recaps say 5-9). ONLY TRUE UNTIL THE NEXT GAME (vs Titans). Re-check before reusing.
 - Everything after the hook is v1, moved up 2.67s. Hook takes, trims and hit times are in mascots/hook.json; big close-up frames come from shoot.js at 900px into fr_big/.
+
+## 2026-12-25: "Mendoza > Bo Nix" rage-bait short v1 (sent)
+- Files: Mendoza_vs_Nix_v1.mp4 (18.8s, 1080x1920, 60fps, -14.6 LUFS, 17.7 MB) and Mendoza_vs_Nix_cover.jpg.
+- The user wants takes that annoy rival fans but that Raiders fans agree with. One player, one play: the live 3rd-and-2, 56-yard TD run, uncut from the snap.
+- Script (Chatterbox built-in voice, exaggeration .65-.75, cfg .42, HF_HUB_OFFLINE=1):
+  - M1 seed 67 "I'd take Mendoza over Bo Nix. Today."
+  - M2 seed 67 "He's a rookie. Third and two. Watch this."
+  - M3 seed 17 "Broncos fans, be honest. Does Nix score here?"
+  - M4 seed 29 "Yeah, he threw the pick. Yeah, you won. And?"
+- Timeline: stat row + "MENDOZA > BO NIX" slams 0-2.17; the play 2.17-15.5; question at 9.97, right after the broadcast's "one man to beat"; freeze on the end zone 15.5-18.8 with "HE THREW THE PICK / YOU WON / AND?"; loops into the first line.
+- When he is quiet, the announcer's calls are captioned in silver with quote marks. "TOUCHDOWN!" is our own label, so no quote marks (whisper hears "miracle" there).
+- Facts (Dec 20 game, Broncos 31-30): Mendoza 17/24, 224 yds, 2 TD, 1 INT, 70 rush yds and the 56-yd TD. Nix 30/42, 326 yds, 3 TD, 2 INT. Nix had the bigger passing day, so the take is framed as opinion and the video concedes the pick and the loss. No Nix numbers on screen. Both QBs listed healthy on Dec 25.
+- Rebuild (mascots/, SRC set): takes in ../cb/lines6 -> timing.py tm.json -> nixplan.py 67 67 17 29 -> lips.py nix_spec.json -> shoot.js at 560 (fr_nix) and 900 (fr_nixbig) -> nix.py "video k/4" x4 -> concat + loudnorm.
+- Next: compare its retention with host v2 after 48h.

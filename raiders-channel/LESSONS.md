@@ -32,3 +32,7 @@
 - 2026-12-22: ffmpeg "apad,atrim" into amix can run forever. Use apad=whole_dur=N plus -t N. In shell wait loops, pgrep -f matches its own command line.
 - 2026-12-22: Hook standard: the full claim in about 2 seconds, a visual change every ~1 second, first play before 5 seconds. A contradiction (5-9 record vs "winning a Super Bowl") beats a plain claim like "Mark my words".
 - 2026-12-22: Set HF_HUB_OFFLINE=1 for Chatterbox once the model is cached; the online check can hang. Don't pipe a script that still has to write files into `head`.
+- 2026-12-25: Regular Guy host v2 on Instagram (first day): 161 views, 14s average watch of 41.5s, 44.8% skip rate, 5 likes, 2 shares, 0 comments. The retention graph drops at every player switch (~11s, ~27s) and at the return to the stat sheet (~34s). It held flat through Mendoza's long run. So: one player, one long play, under 20s, first play by ~2s, end on the play and not on the stat sheet.
+- 2026-12-25: Rage bait that Raiders fans still like: aim it at a rival, let the play make the case, and admit the obvious comeback ourselves ("he threw the pick, you won, and?"). Don't hide it or fake a stat.
+- 2026-12-25: Check the installed skills (short-form-video-script, hook-writer, contrarian-and-opinion, capcut) before writing a script. Skip their publishing steps: no connectors.
+- 2026-12-25: Listen for homophones when picking takes: one take said "he won" instead of "you won". Whisper on the raw take catches it.
