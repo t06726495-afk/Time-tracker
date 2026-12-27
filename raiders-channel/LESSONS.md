@@ -61,3 +61,4 @@
 - 2026-12-27: Captions: choose line breaks for a whole passage at once (break after punctuation, avoid lines ending in "the/of/his", avoid single leftover words). Filling lines up to 5 words left stranded words like "HEAD" and "ANYWAY".
 - 2026-12-27: Widescreen: keep the player on one side and the text in the empty side. Text in the middle of a full photo lands on a face or a jersey number most of the time. Look at contact sheets of every shot before the full render.
 - 2026-12-27: TV stills often have half a network logo at the edge once cropped. Frame a little tighter so nothing is cut in half.
+- 2026-12-27: Script checklist: like/subscribe line at 60-75% AND at the end (user's standing rule). Check for both before recording the voice. The 8-minute NFL video went out without a spoken one because the pasted script had none.

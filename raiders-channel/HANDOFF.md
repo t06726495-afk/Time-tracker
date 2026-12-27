@@ -291,3 +291,10 @@
 - Section starts: 0:00 intro, 0:28 #8, 1:17 #7, 2:11 #6, 2:48 #5, 3:41 #4, 4:36 #3, 5:29 #2, 6:11 #1, 7:51 question, 7:57 end screen.
 - The end screen needs the video and subscribe button added in YouTube Studio.
 - Next: ask for the retention graph after 2-3 days. Compare the drop at each title card, and check whether people reach 6:11.
+
+## STANDING RULE from the user (2026-12-27): like and subscribe lines
+- Every narrated video from now on says "If you're enjoying this, like and subscribe" (or close to it) in TWO places: once at 60-75% of the runtime, and once at the end.
+- Write both lines into the script before recording, so nothing has to be re-timed later. Put the middle one between two sections or stories, never in the middle of a play.
+- Shorts (15-25s), planned unless the user says otherwise: on-screen text at 60-75%, short spoken line at the end.
+- NFL_Ranked_8min.mp4 does NOT have the spoken lines (only the on-screen end screen). The user only wanted them added there if it took under a minute. It would not, so it was left as is.
+- Six Short ideas from the long video were offered (Metcalf chase, Mailata, Hill's run that didn't count, Jefferson catch, Wasp, Pickett). Metcalf and Mailata first. Not started, waiting for the user's go.
