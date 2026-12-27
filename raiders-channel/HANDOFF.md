@@ -251,3 +251,10 @@
   5. render.py fake/stills = contact sheets; render.py info; mix.py; render.py video K 4 in 4 parts; concat; loudnorm. thumb.py = thumbnail.
 - Pictures are not in the repo (it is public).
 - Next: first-day retention graph and click rate from YouTube Studio. Same engine works for other lists; only lines.json and plan.py change.
+
+## 2026-12-27 (later): NFL video v2 in progress, voice first
+- User on v1: voice is "a little to giddy and fast"; the first 30 seconds matter most, so really hook people; wants smooth narration with some emotion like the MMA video. The "no 11labs" rule is lifted for this video: use ElevenLabs, and get the audio approved BEFORE rebuilding the picture.
+- Measured: MMA narrator 114 Hz, 205 words/min, long connected sentences. v1 was 129 Hz, 216 words/min, short choppy sentences. So v2 needs a rewritten script with longer sentences, not only a new voice.
+- ElevenLabs works from here (model eleven_v3, 1 credit per character). Free accounts can only use the built-in voices through the API. Samples sent: Brian, Chris, Adam, Eric (Voice_samples.mp4). ElevenLabs allows one free account per person, so use one account only, no rotating.
+- v2 plan: hook built on size vs speed, play breakdowns in steps (Von Miller strip sack, Jefferson's 4th and 18, Barkley's hurdle), fewer text-only screens, sharper pictures. More frames of those plays are listed in yt_c.json (work folder, not in the repo).
+- The MMA video has no AI pictures: only photos, cutouts, words, arrows and circles. Use AI images only where a photo can't show the point, and drop them if they look fake.
