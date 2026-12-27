@@ -238,7 +238,7 @@
 ## 2026-12-27: "Every Physical Advantage in the NFL, Ranked" v1 (for the user's separate NFL YouTube account)
 - User: "write the script and use chatterbox as the voice and edit like the one I sent you and make the MMA video but for the nfl". Reference: the UFC "every physical advantage" video. Same idea and look, our own wording. They have 60 subs and don't want copyright or monetization warnings for now; tools must stay free.
 - This is NOT the Raiders page: no Regular Guy, no @daily_raiderzzz tag.
-- File: NFL_Physical_Advantages_v1.mp4 (2:51, 1920x1080, 60fps) plus NFL_Physical_Advantages_thumb.jpg ("SIZE or SPEED?").
+- File: NFL_Physical_Advantages_v1.mp4 (2:51, 1920x1080, 60fps, -14.8 LUFS, 51 MB) plus NFL_Physical_Advantages_thumb.jpg ("SIZE or SPEED?").
 - Order, 8 to 1: big hands (Burrow, Mahomes), long arms (Campbell, Garrett), height (Evans), jumping (Jefferson), size and strength (Henry, Mailata), flexibility (Von Miller), explosiveness (Barkley, Garrett), speed (Hill; John Ross as the counterexample). Ends on "if you think size beats speed, tell me why".
 - Look: near-white background, Montserrat Black in black and red, words slide up exactly when he says them, tilted photo cards with caption pills, cutout players for the section titles, hand-drawn red circles. New visual every ~2.25s (76 shots). The reference has no music, so this has none: voice plus quiet whooshes.
 - Facts checked 2026-12-27. The ones that can go out of date: Garrett's 23 sacks is the record (2025 season), Hill's 23.24 mph is the fastest ball carrier since tracking began in 2016, Mahomes has 3 rings. Garrett was traded to the Rams in June 2026 and Evans is now a 49er: the script says "last season" and names no current team.
