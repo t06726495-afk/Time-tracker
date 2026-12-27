@@ -281,3 +281,13 @@
 - v1 (2:51) was also far shorter than the reference.
 - Offered, waiting for the user's go: 8-minute 16:9 version. Keep Liam, the dark look, the rank ladder, the stat graphics and the drop before "speed". Drop the 1.14x speed-up that was only there to fit 3:00.
 - Voice budget (estimate): about 4,470 ElevenLabs credits left, and about 4,800 more characters needed at natural pace if the existing takes are reused. Little or no room for retakes. One account only.
+
+## 2026-12-27 (late): NFL video v3, the 8-minute 16:9 version
+- The user said "make it" and pasted vidIQ's long-form prompt (16:9, 8-to-1 order, dark look, rank ladder, stat graphics held long enough to read, music drop before "Speed", 8 second end screen).
+- File: NFL_Ranked_8min.mp4 (1920x1080, 60fps, 8:05.7). Thumbnails: NFL_Ranked_8min_thumbnail_A.jpg ("ONLY #2") and _B.jpg ("SIZE OR SPEED #1?"). Posting text with chapters: ranked/v3/POST.md.
+- Voice: same ElevenLabs voice (Liam) at natural pace. new.json = the lines recorded for this version, words.json = every word with its time. About 1,000 credits left this month on the one account.
+- Code in ranked/v3/ (built on v2): photos.py + prep.py = 132 widescreen stills. port.py turns v2's engine into veng.py. gfx.py and gfx2.py = stat graphics. plan.py = 203 shots tied to spoken words. render.py = ladder, captions, transitions. go.sh renders 4 parts at once. music.py + mix.py = soundtrack and mix. cover.py = thumbnails.
+- It is moving stills and drawn graphics, not game clips (YouTube downloads don't work from here). No game audio.
+- Section starts: 0:00 intro, 0:28 #8, 1:17 #7, 2:11 #6, 2:48 #5, 3:41 #4, 4:36 #3, 5:29 #2, 6:11 #1, 7:51 question, 7:57 end screen.
+- The end screen needs the video and subscribe button added in YouTube Studio.
+- Next: ask for the retention graph after 2-3 days. Compare the drop at each title card, and check whether people reach 6:11.

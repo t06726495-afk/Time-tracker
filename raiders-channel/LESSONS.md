@@ -57,3 +57,7 @@
 - 2026-12-27: Local AI image generation on this machine's CPU takes about 4 minutes per step. Not worth it: a drawn hand and real photos looked better anyway.
 - 2026-12-27: Thumbnails from other videos can carry their own words ("BREAKDOWN", player names). Check every photo at full size for leftover graphics.
 - 2026-12-27: When pasted advice (vidIQ etc.) changes the format or length of a video, check it against what the user originally asked for and ask before building. The user wanted an 8-minute 16:9 video; the paste said Short, and the wrong thing got built.
+- 2026-12-27: Measure what a graphic shows, not only its label. The hand ruler began its measurement at the half-inch mark, so 8.5 inches ended on 9. Check that the drawn end lands on the number.
+- 2026-12-27: Captions: choose line breaks for a whole passage at once (break after punctuation, avoid lines ending in "the/of/his", avoid single leftover words). Filling lines up to 5 words left stranded words like "HEAD" and "ANYWAY".
+- 2026-12-27: Widescreen: keep the player on one side and the text in the empty side. Text in the middle of a full photo lands on a face or a jersey number most of the time. Look at contact sheets of every shot before the full render.
+- 2026-12-27: TV stills often have half a network logo at the edge once cropped. Frame a little tighter so nothing is cut in half.
