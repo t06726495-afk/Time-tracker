@@ -275,3 +275,9 @@
 - Trimmed from vidIQ's script for time: "bigger target / longer legs", "the play didn't even count", "the defense backs up". Added on-screen: Evans' yards for all 11 seasons (StatMuse, Buccaneers.com, Fox Sports).
 - Photos and audio are not in the repo (it is public).
 - Next: ask for the retention graph after a day or two. Look at 0-3s, the #8 section, and whether people stay for the drop at 2:19.
+
+## 2026-12-27 (night): FORMAT CORRECTION from the user
+- The NFL ranked video is supposed to be a LONG-FORM YouTube video, about 8 minutes, 16:9, like the MMA reference (which runs about 8 minutes). The 2:57 vertical Short was the wrong format: it followed the "9:16, under 3:00" line in the pasted vidIQ notes. Those notes also said to change that line for long-form, and it was not checked with the user.
+- v1 (2:51) was also far shorter than the reference.
+- Offered, waiting for the user's go: 8-minute 16:9 version. Keep Liam, the dark look, the rank ladder, the stat graphics and the drop before "speed". Drop the 1.14x speed-up that was only there to fit 3:00.
+- Voice budget (estimate): about 4,470 ElevenLabs credits left, and about 4,800 more characters needed at natural pace if the existing takes are reused. Little or no room for retakes. One account only.

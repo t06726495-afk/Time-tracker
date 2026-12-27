@@ -56,3 +56,4 @@
 - 2026-12-27: Closures in a shot list: bind times as default arguments (lambda F,q,t=t). Otherwise every shot uses the last value of t and things silently vanish.
 - 2026-12-27: Local AI image generation on this machine's CPU takes about 4 minutes per step. Not worth it: a drawn hand and real photos looked better anyway.
 - 2026-12-27: Thumbnails from other videos can carry their own words ("BREAKDOWN", player names). Check every photo at full size for leftover graphics.
+- 2026-12-27: When pasted advice (vidIQ etc.) changes the format or length of a video, check it against what the user originally asked for and ask before building. The user wanted an 8-minute 16:9 video; the paste said Short, and the wrong thing got built.
