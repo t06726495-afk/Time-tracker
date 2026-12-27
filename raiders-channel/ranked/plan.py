@@ -17,18 +17,24 @@ P('s_jump','saqjump',0,(532,98,1158,556)); P('s_air','saquon',7,(0,14,1280,700))
 P('t_peace','hill3',11); P('t_away','hill',0); P('t_nyg','hill',5,(0,0,1280,560)); P('t_was','hill3',8); P('t_lac','hspeed',4,(330,0,1280,720)); P('t_wave','hill2',6,(352,0,1280,720)); P('t_star','hret',12); P('t_deep','hill3',6,(0,0,1280,560)); P('r_40','ross',5,(330,0,1280,540)); P('r_go','ross',6); P('r_face','ross',1); P('r_pick','roster',4); P('m_pick','mahdraft',10,(0,0,1280,620)); P('r_drop','ross2',2); P('w_run','worthy',0); P('t_cov','hill3',5,(0,0,1280,560))
 LN={k:t for k,t,_ in json.load(open(D+'lines.json'))}; ORDER=list(LN)
 PICK=json.load(open(D+'pick.json')) if os.path.exists(D+'pick.json') else {}
-GAP=lambda k,n: .52 if n and n[0]!=k[0] else .20
+GAP=lambda k,n: .40 if n and n[0]!=k[0] else .15
 norm=lambda w:re.sub(r'[^a-z0-9]','',w.lower())
+NUM=dict(zero='0',one='1',two='2',three='3',four='4',five='5',six='6',seven='7',eight='8',nine='9',eleven='11',eighteen='18',twenty='20',fifty='50',hundred='100',thousand='000',fourth='4th',eighths='8ths',thirtyfour='34',thirtytwo='32',thirtyfive='35',twentythree='23',twentyfour='24',twentytwo='22',fortyone='41',fortyseven='47',seventytwo='72',sixtyfive='65',mylahtah='mailata',saykwon='saquon',saekwon='saquon',milata='mailata',miles='myles',burrow='burrow')
+canon=lambda w:NUM.get(norm(w),norm(w))
+TEMPO=1.08
+def stretch(a,r):
+    import subprocess
+    p=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(r),'-ac','1','-i','-','-af',f'atempo={TEMPO}','-f','f32le','-'],input=a.tobytes(),capture_output=True); return np.frombuffer(p.stdout,np.float32).copy()
 def build():
     tm=json.load(open(D+'words.json')); SR=24000; out=[np.zeros(int(.12*SR),np.float32)]; T=.12; W_={}; SP_={}
     for i,k in enumerate(ORDER):
         f=f'{k}_s{PICK.get(k,17)}'; r,a=wf.read(f'{D}vo/{f}.wav'); a=a.astype(np.float32)/(32768 if a.dtype==np.int16 else 1); ws=tm[f]
-        a0=max(0,ws[0][1]-.06); a1=min(len(a)/r,ws[-1][2]+.16); a=a[int(a0*r):int(a1*r)].copy(); n=int(.012*r); a[:n]*=np.linspace(0,1,n); n=int(.05*r); a[-n:]*=np.linspace(1,0,n); a*=.10/max(1e-4,np.sqrt((a**2).mean()))
-        toks=[norm(x) for x in LN[k].split()]; got=[norm(w[0]) for w in ws]; t=[None]*len(toks)
-        for m in difflib.SequenceMatcher(None,toks,got,autojunk=False).get_matching_blocks():
+        a0=max(0,ws[0][1]-.06); a1=min(len(a)/r,ws[-1][2]+.16); a=a[int(a0*r):int(a1*r)].copy(); n=int(.012*r); a[:n]*=np.linspace(0,1,n); n=int(.05*r); a[-n:]*=np.linspace(1,0,n); a=stretch(a,r); a*=.10/max(1e-4,np.sqrt((a**2).mean()))
+        toks=[norm(x) for x in LN[k].split()]; got=[canon(w[0]) for w in ws]; t=[None]*len(toks)
+        for m in difflib.SequenceMatcher(None,[canon(x) for x in toks],got,autojunk=False).get_matching_blocks():
             for q in range(m.size): t[m.a+q]=ws[m.b+q][1]
         kn=[(q,v) for q,v in enumerate(t) if v is not None]; kn=[(-1,ws[0][1]-.01)]*(not kn or kn[0][0]>0)+kn+[(len(toks),ws[-1][2])]
-        t=np.interp(range(len(toks)),[q for q,_ in kn],[v for _,v in kn]); W_[k]=[(toks[q],T+t[q]-a0) for q in range(len(toks))]; SP_[k]=(T,T+len(a)/r); out.append(a); T+=len(a)/r
+        t=np.interp(range(len(toks)),[q for q,_ in kn],[v for _,v in kn]); W_[k]=[(toks[q],T+(t[q]-a0)/TEMPO) for q in range(len(toks))]; SP_[k]=(T,T+len(a)/r); out.append(a); T+=len(a)/r
         g=GAP(k,ORDER[i+1]) if i+1<len(ORDER) else 0; out.append(np.zeros(int(g*SR),np.float32)); T+=g
     return np.concatenate(out),W_,SP_
 def scenes(WT,SP2,END):
@@ -75,7 +81,7 @@ def scenes(WT,SP2,END):
     eight=[('burrow','BIG HANDS'),('garrett','LONG ARMS'),('evans','HEIGHT'),('jefferson','JUMPING'),('henry','SIZE'),('miller','BEND'),('saquon','EXPLOSIVE'),('hill','???')]
     tA=at('I1','from'); tB=at('I1','breaks'); tC=at('I2')
     def line(F,t,op,dy):
-        u=(t-tA)/(tC-tA+.4); x=u*7.9; sx=440; cam=min(max(x-1.0,0),4.9)*sx; ys=540
+        u=(t-tA)/(tC-tA+.4); x=u*9.2; sx=440; cam=min(max(x-1.0,0),4.9)*sx; ys=540
         pts=[]
         for q in np.linspace(0,min(x,7),160):
             f=q%1; pts.append((300+q*sx-cam,ys-215+70*math.sin(math.pi*f)+dy))
@@ -117,7 +123,7 @@ def scenes(WT,SP2,END):
     sc(at('C2'),pic('e_team',960,1370,520,1.6,at('C2')),tx('C2','MIKE|*EVANS',440,330,150),Pop(cached('n65',lambda:pm(pill("6'5\"",False,130))),440,680,at('C2','six')))
     sc(at('C2','you'),pic('e_over',900,545,500,-2,at('C2','you'),'COVERED PERFECTLY'),pic('e_td',900,1380,590,2,at('C2','just'),'STILL CATCHES IT',True))
     sc(at('C3'),pic('e_line',960,1370,520,1.8,at('C3')),tx('C3','*11@eleven',440,320,310),tx('C3','STRAIGHT|1,000@thousand YARD|SEASONS',440,680,92,maxw=740))
-    sc(at('C3','that'),pic('p_rice',1060,W/2+330,520,1.4,at('C3','that')),tx('C3','TIED|*JERRY|*RICE.',420,520,170,maxw=640))
+    sc(at('C3','that'),pic('p_rice',1060,W/2+330,520,1.4,at('C3','that')),tx('C3','TIED|*JERRY|*RICE.',395,520,150,maxw=590))
     sc(at('C4'),pic('e_reach',1040,W/2-350,520,-1.4,at('C4')),tx('C4','BIGGER|*TARGET',1520,500,130,maxw=640))
     sc(at('C4','nobody'),pic('e_low',1080,W/2,400,1.2,at('C4','nobody')),tx('C4','NOBODY TACKLES A TALL GUY *UP *HIGH.',W/2,820,84,maxw=1700),tx('C4','THEY ALL GO FOR HIS *LEGS.',W/2,945,84,maxw=1700))
     # ---------- 5 JUMP
@@ -143,7 +149,8 @@ def scenes(WT,SP2,END):
     title(3,'F1','miller',1030,460,-1,'*FLEXIBILITY.',1400,130)
     sc(at('F1','and'),tx('F1','AND NOBODY EVER|TALKS ABOUT|*THIS *ONE.',W/2,H/2,150))
     sc(at('F2'),pic('v_edge',960,560,470,-1.8,at('F2'),"DON'T JUST RUN AROUND"),pic('v_bend',760,1430,600,2,at('F2','bend'),'THEY BEND AROUND YOU',True))
-    sc(at('F3'),pic('v_bend',1000,1340,540,1.4,at('F3'),dur=4),tx('F3','VON|*MILLER',420,300,160),Mark('>',(1080,900,1580,860,-.28),at('F3','corner'),.6,th=13),tx('F3','SO *LOW',420,620,140),tx('F3','NEVER *SLOWED *DOWN.',420,850,66,maxw=700))
+    sc(at('F3'),pic('v_bend',1000,1340,540,1.4,at('F3'),dur=4),tx('F3','VON|*MILLER',420,300,160),Mark('>',(1080,900,1580,860,-.28),at('F3','corner'),.6,th=13),tx('F3','SO *LOW',420,620,140))
+    sc(at('F3','and'),pic('v_rgiii',1160,W/2,430,-1.2,at('F3','and')),tx('F3','HE NEVER *SLOWED *DOWN.',W/2,910,110,maxw=1700))
     sc(at('F4'),pic('v_strip',1500,W/2,480,-1,at('F4'),dur=2.0,zoom=.06),Pop(chip('SUPER BOWL 50',96),W/2,930,at('F4')),Mark('o',(1030,650,95,108,0),at('F4','fifty'),.4,th=11))
     sc(at('F4','two'),pic('v_mvp',960,1390,520,1.8,at('F4','two')),tx('F4','*2.5@two SACKS',440,250,106,maxw=730),tx('F4','*2@two FORCED@forced FUMBLES',440,440,84,maxw=730),tx('F4','*MVP.',440,710,270,maxw=730))
     SC[-1][1][2].items=[(w,at('F4','two',1)-.02+(q*.18),r,z,x,b) for q,(w,_,r,z,x,b) in enumerate(SC[-1][1][2].items)]
@@ -156,7 +163,8 @@ def scenes(WT,SP2,END):
     sc(at('G2','backwards'),pic('s_jump',1000,W/2,435,-1,at('G2','backwards'),dur=2,zoom=.04),tx('G2','*BACKWARDS.@backwards',W/2,955,150))
     SC[-1][1][-1].items=[(w,at('G2','backwards',1),r,z,x,b) for w,_,r,z,x,b in SC[-1][1][-1].items]
     sc(at('G3'),pic('s_dal',980,1370,520,1.6,at('G3')),tx('G3','THAT SAME YEAR',440,300,72,maxw=720),tx('G3','*2,005@thousand',440,490,220,maxw=730),tx('G3','RUSHING@five YARDS.',440,670,84,maxw=720))
-    sc(at('G4'),pic('g_comb',780,1420,545,1.8,at('G4')),tx('G4','REMEMBER MYLES|GARRETT?',500,200,92,maxw=900),Pop(cached('272',lambda:pm(pill('272 LBS',False,120))),500,460,at('G4','two')),tx('G4','*41"@forty-one',500,700,230),tx('G4','VERTICAL@inches',500,880,84))
+    sc(at('G4'),pic('g_comb',900,1390,520,1.8,at('G4')),tx('G4','REMEMBER|MYLES|*GARRETT?',460,520,140,maxw=760))
+    sc(at('G4','at'),pic('g_dl',940,1380,520,-1.6,at('G4','at'),'AT THE COMBINE'),Pop(cached('272',lambda:pm(pill('272 LBS',False,120))),450,270,at('G4','two')),tx('G4','*41"@forty-one',450,540,270,maxw=760),tx('G4','VERTICAL@inches',450,760,100))
     sc(at('G4','thats'),pic('g_dunk',940,560,520,-1.8,at('G4','thats')),tx('G4',"THAT'S|*NOT|*FAIR.",1470,520,190,maxw=780))
     # ---------- 1 SPEED
     title(1,'H1','hill',1040,560,-1,'*SPEED.',1430,200)

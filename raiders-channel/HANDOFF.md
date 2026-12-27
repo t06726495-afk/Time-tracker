@@ -234,3 +234,20 @@
 - The frozen end frame is gone. The ending plays the celebration in slow motion (teammates pick him up, the ref signals TD). The source cuts to the next play at 18.18, so 18.12 is the last usable frame.
 - slow.mp4 must exist next to nix.py: ffmpeg -ss 17.35 -t 0.77 -i $SRC -vf "crop=1080:810:0:504,mpdecimate,setpts=4.6*(PTS-STARTPTS),minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:vsbmc=1" -an -c:v libx264 -crf 10 -g 1 -pix_fmt yuv420p slow.mp4
 - Takes, in order: nixplan.py M1_s67 M2_s67 R2c_s17 R3_s17 R4_s17 M3_s17 E2_s67.
+
+## 2026-12-27: "Every Physical Advantage in the NFL, Ranked" v1 (for the user's separate NFL YouTube account)
+- User: "write the script and use chatterbox as the voice and edit like the one I sent you and make the MMA video but for the nfl". Reference: the UFC "every physical advantage" video. Same idea and look, our own wording. They have 60 subs and don't want copyright or monetization warnings for now; tools must stay free.
+- This is NOT the Raiders page: no Regular Guy, no @daily_raiderzzz tag.
+- File: NFL_Physical_Advantages_v1.mp4 (2:51, 1920x1080, 60fps) plus NFL_Physical_Advantages_thumb.jpg ("SIZE or SPEED?").
+- Order, 8 to 1: big hands (Burrow, Mahomes), long arms (Campbell, Garrett), height (Evans), jumping (Jefferson), size and strength (Henry, Mailata), flexibility (Von Miller), explosiveness (Barkley, Garrett), speed (Hill; John Ross as the counterexample). Ends on "if you think size beats speed, tell me why".
+- Look: near-white background, Montserrat Black in black and red, words slide up exactly when he says them, tilted photo cards with caption pills, cutout players for the section titles, hand-drawn red circles. New visual every ~2.25s (76 shots). The reference has no music, so this has none: voice plus quiet whooshes.
+- Facts checked 2026-12-27. The ones that can go out of date: Garrett's 23 sacks is the record (2025 season), Hill's 23.24 mph is the fastest ball carrier since tracking began in 2016, Mahomes has 3 rings. Garrett was traded to the Rams in June 2026 and Evans is now a 49er: the script says "last season" and names no current team.
+- Campbell's 14 pressures is Next Gen Stats' count (most in a game in 2025).
+- Rebuild (code in ranked/):
+  1. lines.json = script (key, text, exaggeration). gen.py SEED records it with Chatterbox (~7x real time per process, two at most).
+  2. words.py = word times; pick.json = which seed per line. Used: seed 17 for I1-E3 and 67 for the rest, except A3 67, B2 5, D3 29, E1 5, E2 5, F3 29.
+  3. yt.py / yt2.py = still pictures (video covers and stored frames) by topic; cutout2.py + clean.py = background removal (IS-Net, Apache-2.0, from Hugging Face).
+  4. plan.py = every shot, timed to a word with at('A3','exactly'). eng.py = drawing. Font: npm @fontsource/montserrat, converted to ttf.
+  5. render.py fake/stills = contact sheets; render.py info; mix.py; render.py video K 4 in 4 parts; concat; loudnorm. thumb.py = thumbnail.
+- Pictures are not in the repo (it is public).
+- Next: first-day retention graph and click rate from YouTube Studio. Same engine works for other lists; only lines.json and plan.py change.
