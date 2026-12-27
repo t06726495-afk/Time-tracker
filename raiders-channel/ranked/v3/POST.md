@@ -1,4 +1,4 @@
-# Posting package: NFL_Ranked_8min.mp4 (NFL YouTube account, long-form 16:9)
+# Posting package: NFL_Ranked_8min_v2.mp4 (NFL YouTube account, long-form 16:9)
 
 Title: Every Physical Advantage in the NFL, Ranked
 
@@ -15,9 +15,9 @@ Size or speed: which one are you taking, and why?
 2:48 #5 Jumping
 3:41 #4 Size and strength
 4:36 #3 Flexibility
-5:29 #2 Explosiveness
-6:11 #1 The one that breaks the game
-7:51 Size or speed?
+5:32 #2 Explosiveness
+6:15 #1 The one that breaks the game
+7:55 Size or speed?
 
 Stats: NFL.com, Next Gen Stats, ESPN, CBS Sports, StatMuse. Voice made with ElevenLabs (elevenlabs.io).
 

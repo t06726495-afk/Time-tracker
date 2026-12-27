@@ -114,3 +114,24 @@ def onecard(t0,col):   # ball stopped one yard short
         cv2.ellipse(F,((float(x),540.),(230,140),0.),(30,66,140),-1,cv2.LINE_AA); cv2.ellipse(F,((float(x),540.),(230,140),0.),(255,255,255),6,cv2.LINE_AA); [line(F,(x-34+17*i,516),(x-34+17*i,564),WHT,6) for i in range(5)]; line(F,(x-46,540),(x+46,540),WHT,6)
         if u>.6: line(F,(1240,700),(1240,800),WHT,7); line(F,(1330,700),(1330,800),WHT,7); line(F,(1240,750),(1330,750),(255,222,0),12); blit(F,T('1 YARD',150,WHT,stroke=12),900,760,back((u-.6)/.2))
     return f
+
+def likebtn(kind,on):   # LIKE / SUBSCRIBE button before and after the press
+    def mk():
+        q=2; f=font(66*q,'900'); tx={'like':'LIKE','sub':'SUBSCRIBED' if on else 'SUBSCRIBE'}[kind]; ic=100*q if kind=='like' else 0; w_=int(f.getlength(tx))+ic+110*q; h_=138*q; P=30*q
+        bg={('like',0):(245,245,248),('like',1):(38,132,255),('sub',0):(255,28,28),('sub',1):(58,58,66)}[kind,int(on)]; fg=(12,12,16) if (kind,on)==('like',False) else (255,255,255)
+        im=Image.new('RGBA',(w_+2*P,h_+2*P),(0,0,0,0)); s=Image.new('L',im.size,0); ImageDraw.Draw(s).rounded_rectangle((P,P+8*q,P+w_,P+h_+8*q),h_//2,fill=170); im.putalpha(s.filter(ImageFilter.GaussianBlur(10*q)))
+        o=Image.new('RGBA',im.size,(0,0,0,0)); d=ImageDraw.Draw(o); d.rounded_rectangle((P,P,P+w_,P+h_),h_//2,fill=bg+(255,))
+        if ic:
+            x0,y0,z=P+48*q,P+24*q,.88*q; pt=lambda L:[(x0+a*z,y0+b*z) for a,b in L]; d.rounded_rectangle((x0+4*z,y0+44*z,x0+24*z,y0+94*z),4*q,fill=fg+(255,)); H_=[(34,48),(48,30),(53,8),(61,8),(66,18),(62,42),(88,42),(93,50),(87,88),(80,92),(42,92),(34,86)]; d.polygon(pt(H_),fill=fg+(255,)); d.line(pt(H_+H_[:2]),fill=fg+(255,),width=int(8*q),joint='curve')
+        d.text((P+w_-55*q,P+h_/2),tx,font=f,fill=fg+(255,),anchor='rm'); im.alpha_composite(o); return pm(im.resize((im.width//q,im.height//q),Image.LANCZOS))
+    return memo(('lkb',kind,on),mk)
+def likesub(t0,tl,ts,cx=1000,cy=800,gap=30,k=1.,both=True):   # the two buttons slide in, each is pressed on its spoken word
+    def f(F,t):
+        if t<t0: return
+        a,b=likebtn('like',False).shape[1]*k,likebtn('sub',False).shape[1]*k; W_=a+gap+b if both else a; x=cx-W_/2
+        for i,(kind,tp,w_) in enumerate((('like',tl,a),('sub',ts,b))[:2 if both else 1]):
+            e=ease((t-t0-.07*i)/.32); u=t-tp; z=1. if u<-.09 else 1-.14*clamp((u+.09)/.09) if u<0 else 1+.13*math.exp(-u*7)*math.cos(u*16)
+            X=x+w_/2; Y=cy+260*(1-e); x+=w_+gap
+            if 0<=u<.45: r=u/.45; cv2.ellipse(F,((float(X),float(Y)),(float(w_*(.9+.35*r)),float(138*k*(1.0+1.1*r))),0.),bgr((60,150,255) if kind=='like' else (255,70,60)),max(1,int(12*(1-r))),cv2.LINE_AA)
+            blit(F,likebtn(kind,u>=0),X,Y,z*k,0,clamp((t-t0-.07*i)/.12))
+    return f

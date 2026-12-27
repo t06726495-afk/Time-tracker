@@ -22,10 +22,12 @@ SEQ=[('O',[old('O'),(.42,new('O',0))]),
  ('5',[old('5',None,'one hand'),(.45,new('5',0)),(.38,old('5','thirty-two yards','overtime')),(.42,new('5',1)),(.55,new('5',2)),(.48,old('5','height only'))]),
  ('4',[old('4',None,'little cousins'),(.40,new('4',0)),(.50,old('4','jordan mailata','a ring')),(.34,new('4',1)),(.40,old('4','sometimes')),(.55,new('4',2))]),
  ('3',[old('3',None,'mvp'),(.45,new('3',0)),(.50,old('3','you can be')),(.55,new('3',1))]),
+ ('S',[new('S',0)]),   # like and subscribe, about two thirds in
  ('2',[old('2',None,'even see'),(.36,new('2',0)),(.42,old('2','that same')),(.42,new('2',1)),(.55,new('2',2))]),
  ('1',[old('1',None,'the ball'),(.36,new('1',0)),(.55,new('1',1)),(.60,old('1','but speed','and fifteen')),(.34,new('1',2)),(.70,old('1','and hill','forty-four yards')),(.34,new('1',3)),(.50,old('1','the whole','super bowl')),(.60,new('1',4)),(.60,old('1','you can teach'))]),
- ('E',[new('E',0),(.34,old('E'))])]
-GAPB={'8':.80,'7':.95,'6':.95,'5':.95,'4':.95,'3':.95,'2':.95,'1':1.0,'E':.80}
+ ('E',[new('E',0),(.34,old('E'))]),
+ ('Z',[new('Z',0)])]   # like and subscribe over the end screen
+GAPB={'8':.80,'7':.95,'6':.95,'5':.95,'4':.95,'3':.95,'2':.95,'1':1.0,'E':.80,'S':.95,'Z':1.15}
 KEEP={('O','man...'):.42,('O','two.'):.42,('7','still...'):.55,('4','trash.'):.3,('5','hand.'):.4,('1','one...'):1.15,('1','question.'):.55,('1','wasp?'):.50,('8','bowl...'):.50}
 def edge(a,t0,t1):           # quietest point between two words
     i,j=int(max(0,t0-.03)*SR),int((t1+.03)*SR); j=min(max(j,i+960),len(a)); e=np.convolve(a[i:j]**2,np.ones(480)/480,'same'); return i+int(np.argmin(e))

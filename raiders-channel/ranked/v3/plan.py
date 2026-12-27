@@ -175,6 +175,8 @@ S(w('3.3','and'),Photo('tb402',fx=.5,z=(1.0,1.10),par=0),tr='whip'); t=w('3.3','
 t=w('3.3','penei'); S(t,Mix(3,race40(t+.1,1.5,('TOM BRADY',5.28,'211 LBS'),('PENEI SEWELL',5.09,'331 LBS'),(150,152,165),A[3])),[],tr='whip')
 S(w('3.3','but'),Photo('tbband',fy=.45,z=(1.0,1.08))); S(w('3.3','muscles'),Photo('tbpush',fy=.45,z=(1.0,1.10)),tr='whip'); t=w('3.3','and',2); S(t,Photo('tbtro',at='R',fx=.5,fy=.35,z=(1.0,1.08)),[small('SUPER BOWL WIN AT AGE',62,LC,280,w('3.3','super'),WHT,700),big('43',520,LC,520,w('3.3','forty-three'),WHT,A[3],700)],tr='flash'); hide(w('3.3','super'),w('3.3','most'))
 S(w('3.3','most'),Photo('tbsmile',fy=.4,z=(1.0,1.14)))
+# ======================================================= LIKE AND SUBSCRIBE (about two thirds in)
+t=sec('S'); S(t,Photo('efly',fx=.55,fy=.35,z=(1.0,1.10),punch=.14),[small('ENJOYING THIS?',104,590,170,w('S','enjoying')-.1,WHT,860),likesub(t+.05,w('S','like'),w('S','subscribe'),1000,850,k=1.25)],cap=False,tr='whip',k=3)
 # ======================================================= 2 EXPLOSIVENESS
 t=sec(2); n=w(2,'explosiveness')
 def burst(F,q,n=n):
@@ -256,14 +258,14 @@ teach=lambda x,a,b:[small('YOU CAN TEACH A',68,LC-10,330,a,WHT,620),big(x,220,LC
 S(t,Photo('Weover',at='R',fx=.48,fy=.35,z=(1.05,1.12)),teach('ROUTE',t,w('1.9','route')),cap=False,tr='whip',k=1); S(t2,Photo('Wmline',at='R',fx=.5,fy=.4,z=(1.0,1.08)),teach('BLOCK',t2,w('1.9','block')),cap=False,tr='whip',k=1)
 S(t3,Mix(1,streak,cut('mill',1100,1400,1110,t3,WHT,900,0,zoom=.04,dur=.3)),[big("YOU CAN'T TEACH",200,680,470,w('1.9',"can't"),K,None,960,-3,st=14,sc=WHT),big('THAT',420,680,740,w('1.9','that'),RD,None,960,-3,st=16,sc=WHT)],cap=False,tr='flash',k=1); HIT.append(t3)
 # ======================================================= THE QUESTION + END SCREEN
-t=sec('E'); LAST=WD[-1][2]; TE2=LAST+.55; END=LAST+8.75
+t=sec('E'); LAST=[x for x in WD if x[3]=='E'][-1][2]; TE2=LAST+.55; END=LAST+8.75
 def endbg(F,q):
     P,Q=plate(4),plate(1); F[:]=P[80:80+H,80:80+W]; m=memo('endm',lambda:(lambda a:cv2.fillConvexPoly(a,np.array([(1080,0),(1920,0),(1920,1080),(840,1080)]),255,cv2.LINE_AA))(np.zeros((H,W),np.uint8))); cv2.copyTo(Q[80:80+H,80:80+W],m,F); line(F,(1080,-10),(840,1090),WHT,14)
 S(t,Dark(endbg,cut('Whrav',980,440,1090,t,A[4],-500,0,zoom=.010),cut('hstar',1010,1440,1090,t,WHT,500,0,zoom=.010)),[big('SIZE',320,440,790,w('E.0','size'),WHT,A[4],700,st=12),big('SPEED',320,1440,790,w('E.1','speed'),K,None,860,st=16,sc=WHT),pop(T('OR',110,WHT,False,stroke=14),935,520,w('E.1','beats')),tag('TELL ME WHY ↓',960,985,w('E.1','tell'),RD,90,WHT)],cap=False,tr='flash',k=1); HIT.append(t)
 def frames(F,q):   # empty slots for the two YouTube end-screen elements
     u=q-TE2; e=ease(u/.4); x0,y0,x1,y1=960,300,1800,772; b=box(x1-x0,y1-y0,18,(10,10,14),215,(255,222,0),7); blit(F,b,(x0+x1)/2+600*(1-e),(y0+y1)/2); blit(F,T('WATCH THIS NEXT',62,WHT,sh=.8),(x0+x1)/2+600*(1-e),y0-52)
     cx,cy,r=480,520+500*(1-e),165; cv2.circle(F,(cx,int(cy)),r+8,(12,12,16),-1,cv2.LINE_AA); cv2.circle(F,(cx,int(cy)),r+int(5*math.sin(u*4)),bgr((255,40,30)),10,cv2.LINE_AA); blit(F,T('SUBSCRIBE',66,WHT,sh=.8),cx,cy+r+70)
-S(TE2,Mix(4,frames),[small('SIZE OR SPEED?',110,480,150,TE2+.1,Y,760),small('TELL ME WHY IN THE COMMENTS',56,1000,980,TE2+.35,WHT,1300)],cap=False,tr='whip',k=9)
+S(TE2,Mix(4,frames),[small('SIZE OR SPEED?',110,480,150,TE2+.1,Y,760),small('TELL ME WHY IN THE COMMENTS',56,1000,1022,TE2+.35,WHT,1300),likesub(TE2+.45,w('Z','like'),1e9,1380,872,k=.9,both=False)],cap=False,tr='whip',k=9)
 SH.sort(key=lambda s:s['t']); N=int(END*FPS); S_=[(sec(k),k) for k in ('O','8','7','6','5','4','3','2','1','E')]
 for i,s in enumerate(SH):
     s['d']=(SH[i+1]['t'] if i+1<len(SH) else END)-s['t']

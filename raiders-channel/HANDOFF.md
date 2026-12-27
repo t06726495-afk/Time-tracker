@@ -296,5 +296,6 @@
 - Every narrated video from now on says "If you're enjoying this, like and subscribe" (or close to it) in TWO places: once at 60-75% of the runtime, and once at the end.
 - Write both lines into the script before recording, so nothing has to be re-timed later. Put the middle one between two sections or stories, never in the middle of a play.
 - Shorts (15-25s), planned unless the user says otherwise: on-screen text at 60-75%, short spoken line at the end.
-- NFL_Ranked_8min.mp4 does NOT have the spoken lines (only the on-screen end screen). The user only wanted them added there if it took under a minute. It would not, so it was left as is.
+- Added to the 8-minute NFL video after the user said "okay add it": NFL_Ranked_8min_v2.mp4 (8:09.5). Middle line at 5:29 (67%), after #3 and before #2, with LIKE and SUBSCRIBE buttons pressed on the spoken words. End line over the end screen at 8:01. Everything before 5:29 is unchanged. New section starts: 5:32 #2, 6:15 #1, 7:55 question, 8:01 end screen.
+- likesub() in gfx2.py draws the buttons, reuse it. go2.sh FRAME renders only from that frame on (cut the old part at a keyframe, then concat).
 - Six Short ideas from the long video were offered (Metcalf chase, Mailata, Hill's run that didn't count, Jefferson catch, Wasp, Pickett). Metcalf and Mailata first. Not started, waiting for the user's go.

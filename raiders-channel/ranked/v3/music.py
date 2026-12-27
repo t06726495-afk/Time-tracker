@@ -3,7 +3,7 @@ import numpy as np,json,scipy.io.wavfile as wf
 from scipy.signal import butter,sosfilt,fftconvolve
 SR=48000; WD=json.load(open('words.json')); nm=lambda s:s.lower().strip('.,?!:'); sec=lambda k:[x for x in WD if x[3]==k][0][1]
 def w(s,t,n=0): return [x for x in WD if x[3]==s and nm(x[0])==t][n][1]
-END=WD[-1][2]+8.75; N=int(END*SR)+SR; rng=np.random.default_rng(2)
+LE=[x for x in WD if x[3]=='E'][-1][2]; END=LE+8.75; N=int(END*SR)+SR; rng=np.random.default_rng(2)
 def filt(x,f,kind='low',o=2): return sosfilt(butter(o,f,kind,fs=SR,output='sos'),x)
 def env(n,a,d): t=np.arange(n)/SR; return np.clip(t/a,0,1)*np.exp(-t/d)
 def hz(m): return 440*2**((m-69)/12)
@@ -69,8 +69,8 @@ while T1+b*B2<TE-.02:
 put(dry,boom,Q2,.6); put(dry,cr,Q2,.10); put(wet,cr,Q2,.08); n0=int(TE*SR); dry[n0:]*=0; put(dry,boom,TE,.8); put(dry,cr,TE,.12); put(wet,pad((50,57,62,65),3.0),TE,.8)
 # end screen: a short groove under the question
 b=0
-while WD[-1][2]+.35+b*B2<END-.9:
-    t=WD[-1][2]+.35+b*B2; q=b%8; bar=(b//8)%4; x=mel[b%16]
+while LE+.35+b*B2<END-.9:
+    t=LE+.35+b*B2; q=b%8; bar=(b//8)%4; x=mel[b%16]
     if q==0: put(wet,pad((rf[bar][1],rf[bar][1]+3 if bar in (0,1) else rf[bar][1]+4,rf[bar][1]+7),B2*8+.3),t,.40)
     if x: y=pluck(x,.30,2600); put(dry,y,t,.24); put(wet,y,t,.20)
     if q in (0,3): put(dry,K_,t,.62); put(dry,bass(rf[bar][0],B2*(2.6 if q==0 else 1.0)),t,.40)
