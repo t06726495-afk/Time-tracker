@@ -260,3 +260,18 @@
 - The MMA video has no AI pictures: only photos, cutouts, words, arrows and circles. Use AI images only where a photo can't show the point, and drop them if they look fake.
 - 2026-12-27: new ElevenLabs key works (10,000 credits a month; about 1,950 used on samples). Script v2 is in ranked/script_v2.md. The new opening was recorded with Chris, Brian and Will. Chris measured closest to the MMA narrator (113 Hz, 180 words/min vs 114 Hz). Waiting for the user's voice pick before recording the rest.
 - New facts in v2, checked: Sirianni's quote on Barkley ("I think he's the only one in the world that can do that"), Evans tied Rice for most straight 1,000-yard seasons, Sports Info Solutions found zero correlation between hand size and passing value, SI says a safety had two hands on the Jefferson ball, Miller's second strip sack came in the 4th quarter.
+
+## 2026-12-27 (evening): NFL video v2, vertical Short (sent)
+- The user picked LIAM as the voice and pasted vidIQ feedback on v1: last line garbled, all ranks look the same, open on the hurdle, #1 needs a moment where speed changed a game. They asked for a 9:16 Short under 3:00, dark high-contrast look, rank ladder always visible, stat graphics, a music drop before "Speed", and an end card with the question.
+- File: NFL_Ranked_Short.mp4 (1080x1920, 60fps, 2:57.7, -14 LUFS) plus NFL_Ranked_Short_cover.jpg ("HE'S ONLY #2"). The script used is ranked/v2/script.json; script_v2.md (5 minute version) is superseded.
+- YouTube blocks any Short over 1 minute that gets a Content ID claim, so there is no TV footage and no licensed music: stills moved in two layers, own graphics, own music.
+- Build (code in ranked/v2/):
+  1. rec.py KEY = record a section with ElevenLabs (key is added by the environment, never in the code). voice.py = tighten pauses, speed 1.14x, 0.85s silence before "speed.", writes voice.wav + words.json.
+  2. photos.py = which still and crop each name means (pick.json has the file names). prep.py = upscale (Real-ESRGAN general x4v3, BSD-3), cut out the player (IS-Net), save mask.
+  3. veng.py = engine (photo with the player moving in front of the background, cutouts, text, counters). gfx.py = stat graphics. plan.py = all 94 shots, each timed to a spoken word with w(section, word, nth).
+  4. render.py sheet A B .7 = contact sheet of shots; render.py part A B out.mp4 = frames A to B. Run 4 parts at once, then concat.
+  5. music.py = soundtrack made from scratch (no samples). mix.py = voice + ducked music + soft whooshes on cuts. cover.py = cover.
+- Safe zones used: main text x 110-910, y 180-1480. The bottom 400 px and the right edge are covered by the Shorts buttons.
+- Trimmed from vidIQ's script for time: "bigger target / longer legs", "the play didn't even count", "the defense backs up". Added on-screen: Evans' yards for all 11 seasons (StatMuse, Buccaneers.com, Fox Sports).
+- Photos and audio are not in the repo (it is public).
+- Next: ask for the retention graph after a day or two. Look at 0-3s, the #8 section, and whether people stay for the drop at 2:19.

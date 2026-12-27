@@ -50,3 +50,9 @@
 - 2026-12-27: Chatterbox over 40+ lines: split the script between two processes instead of recording every line twice, then redo only the lines with wrong words or a median pitch above ~160 Hz.
 - 2026-12-27: Whisper writes numbers as digits ("6'5\"", "23.24"). Map number words to digits before matching, or on-screen numbers appear at the wrong time.
 - 2026-12-27: BiRefNet needs ~8 GB for one cutout and can kill other jobs. IS-Net (isnet-general-use.onnx) does the same job in under 5 GB at one thread and the edges are good enough.
+- 2026-12-27: vidIQ's notes on v1 of the ranked video: a white layout that repeats for every rank reads as boring, a title card is a weak opening, and #1 must be the best part. Give each rank its own title animation and its own stat graphic, open on the wildest play, and make #1 look and sound different.
+- 2026-12-27: Stills can feel like footage: upscale, cut the player out, and move the player slightly faster than the background. Add a small punch-in on every cut.
+- 2026-12-27: Put big numbers on the chest or below (y 1000-1300), never at the top of a vertical photo: that is where faces are.
+- 2026-12-27: Closures in a shot list: bind times as default arguments (lambda F,q,t=t). Otherwise every shot uses the last value of t and things silently vanish.
+- 2026-12-27: Local AI image generation on this machine's CPU takes about 4 minutes per step. Not worth it: a drawn hand and real photos looked better anyway.
+- 2026-12-27: Thumbnails from other videos can carry their own words ("BREAKDOWN", player names). Check every photo at full size for leftover graphics.
