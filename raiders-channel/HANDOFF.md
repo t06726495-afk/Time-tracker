@@ -298,4 +298,13 @@
 - Shorts (15-25s), planned unless the user says otherwise: on-screen text at 60-75%, short spoken line at the end.
 - Added to the 8-minute NFL video after the user said "okay add it": NFL_Ranked_8min_v2.mp4 (8:09.5). Middle line at 5:29 (67%), after #3 and before #2, with LIKE and SUBSCRIBE buttons pressed on the spoken words. End line over the end screen at 8:01. Everything before 5:29 is unchanged. New section starts: 5:32 #2, 6:15 #1, 7:55 question, 8:01 end screen.
 - likesub() in gfx2.py draws the buttons, reuse it. go2.sh FRAME renders only from that frame on (cut the old part at a keyframe, then concat).
-- Six Short ideas from the long video were offered (Metcalf chase, Mailata, Hill's run that didn't count, Jefferson catch, Wasp, Pickett). Metcalf and Mailata first. Not started, waiting for the user's go.
+- Six Short ideas came out of the long video. The user asked for the 3 best and set the format (next section). Unused: Hill's run that didn't count, Jefferson's catch, Wasp, Pickett.
+
+## Three Shorts that push the 8-minute video (2026-12-27, delivered)
+- FORMAT the user asked for: the hook IS the story, boom, then "that's only the 4th biggest physical advantage", then "watch the full video to see the rest". Try different versions of that tease.
+- Files: Short_1_Saquon (0:22, "only the second biggest"), Short_2_Mailata (0:26, "only the fourth biggest, guess what beat it"), Short_3_Metcalf (0:26, "not even the fastest guy on my list, that guy's run didn't even count"). Each has a cover. Packages in ranked/shorts/POST.md.
+- Wasp was swapped out: it is about speed, which is #1, so it would spoil the long video. Never name #1 in a Short.
+- Like/subscribe: buttons on screen at about 65-75%, spoken line at the end, buttons pressed on the words.
+- Code: ranked/shorts/. SK=B|J|M picks the Short. voice.py reuses Liam's lines from the long video (v3/voice.wav + words.json) and only the new hooks/teases were recorded. go.sh B J M renders in about 2 minutes, chk.sh NAME checks a finished file.
+- ElevenLabs free plan: only 2 requests at the same time. By my own count about 300 credits are left this month.
+- Next: ask how each Short did after 2 days (viewed vs swiped away, and how many people went on to the long video), then make more in the version that worked best.

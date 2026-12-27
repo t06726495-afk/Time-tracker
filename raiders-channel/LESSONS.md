@@ -62,3 +62,6 @@
 - 2026-12-27: Widescreen: keep the player on one side and the text in the empty side. Text in the middle of a full photo lands on a face or a jersey number most of the time. Look at contact sheets of every shot before the full render.
 - 2026-12-27: TV stills often have half a network logo at the edge once cropped. Frame a little tighter so nothing is cut in half.
 - 2026-12-27: Script checklist: like/subscribe line at 60-75% AND at the end (user's standing rule). Check for both before recording the voice. The 8-minute NFL video went out without a spoken one because the pasted script had none.
+- 2026-12-27: Shorts that push a long video: tell the whole story first, then "that's only #N", and never name what is #1. The tease has to leave a question open.
+- 2026-12-27: When the user asks for something small in the middle of a job (tags), answer that first and on its own. Do not bury it under the next build step.
+- 2026-12-27: Shorts layout: labels at y 1230 (under the players), captions at 1362, like/subscribe buttons left of x 920 so YouTube's icons do not cover them. Labels at the top landed on helmets.
