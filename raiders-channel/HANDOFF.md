@@ -331,3 +331,10 @@
 - CLIPS: public X posts download in 1080p with yt-dlp and no login (user approved x.com, api.x.com, video.twimg.com on 2026-12-30). Find posts with a web search limited to x.com, or the user pastes links. Posts from the NFL account are the cleanest. NFL Plus and ESPN Aus posts failed.
 - Already found (post IDs): Miami TD 2099250879039713588, Rams sideline catch 2114475459605942773 (second half is a replay), Rams TD 2114492709000102117, Seahawks catch and run 2122113545580249133, Denver 68-yard TD 2124635264018772035 (no scoreboard) or 2124635137446957245 (scoreboard), mic'd up version 2124983148551209008 (burned-in captions).
 - Still missing: anything from the last four games (Titans TD run, Broncos 20-yard shovel pass TD, Browns catch). Never put older clips under those games' stat cards.
+- FOUND (2026-12-30): Titans 7-yard TD run = NFL post 2137304789293961325 (7.0s). Broncos 20-yard shovel pass TD = NFL post 2134783057052000716 (14.3s). Both 1080p, live angle. Browns 31-yard screen catch not found, so use a stat card only for the Browns and Chargers games.
+
+## Automatic clip finder: clips/clips.py (2026-12-30)
+- Yahoo Sports live blogs embed the NFL's and Raiders' own X posts. clips.py reads the blog pages, lists every post with its text, downloads the matches in 1080p and makes sheet.jpg. Find the blog with a web search limited to sports.yahoo.com ("Raiders vs X live updates Week N").
+- Needs yt-dlp, ffmpeg and Pillow, plus these hosts, all approved by the user: x.com, api.x.com, video.twimg.com, sports.yahoo.com, t.co.
+- It only finds plays that were posted, and only gives what the post shows. Check the sheet for replays before cutting.
+- Turned down: Apify/Dumpling (they get around YouTube's block) and NFL.com (the tool poses as the NFL's own player). Next Raiders game: Jan 3 at Arizona.
