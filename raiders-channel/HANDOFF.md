@@ -343,3 +343,8 @@
 - Files in jeanty/: rec.py (voice), interp.py + segs.txt (30 to 60 fps), snd.py then fixw.py (sound, word times), ed.py (picture; needs veng/gfx/gs and the Montserrat fonts from the NFL Shorts engine). Clips come from clips/clips.py and the X post IDs above. POST.md is the package.
 - Voice: Liam, 192 credits. That used up this month's free ElevenLabs credits (1 left). Use Chatterbox until they reset.
 - Script: "You guys said Jeanty was a bust. Look at him now. Last 4 games? 108. 83. 125. 157. 7th in the NFL in total yards. And he broke a 43 year old Marcus Allen record. Still a bust? Like and follow."
+
+## Saquon Short, first numbers (2026-12-29, about 3.5 hours after posting, user screenshot)
+- About 1k views (user), 581 engaged views, 53.1% stayed / 46.9% swiped, 0:15 average of 22.1s (about 68%), 12 likes, 0 shares. Growth went flat after about 2 hours.
+- Read: views are in the channel's normal range (median about 1,130), so no sign of an account block. Those who stay watch well; the opening loses nearly half. Possible cause, not proven: it opens on a still photo.
+- Next: hold Mailata and Metcalf until their first 2 seconds use real footage (try X). Still need the brother's stayed/swiped number.
