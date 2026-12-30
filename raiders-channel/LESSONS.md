@@ -66,3 +66,6 @@
 - 2026-12-27: When the user asks for something small in the middle of a job (tags), answer that first and on its own. Do not bury it under the next build step.
 - 2026-12-27: Shorts layout: labels at y 1230 (under the players), captions at 1362, like/subscribe buttons left of x 920 so YouTube's icons do not cover them. Labels at the top landed on helmets.
 - 2026-12-30: YouTube downloads are blocked from the cloud session, but public X posts work (1080p, no login). Try X before asking the user to screen record.
+- 2026-12-30: Optical-flow 60fps ghosts on close-ups and fast pans (double helmets). Repeat frames on those shots and use flow only on steady wide shots. Check frames at full size.
+- 2026-12-30: ElevenLabs v3 charges 1 credit per character. Digits ("108") cost less than words and are read correctly. Its word times drift near the end, so time captions from a whisper pass.
+- 2026-12-30: Let the announcer talk during silent stretches of a play and caption the call in silver with quote marks. Move the clip start so the call isn't cut off.

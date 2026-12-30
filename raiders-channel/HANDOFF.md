@@ -338,3 +338,8 @@
 - Needs yt-dlp, ffmpeg and Pillow, plus these hosts, all approved by the user: x.com, api.x.com, video.twimg.com, sports.yahoo.com, t.co.
 - It only finds plays that were posted, and only gives what the post shows. Check the sheet for replays before cutting.
 - Turned down: Apify/Dumpling (they get around YouTube's block) and NFL.com (the tool poses as the NFL's own player). Next Raiders game: Jan 3 at Arizona.
+
+## Jeanty Reel built (2026-12-30), waiting for the user to post
+- Files in jeanty/: rec.py (voice), interp.py + segs.txt (30 to 60 fps), snd.py then fixw.py (sound, word times), ed.py (picture; needs veng/gfx/gs and the Montserrat fonts from the NFL Shorts engine). Clips come from clips/clips.py and the X post IDs above. POST.md is the package.
+- Voice: Liam, 192 credits. That used up this month's free ElevenLabs credits (1 left). Use Chatterbox until they reset.
+- Script: "You guys said Jeanty was a bust. Look at him now. Last 4 games? 108. 83. 125. 157. 7th in the NFL in total yards. And he broke a 43 year old Marcus Allen record. Still a bust? Like and follow."

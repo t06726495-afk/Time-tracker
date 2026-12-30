@@ -1,0 +1,7 @@
+rams ../yt/x/2114475459605942773.mp4 6.75 2.2
+den11 ../yt/x/2124635264018772035.mp4 3.0 6.55
+den15 ../jt/Jeanty_TD_vs_Broncos.mp4 5.7 3.3
+ten ../jt/Jeanty_TD_vs_Titans.mp4 2.3 3.9
+sea ../yt/x/sea_W10.mp4 5.9 2.9
+ramstd ../yt/x/2114492709000102117.mp4 2.6 3.6
+mia ../yt/x/2099250879039713588.mp4 6.0 2.0
