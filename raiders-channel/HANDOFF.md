@@ -323,3 +323,11 @@
 - Day 27 lost over half its viewers between about 5 and 11 seconds. Check that window on every Short.
 - Metricool is connected to the right channel (free plan). It needs a public link to the video file. GitHub releases are blocked for this session, and the user said NO to committing video files to this public repo (a copy stays in the history). Never do that. The user posts by hand for now. Saquon was not up as of 2026-12-30 01:14 UTC.
 - Untested option: the user links Google Drive inside Metricool, puts the video in Drive and shares the link. That is about as much work as uploading by hand.
+
+## Jeanty "They called him a bust" Reel for the Raiders Instagram (2026-12-30, script drafted, not built)
+- User's idea: people said Jeanty was a bust, look at him now, stat cards since the Cleveland game, 7th in total yards.
+- Checked totals: Browns 42 rush + 66 rec = 108, Chargers 54+29 = 83, Broncos 39+86 = 125 (1 receiving TD), Titans 101+56 = 157 (1 rushing TD). 473 in 4 games. Season 1,439 total yards (695 rush, 744 rec), 7th in the NFL on StatMuse. Broke Marcus Allen's 43-year-old Raiders record for total yards in a player's first two seasons (2,760). RE-CHECK the rank after Jan 3 (at Arizona). Say "total yards", never just "yards".
+- Script (~20s): "They called Ashton Jeanty a bust. Look at him now. Last four games. 108 yards. 83. 125. 157. That's seventh in the whole NFL in total yards. And he just broke a Marcus Allen record that stood for 43 years. So who's still calling him a bust? If you never doubted him, like and follow."
+- CLIPS: public X posts download in 1080p with yt-dlp and no login (user approved x.com, api.x.com, video.twimg.com on 2026-12-30). Find posts with a web search limited to x.com, or the user pastes links. Posts from the NFL account are the cleanest. NFL Plus and ESPN Aus posts failed.
+- Already found (post IDs): Miami TD 2099250879039713588, Rams sideline catch 2114475459605942773 (second half is a replay), Rams TD 2114492709000102117, Seahawks catch and run 2122113545580249133, Denver 68-yard TD 2124635264018772035 (no scoreboard) or 2124635137446957245 (scoreboard), mic'd up version 2124983148551209008 (burned-in captions).
+- Still missing: anything from the last four games (Titans TD run, Broncos 20-yard shovel pass TD, Browns catch). Never put older clips under those games' stat cards.

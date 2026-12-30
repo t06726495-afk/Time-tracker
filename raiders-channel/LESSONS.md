@@ -65,3 +65,4 @@
 - 2026-12-27: Shorts that push a long video: tell the whole story first, then "that's only #N", and never name what is #1. The tease has to leave a question open.
 - 2026-12-27: When the user asks for something small in the middle of a job (tags), answer that first and on its own. Do not bury it under the next build step.
 - 2026-12-27: Shorts layout: labels at y 1230 (under the players), captions at 1362, like/subscribe buttons left of x 920 so YouTube's icons do not cover them. Labels at the top landed on helmets.
+- 2026-12-30: YouTube downloads are blocked from the cloud session, but public X posts work (1080p, no login). Try X before asking the user to screen record.
