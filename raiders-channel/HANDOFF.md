@@ -321,3 +321,5 @@
 - Three older long videos (now private) got 12, 42 and 13 views. Long videos have never been pushed on this channel. No uploads Dec 17 to 26.
 - Judge Saquon, Mailata and Metcalf against about 1,130 views and 61% watched. Then look at whether the long video gains views from them.
 - Day 27 lost over half its viewers between about 5 and 11 seconds. Check that window on every Short.
+- Metricool is connected to the right channel (free plan). It needs a public link to the video file. GitHub releases are blocked for this session, and the user said NO to committing video files to this public repo (a copy stays in the history). Never do that. The user posts by hand for now. Saquon was not up as of 2026-12-30 01:14 UTC.
+- Untested option: the user links Google Drive inside Metricool, puts the video in Drive and shares the link. That is about as much work as uploading by hand.
