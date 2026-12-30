@@ -308,3 +308,11 @@
 - Code: ranked/shorts/. SK=B|J|M picks the Short. voice.py reuses Liam's lines from the long video (v3/voice.wav + words.json) and only the new hooks/teases were recorded. go.sh B J M renders in about 2 minutes, chk.sh NAME checks a finished file.
 - ElevenLabs free plan: only 2 requests at the same time. By my own count about 300 credits are left this month.
 - Next: ask how each Short did after 2 days (viewed vs swiped away, and how many people went on to the long video), then make more in the version that worked best.
+
+## YouTube stats and posting setup (2026-12-30, in progress)
+- The user asked for this, so it is an exception to "no connectors". Free only. NFL channel only.
+- Stats first: analytics/Code.gs + analytics/appsscript.json go in a Google Sheet the user owns (Extensions > Apps Script). Read-only on YouTube, runs daily, fills the tabs Videos, Traffic, Retention, Daily, Status. Claude reads the sheet with the Google Sheets connection. Tested with fake data only, not on the real channel yet.
+- Check the Status tab first: right channel name, and any "Not available" lines. If it picks the wrong channel (brand account problem), stop and fix that first. Never put the sheet link or ID in this public repo.
+- "Viewed vs. swiped away" is not collected, so ask for a screenshot.
+- Posting second: Metricool (free plan about 20 posts a month) can upload as Unlisted, then the user makes it public. Our own uploader would be locked to private by YouTube. Never upload without the user's OK for that video.
+- Long video at about 2 days 4 h: 49 impressions, 4 views, 36 s average, 100% browse. No Shorts were posted before then. The user said they would post Saquon by hand.
