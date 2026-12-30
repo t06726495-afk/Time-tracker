@@ -316,3 +316,8 @@
 - "Viewed vs. swiped away" is not collected, so ask for a screenshot.
 - Posting second: Metricool (free plan about 20 posts a month) can upload as Unlisted, then the user makes it public. Our own uploader would be locked to private by YouTube. Never upload without the user's OK for that video.
 - Long video at about 2 days 4 h: 49 impressions, 4 views, 36 s average, 100% browse. No Shorts were posted before then. The user said they would post Saquon by hand.
+- WORKING (2026-12-30): the script ran on the right channel and Claude can read the sheet (the user shared it with the account Claude uses). It refreshes about 8am Pacific. Impressions and click rate are not supported by this API, so ask for screenshots of those and of "viewed vs. swiped away".
+- Baseline from the sheet: the 30-day challenge Shorts (Nov 15 to Dec 16) got 32,623 views, median about 1,130, best 1,498, 29 of 30 over 750, almost all from the Shorts feed. They gained 42 subs, 27 of them in the first 10 days. Median watched 61%. So the channel is NOT dead or shadow banned. Nothing broke out past 1,500.
+- Three older long videos (now private) got 12, 42 and 13 views. Long videos have never been pushed on this channel. No uploads Dec 17 to 26.
+- Judge Saquon, Mailata and Metcalf against about 1,130 views and 61% watched. Then look at whether the long video gains views from them.
+- Day 27 lost over half its viewers between about 5 and 11 seconds. Check that window on every Short.
