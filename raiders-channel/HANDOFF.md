@@ -391,3 +391,4 @@ Method: 53 YouTube searches with yt-dlp (`ytsearch30:`), kept videos with 10x+ m
 4. NFL Superstars Nobody Wanted in College <- Past Interference, "Heisman Winners Who Never Played in the NFL", 169k on 650. Single-player versions are big; no big list found.
 5. What If the NFL Draft Never Existed? <- Dalton's Ideas, "What if the NFL Expanded to 36 Teams?", 210k on 6,490. Nearly empty.
 Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), fallen powerhouses, banned plays, team names, realigned divisions, players drafted before X.
+- 2026-12-31: the user pasted advice on free script skills and transcript MCPs. Read youtube-agent-skill and kept its useful rules in newchannel/PLAYBOOK.md. No MCP or connector added: transcripts already work through yt-dlp for some videos. claude-youtube wasn't looked at. Still waiting on which of the 5 ideas to script first (recommended: Lost Everything).
