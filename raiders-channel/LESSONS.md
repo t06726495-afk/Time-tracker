@@ -78,3 +78,6 @@
 - 2026-12-31: Real scoreboards in photos make claims too. A "game over" shot had 0:03 on the clock while the story happens with almost nine minutes left. Check the clock and score in every still, or crop them out.
 - 2026-12-31: Test any audio change by measuring the whole track, not just the overall loudness. A leveler bug silenced most of the mix, and the overall number still looked normal (-14.1).
 - 2026-12-31: White flash cuts go on top of the captions, or the caption's dark strip blinks on every flash.
+- 2026-12-31: Hits placed exactly on a word hide the word. After adding effects, run the finished sound through whisper again and lower whatever eats a word.
+- 2026-12-31: Build the opening as its own piece, so it can be redone without touching the other ten minutes.
+- 2026-12-31: Before giving up on free sounds because sites are blocked, search npm. Whole CC0 effect libraries are published there.

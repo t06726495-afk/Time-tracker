@@ -1,6 +1,6 @@
 # render.py: captions, name tag, transitions; frame(t); python3 render.py part A B out.mp4 | sheet out.jpg i0 i1 frac | at t1 t2 ...
 import sys,subprocess
-from plan import *
+import os; exec("from %s import *"%os.environ.get("PLAN","plan"))
 def caps():   # one line at a time: phrases first, long phrases split into even halves
     P=[];cur=[]
     for i,q in enumerate(WD):
@@ -72,6 +72,7 @@ def frame(t):
     if s['lab'] and k in TT and t>=TT[k]: nametag(F,t,k,TT[k])
     if s['cap']: caption(F,t,k)
     if tr=='flash' and u<.20: flash(F,.75*(1-u/.20)**2)
+    for f in s.get('fx',()): f(F,t)
     return F
 def part(a,b,out):
     p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-threads','1','-g','120',out],stdin=subprocess.PIPE)

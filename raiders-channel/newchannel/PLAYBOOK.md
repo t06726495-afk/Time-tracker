@@ -23,6 +23,17 @@ Built from four football videos that did far better than their channel size, plu
 6. Like/subscribe: a short line at 60-75% and again at the end.
 7. Five hook options, pick by reading them out loud. Don't trust hookscore.py: it rated the 1.7M video's opening 48, "WEAK", and its own notes say it barely separates hits from misses.
 
+## The opening and the sound (the user's standard from 2026-12-31)
+Taken from two football videos the user sent (a Madden franchise video and a "levels of NFL draft busts" video). Use on every long video.
+- First 30 seconds: a new picture every 0.4-1.3 seconds, one big word per beat, a hit or whoosh on every cut. Say the topic in the first sentence, stack the wildest facts, then drop the music for the turn ("Then... they lost it all").
+- End the opening on the open question, half a second of near silence, then the first title card with a boom.
+- Pictures that appear in a row each get their own click. Things that leave get a different sound.
+- Riser into every title card, then a boom. The riser is quiet, because he's still talking.
+- Small sounds tied to what's on screen: stamp thud, typing, page turn, lock, counter ticks, mouse clicks on like/subscribe.
+- Loudness: big hits about as loud as the voice, whooshes a bit under, clicks well under. Everything above the deep bass drops while he talks, or the hit eats the word ("ALL" and "guess" both vanished in the first mix).
+- No effects on injuries, illness or death.
+- Free sounds: npm package `@fastmotion/sfx` (320 effects, CC0, no credit needed). Each file lists the exact moment it lands. The ElevenLabs key has no permission for sound effects.
+
 ## Learned from the vidIQ pass on video 1 (2026-12-31)
 vidIQ said its reasons were general advice, not YouTube data. So the fact rules are firm, and the retention ideas stay "to test" until our own graphs back them up.
 

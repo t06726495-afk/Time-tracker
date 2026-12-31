@@ -1,11 +1,23 @@
 # 7 College Football Stars Who Lost Everything Before the NFL
 
-## Opening
-[ON SCREEN: seven dark silhouettes. Each accolade lights one up.]
-One of these players won the Heisman Trophy. One scored the winning touchdown in a national championship game as a freshman. One signed a contract worth up to six million dollars while the NFL still wouldn't let him in.
+## Opening (v2: fast, 30 seconds, 24 shots, a hit or whoosh on every one)
+[ON SCREEN: all seven players in three seconds, one picture per beat. "7 / COLLEGE STARS / TAKE OVER THE NFL" slams on.]
+These seven college stars were supposed to take over the NFL.
 
-[ON SCREEN: six silhouettes go dark. One stays lit.]
-All seven looked like they were headed for the NFL. Put together, they played 15 regular season games. And all 15 belong to one guy, who's probably not the one you'd guess.
+[ON SCREEN: the Heisman, the real catch, a dark figure with TITLE-WINNING TOUCHDOWN, then FRESHMAN across the whole screen.]
+One won the Heisman. One made a catch nobody could believe. One scored the touchdown that won a national title... as a freshman.
+
+[ON SCREEN: a contract gets signed, money counts to $6,000,000, then the NFL's door locks.]
+And one signed for up to six million dollars, before the NFL would even let him in.
+
+[ON SCREEN: music stops. Seven pictures click into place, then go dark one by one. THEY LOST IT ALL.]
+Then... they lost it all.
+
+[ON SCREEN: a counter fills 15 of the 17 games in one season. NOT EVEN ONE FULL SEASON. Then a giant 15.]
+Put all seven together, and they played 15 regular season games in the NFL. Fifteen.
+
+[ON SCREEN: seven dark figures land one by one. A spotlight jumps between them, slows down, and goes out. Half a second of silence.]
+And every single one belongs to the same guy. He's probably not the one you'd guess.
 
 ## Number 7: Michael Dyer
 [ON SCREEN: championship game, tied 19-19, clock just over two minutes. Freeze as he rolls over the tackler.]

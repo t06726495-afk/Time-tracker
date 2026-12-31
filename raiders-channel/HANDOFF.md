@@ -417,3 +417,11 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - NOT branded with a channel name, because the name isn't confirmed. The channel gets made Sunday Jan 3, first post about a week later.
 - The free ElevenLabs plan has no commercial license. Fine now, matters once the channel earns.
 - Next: the user's notes, one Short from this video, then the channel kit.
+
+### "Lost Everything" v2: new opening and sound effects (2026-12-31, sent)
+- The user sent two videos and asked for their risers, clicks and whooshes, plus a super exciting opening. This replaces the older "only a whoosh on cuts" rule for the new channel.
+- 11:13 long. New 30-second opening (24 shots, was 6), new Liam takes (392 credits, about 1,900 left this month), a fast beat of its own, about 470 effects in total (143 in the opening).
+- Code: plan_i.py (opening), voice_new.py, music2.py, mix2.py, sfx.py, events.py (reads the time of every graphic so effects land on it), go_i.sh, join.sh. The rest of the video was not re-rendered.
+- The stories start 4.75 seconds later than in v1. Chapter times in POST.md are updated.
+- Checks: 97.7% of the script heard correctly in the final sound (the misses are numbers and names), -14.1 LUFS, no effects during Prothro's injury or the Ernie Davis story except one low boom on his title card.
+- Next: the user's notes, one Short from this video, then the channel kit.

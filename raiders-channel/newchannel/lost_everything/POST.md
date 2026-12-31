@@ -11,14 +11,14 @@ These seven looked like sure things. Put together, they played 15 NFL regular se
 If you could give one of them a full, healthy NFL career, who are you picking?
 
 0:00 15 games between them
-0:25 Number 7: Michael Dyer
-1:36 Number 6: Tyrone Prothro
-2:58 Number 5: Ryan Perrilloux
-4:16 Number 4: Marcus Lattimore
-5:28 Number 3: Maurice Clarett
-7:27 Number 2
-9:02 Number 1
-10:25 Who would you pick?
+0:30 Number 7: Michael Dyer
+1:41 Number 6: Tyrone Prothro
+3:03 Number 5: Ryan Perrilloux
+4:20 Number 4: Marcus Lattimore
+5:33 Number 3: Maurice Clarett
+7:31 Number 2
+9:07 Number 1
+10:30 Who would you pick?
 
 Voice: elevenlabs.io
 Game footage and photos belong to their owners (ABC, ESPN, CBS, the NFL and the schools) and are used here for commentary. Not affiliated with the NFL, the NCAA or any team.
