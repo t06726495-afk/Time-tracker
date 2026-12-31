@@ -76,7 +76,7 @@ Pack: npm `@fastmotion/sfx` (320 sounds, CC0). Extra: Openverse, CC0 only, if `a
 
 `sounds_example.json` is a plan that passed the check: `[sound, second it hits, volume against the song in dB, longest length in seconds or null]`. The volumes only fit that song part: check a new song or new cuts with `heard.py` and adjust.
 
-`mix.py sounds.json song.m4a v.mp4 FINAL.mp4 FINAL-no-music.mp4` makes both versions at about -14 LUFS. `heard.py sounds.json song.m4a` shows whether each effect stands out of the song. About +3 to +7 dB in its best band is enough for a whoosh.
+`mix.py sounds.json song.m4a v.mp4 FINAL.mp4` makes the finished video at about -14 LUFS. `heard.py sounds.json song.m4a` shows whether each effect stands out of the song. About +3 to +7 dB in its best band is enough for a whoosh.
 
 ## 5. Listening check, every edit
 
@@ -94,4 +94,4 @@ You cannot hear, so never say it sounds good without running this.
 
 ## 6. Send it
 
-Send the full version and the no-music version. Then, in plain words: title, description, pinned comment, what sounds were added, what the check found, the source links and the riskiest clips. Ask the user to listen once with headphones and once on their phone.
+Send only the finished video with the song, no no-music copy unless the user asks for one. Then, in plain words: title, description, pinned comment, what sounds were added, what the check found, the source links and the riskiest clips. Ask the user to listen once with headphones and once on their phone.
