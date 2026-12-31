@@ -85,3 +85,27 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 - When a Short jumps back in time, say it out loud ("Three weeks earlier") and show it big. A small label is not enough.
 - Leave the best play alone: one name card, captions, no other big words on top of it.
 - New line needed but no credits? Look for the words in old recordings first (splice.py). Join words from lines that start the same way.
+
+## One-person crime story (studied 2026-12-31, sent by the user)
+"How a College Football Star Became FBI's Most Wanted" by Adam Wienckowski, 21:44, 1.46M views (checked). The user says the channel has under 5k subs (not checked).
+
+**His own channel is the lesson.** Same maker, same quality, 8 videos:
+- Hits: Owen Hanson 1.4M, Pablo Escobar and Colombian football 954k, the hunt for Tom Brady's stolen jersey 884k. One person or one object, a sport everybody knows, and a crime.
+- Misses: "I Exposed the NFL's Darkest Secret" 46k, WWE owner 20k, "I Exposed the UFC's Shady Secret" 10k, DraftKings 2.6k. A business or an issue, not a person in trouble.
+
+**What to copy (measured from the first 5.5 minutes):**
+- Opens on the most dangerous minute of the story, late in it (0:00-0:41): who, where, what he owes, then "One wrong word and he's dead. The question is, how did he get here?" The scene only comes back at about 14:59, so the question stays open for two thirds of the video.
+- "One wrong word" is white text on black, nothing else, then one picture. Biggest line = emptiest screen.
+- Slower than ours: 134 words a minute in the opening (ours is 163 overall). A new shot about every 2 seconds in the opening, 2.5-3.4 after. The cuts carry the speed, not the voice.
+- The person tells about half of it himself, from old interviews. That is why it feels real.
+- Money and deadlines go up all the way: $75,000 a day, $1M a day, owes $3.2M, owes $4M.
+- Each chapter ends on the next problem ("why keep taking a cut when he can run the whole business?").
+- Objects as graphics: labeled bottles, a stopwatch stopping at 4.60, a sealed envelope from each school, a tryout list on a door with one name.
+- One joke for a light moment: a game-style "Achievement unlocked: First crime committed".
+- Years and places on screen at every jump in time.
+- Says "according to Owen" and "he claims" when only he can back it up.
+
+**What not to copy:**
+- The title stretches it. He was a walk-on, third-string tight end, and we found nothing saying he was on the FBI's Most Wanted list. Same problem as our Pickett line.
+- Some pictures look AI-made (the kid in the driveway, the men with guns at the table). Our rule: use one only if it can pass.
+- Long interview clips from other people's podcasts are the biggest claim risk. Keep them short and talk over the point.

@@ -462,3 +462,8 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - v3 (2026-12-31): the user sent a revised script for all three. Added "Three weeks earlier" (Prothro) and "Denver still drafted him in the third round" (Clarett), changed "But that isn't the end. And in September" to "But in September", and Dyer now ends "And that's only number seven". All free: splice.py joins words Liam already said. Two big text cards came off The Catch so the play has room.
 - Rank numbers in the user's note (Prothro 4, Clarett 2) came from an older order. The long video has Prothro 6 and Clarett 3, so nothing changed there.
 - Instagram versions exist too (ig.sh NAME): "Follow for more" and "Full countdown on YouTube, link in bio". Instagram for the new channel still waits until it grows, so these are just ready.
+
+### Reference video: Owen Hanson documentary (2026-12-31)
+- User: "this video was pretty good and has 1.5 million views on a channel ith less than 5k subs". They sent the link, the transcript and 3 screen recordings. They didn't ask for a video. Breakdown is in newchannel/PLAYBOOK.md ("One-person crime story").
+- Offered as a next long video: Nevin Shapiro, the Miami booster. Facts found so far: about $930M Ponzi scheme behind a grocery business, 20 years in 2011, told Yahoo Sports he gave benefits to 72 athletes (his claim), commuted by Biden in December 2024. Competition: one 679k video (Pablito's Way), then almost nothing over 51k. Long interviews of him exist. Don't name players as guilty of anything.
+- Backups: Darryl Henley (41 years, plot against his own judge; biggest video 208k). Sam Hurd is crowded (1.6M and 441k).
