@@ -69,3 +69,4 @@
 - 2026-12-30: Optical-flow 60fps ghosts on close-ups and fast pans (double helmets). Repeat frames on those shots and use flow only on steady wide shots. Check frames at full size.
 - 2026-12-30: ElevenLabs v3 charges 1 credit per character. Digits ("108") cost less than words and are read correctly. Its word times drift near the end, so time captions from a whisper pass.
 - 2026-12-30: Let the announcer talk during silent stretches of a play and caption the call in silver with quote marks. Move the clip start so the call isn't cut off.
+- 2026-12-31: Give the context that changes what a fact means. The ranking video said Kenny Pickett took the last snap of a Super Bowl and left out that he was the backup. True, but the user said it made the video feel iffy. If a viewer who knows the story would say "yeah, but", the "but" goes in the script. No comment bait built on half a fact.

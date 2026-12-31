@@ -392,3 +392,10 @@ Method: 53 YouTube searches with yt-dlp (`ytsearch30:`), kept videos with 10x+ m
 5. What If the NFL Draft Never Existed? <- Dalton's Ideas, "What if the NFL Expanded to 36 Teams?", 210k on 6,490. Nearly empty.
 Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), fallen powerhouses, banned plays, team names, realigned divisions, players drafted before X.
 - 2026-12-31: the user pasted advice on free script skills and transcript MCPs. Read youtube-agent-skill and kept its useful rules in newchannel/PLAYBOOK.md. No MCP or connector added: transcripts already work through yt-dlp for some videos. claude-youtube wasn't looked at. Still waiting on which of the 5 ideas to script first (recommended: Lost Everything).
+
+### New channel, video 1: "Lost Everything" script v1 (2026-12-31, sent, waiting for the user's notes)
+- Files: newchannel/lost_everything/SCRIPT.md (spoken lines + on-screen notes) and SOURCES.md (links per player, what was left out and why).
+- Order: Dyer, Perrilloux, Dupree, Prothro, Lattimore, like/subscribe at 64%, Clarett, Davis. About 1,740 words, about 11.5 min spoken, near 12 with pauses. A little under the 12-14 target on purpose: no padding.
+- Dupree did reach the NFL (15 games), so the opening turns that into the mystery. The other six played zero regular season games.
+- Facts were checked through search results. Before recording: check the Ernie Davis quote against the magazine page.
+- Next: user notes, then the voice decision (Liam after credits reset, a paid plan, or the user's own voice), then photos and clips. Voice needs about 9,500 ElevenLabs credits, which is nearly a whole free month.

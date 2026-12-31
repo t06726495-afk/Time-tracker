@@ -1,0 +1,22 @@
+# Sources (checked December 31, 2026, through search results, not by opening every page)
+
+**Dyer:** [title game, 143 yards, Bo Jackson record](https://auburntigers.com/news/2011/01/10/tigers-are-bcs-national-champions) | [suspended](https://www.kait8.com/story/16306541/auburn-running-back-suspended-for-chick-fil-a-bowl/) | [traffic stop, no charges](https://www.espn.com/college-football/story/_/id/8214692/) | [dismissed](https://www.cbssports.com/college-football/news/arkansas-state-rb-michael-dyer-dismissed-from-the-team/) | [Raiders contract and cut date](https://www.spotrac.com/nfl/player/_/id/17446/michael-dyer)
+
+**Perrilloux:** [SEC title game MVP](https://lsusports.net/news/2007/12/01/1330922/) | [LSU dismissal](https://lsusports.net/news/2019/07/11/1456048-2) | [2005 recruiting, McCoy](https://www.espn.com/blog/colleges/texas/insider/post?id=1423) | [career](https://geauxpreps.com/home/long-winding-path-takes-former-east-st-john-star-quarterback-ryan-perrilloux-to-lhsaa-hall-of-fame/) | [0 NFL games](https://www.footballdb.com/players/ryan-perrilloux-perriry01) | [Giants moves](https://www.espn.com/nfl/team/transactions/_/name/nyg/season/2011)
+
+**Dupree:** [high school record, freshman season](https://www.oudaily.com/sports/the-story-of-marcus-dupree/article_9f8d201b-596b-535b-b59c-f84c82b999b1.html) | [905-yard freshman record](https://time.com/archive/6855249/sport-a-symbol-of-unhappiness/) | [left Oklahoma](https://www.upi.com/Archives/1983/10/17/The-mother-of-Oklahoma-running-back-Marcus-Dupree-says/2224435211200/) | [USFL deal](https://vault.si.com/vault/1984/03/12/take-the-money-and-run) | [bonus was the only guaranteed money](https://www.espn.com/nfl/columns/dupree/1518441.html) | [Payton, comeback](https://msfame.com/inductees/marcus-dupree/) | [NFL stats](https://www.statmuse.com/nfl/player/marcus-dupree-5656/career-stats)
+
+**Prothro:** [The Catch and the three weeks](https://www.al.com/life/2025/03/he-lived-heaven-and-hell-in-a-3-week-span-20-years-later-hes-still-grinding.html) | [Florida box score](https://www.sports-reference.com/cfb/boxscores/2005-10-01-alabama.html) | [injury, jobs, coaching now](https://www.al.com/alabamafootball/2025/10/tyrone-prothro-talks-about-injury-20-years-ago-his-role-in-nil-which-player-reminds-him-of-himself.html)
+
+**Lattimore:** [the injury, both teams on the field](https://www.si.com/college/2012/10/27/lattimore-injured-ap) | [three ligaments](https://www.espn.co.uk/nfl/draft2013/story/_/id/8975113/dr-james-andrews-says-marcus-lattimore-rehab-ahead-schedule) | [20 percent](https://www.espn.com/college-football/story/_/id/15528475/former-south-carolina-gamecocks-rb-marcus-lattimore-finds-new-life-happiness-knee-injuries) | [retired without a snap](https://www.npr.org/sections/thetwo-way/2014/11/05/361851292/49ers-running-back-retires-from-nfl-without-playing-a-snap) | [records](https://gamecocksonline.com/news/2012/12/12/lattimore-opts-for-nfl/) | [poetry title](https://sports.yahoo.com/marcus-lattimore-passionate-calling-life-100000673.html)
+
+**Clarett:** [timeline](https://www.espn.com/nfl/news/story?id=2545204) | [the strip](https://sports.yahoo.com/whats-biggest-play-ohio-state-161616379.html) | [NFL case](https://law.justia.com/cases/federal/appellate-courts/F3/369/124/532258/) | [contract, release](https://www.espn.com/nfl/news/story?id=2145372) | [sentence](https://www.deseret.com/2006/9/19/19974889/clarett-receives-prison-sentence/) | [2026 Victory Bell](https://ohiostatebuckeyes.com/news/2026/9/1/football-clarett-to-serve-as-first-victory-bell-ringer-of-2026-season)
+
+**Davis:** [Heisman, contract, death](https://www.espn.com/classic/biography/s/davis_ernie.html) | [stadium spotlight](https://www.cleveland.com/browns/2008/09/movie_about_ernie_davis_looks.html) | ["I'm Not Unlucky," March 30, 1963](https://www.unz.com/print/SatEveningPost-1963mar30-00060)
+
+## Left out on purpose
+- Dyer: a gun used in a robbery by former teammates was traced to him. He was never charged, so it isn't in the script.
+- Dupree: Mississippi sued him and others in 2022 over welfare money. He denied wrongdoing. No current status found, so the script doesn't say what he's doing now.
+- Perrilloux: ESPN reported a failed drug test from unnamed sources. The script uses only the school's statement.
+- Dupree losing 100 pounds, and Perrilloux being cut seven times: sources disagree.
+- Davis quote: sources differ slightly ("say I am" / "say that I am"). Check the magazine scan before it goes on screen.
