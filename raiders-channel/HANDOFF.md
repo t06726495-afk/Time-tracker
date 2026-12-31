@@ -448,3 +448,14 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - User picked voice B and said to save it for later. Saved in newchannel/announcer/VOICE_B.md (how to use him) and voice_b.py (rebuilds him from scratch, checked: identical). The user also got the reference clip as a file, since no audio goes in the repo.
 - All seven names are in, 0.20 s after each card lands (Ernie Davis 0.45 s, quieter). Picture, length (11:15) and chapter times did not change.
 - POST.md has a new credit line that must stay in the description (VCTK, CC BY 4.0).
+
+### "Lost Everything" v5 picture fix (2026-12-31, sent; file name ends in _v5)
+- User sent a screenshot at 0:52: "I feel like the view feels a little weird". All 8 boxed clips now fill the screen (Dyer 0:33-0:55, Prothro 1:47-2:01, Clarett 5:54-6:07). The timer follows the TV clock and the knee circle follows the knee.
+- Same length (11:15), same chapters, same description. Sound the same except for small effect changes.
+
+### Three Shorts from "Lost Everything" (2026-12-31)
+- User asked to install what was needed and make the 3 best Shorts without using more ElevenLabs credits. Zero credits used.
+- Prothro 0:56, Clarett 0:58, Dyer 0:56. The first Prothro and Clarett files sent had clipped word endings and were replaced (file names end in _v2). Titles, tags, comments and the scoring table: newchannel/lost_everything/shorts/POST_SHORTS.md.
+- Code is in the same folder: cut.py (voice from old lines), tall.py (tall crop that follows the player), short.py + spec_*.py (picture), smix.py (music and effects), gen_end.py (Voice B's closing line), rend.sh and jn.sh. V.py and VG.py are L.py and G.py with the screen set to 1080x1920 (one sed each, see the top of short.py).
+- Voice B now also says the closing line on Shorts. That is a small step past "names on title cards", so check that the user likes it.
+- Nothing is posted. The long video goes up first. Next in line for a Short: Lattimore, if we find game clips.

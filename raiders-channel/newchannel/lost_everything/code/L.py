@@ -152,7 +152,7 @@ def cutspr(n,h,glow=None,flip=False,gray=0.,box_=None,fb=.16,mode='',al=1.,solid
     return memo(('cs',n,h,glow,flip,gray,box_,fb,mode,al,solid),mk)
 # ---------- video clips
 class Clip:   # map: [(seconds into the shot, seconds into the clip), ...]; w: shown width at full height; sides are a blurred copy; flow: smooth slow motion for steady wide shots
-    def __init__(s,n,map,cx=W/2,z=(1.,1.05),fx=.5,fy=.5,flow=False,sat=.96,gray=0,tintc=None,full=False,bright=1.,film=False,feather=130,hh=H): s.__dict__.update({a:b for a,b in locals().items() if a!='s'}); s.N=len(glob.glob(f'{D}clip/{n}/*.jpg')); s.fr={'bell':24.07,'osucrowd':23.98}.get(n,29.97)
+    def __init__(s,n,map,cx=W/2,z=(1.,1.05),fx=.5,fy=.5,flow=False,sat=.96,gray=0,tintc=None,full=False,bright=1.,film=False,feather=130,hh=H): s.__dict__.update({a:b for a,b in locals().items() if a!='s'}); s.N=max([int(q[-8:-4]) for q in glob.glob(f'{D}clip/{n}/????.jpg')]+[-1])+1; s.fr={'bell':24.07,'osucrowd':23.98}.get(n,29.97)
     def raw(s,i): i=int(clamp(i,0,s.N-1)); v=memo(('cl',s.n,i),lambda:cv2.imread(f'{D}clip/{s.n}/{i:04d}.jpg')); evict('cl',4); return v
     def flowf(s,i):
         def mk():
@@ -166,14 +166,15 @@ class Clip:   # map: [(seconds into the shot, seconds into the clip), ...]; w: s
     def __call__(s,F,t,u,d):
         im=s.at(s.src(u)); h,w=im.shape[:2]; p=u/max(d,.1); z=s.z[0]+(s.z[1]-s.z[0])*p
         if s.gray: g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY); im=cv2.addWeighted(cv2.merge((g,g,g)),s.gray,im,1-s.gray,0)
-        b=max(W/w,H/h) if s.full else H/h
-        if s.full: k=b*z; M=np.float32([[k,0,min(0,max(W-w*k,W/2-w*s.fx*k))],[0,k,min(0,max(H-h*k,H/2-h*s.fy*k))]]); F[:]=cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR); v=memo(('vg',),lambda:s.vg()); cv2.multiply(F,v,F,1/255.)
+        b=max(W/w,H/h) if s.full else H/h; fy=float(np.interp(u,[q[0] for q in s.fy],[q[1] for q in s.fy])) if isinstance(s.fy,(list,tuple)) else s.fy   # fy as a list: the window follows the play
+        if s.full: k=b*z; M=np.float32([[k,0,min(0,max(W-w*k,W/2-w*s.fx*k))],[0,k,min(0,max(H-h*k,H/2-h*fy*k))]]); F[:]=cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR); v=memo(('vg',),lambda:s.vg()); cv2.multiply(F,v,F,1/255.)
         else:
             sm=cv2.resize(im,(48,27),interpolation=cv2.INTER_AREA); sm=cv2.GaussianBlur(sm,(0,0),3); bg=cv2.resize(sm,(W,H),interpolation=cv2.INTER_CUBIC); cv2.convertScaleAbs(bg,bg,.34); F[:]=bg; HH=s.hh; b=HH/h; dw=int(w*b); X0=int(s.cx-dw/2); k=b*z; M=np.float32([[k,0,dw/2-w*s.fx*k-(.5-s.fx)*0],[0,k,HH/2-h*s.fy*k]]); M[0,2]=min(0,max(dw-w*k,M[0,2])); M[1,2]=min(0,max(HH-h*k,M[1,2])); o=cv2.warpAffine(im,M,(dw,HH),flags=cv2.INTER_LINEAR)
             A=memo(('fe',dw,s.feather,HH),lambda:s.fe(dw)); x0,x1=max(0,X0),min(W,X0+dw); R=F[:HH,x0:x1]; o=o[:,x0-X0:x1-X0]; a=A[:HH,x0-X0:x1-X0]; cv2.multiply(o,a,o,1/255.); cv2.multiply(R,255-memo(('fe1',dw,s.feather,HH),lambda:s.fe(dw,0))[:HH,x0-X0:x1-X0],R,1/255.); cv2.add(R,o,R)
         if s.bright!=1: dim(F,s.bright)
         if s.tintc: tint(F,s.tintc,.10)
     def pt(s,x,y):   # clip pixel -> screen (only for z=(1,1))
+        if s.full: h,w=s.raw(s.N//2).shape[:2]; k=max(W/w,H/h); return x*k+min(0,max(W-w*k,W/2-w*s.fx*k)),y*k+min(0,max(H-h*k,H/2-h*s.fy*k))
         a=s.raw(s.N//2); b=s.hh/a.shape[0]; return s.cx-a.shape[1]*b/2+x*b,y*b
     def fe(s,dw,low=1):
         x=np.arange(dw,dtype=np.float32); f=np.clip(np.minimum(x,dw-1-x)/s.feather,0,1); f=f*f*(3-2*f); y=np.arange(H,dtype=np.float32); v=1-.50*np.clip((y-(H-300))/300,0,1)**1.2 if low and s.hh==H else np.ones(H)
@@ -278,6 +279,12 @@ def scrimL(t0=0,w=1050,op=.8,t1=1e9,right=False):
     G=memo(('scr',w,op,right),lambda:(lambda g:np.repeat((g*255).astype(np.uint8)[None,:,None],3,2))((lambda x:1-op*(1-x*x*(3-2*x)))(np.clip(((W-1-np.arange(W)) if right else np.arange(W)).astype(np.float32)/w,0,1))))
     def f(F,t):
         if t0<=t<t1: e=ease((t-t0)/.3); g=G if e>=1 else (255-(255-G)*e).astype(np.uint8); cv2.multiply(F,np.broadcast_to(g,F.shape).copy(),F,1/255.)
+    return f
+def corner(t0=0,op=.78,right=False,w=1020,h=820,t1=1e9):   # soft shadow in a bottom corner, so words read on top of footage
+    def mk(): x=np.arange(W,dtype=np.float32)[None]; x=W-1-x if right else x; y=(H-1-np.arange(H,dtype=np.float32))[:,None]; q=np.clip(1-np.hypot(x/w,y/h),0,1); q=q*q*(3-2*q); return np.repeat(((1-op*q)*255).astype(np.uint8)[...,None],3,2)
+    G_=memo(('cor',op,right,w,h),mk)
+    def f(F,t):
+        if t0<=t<t1: e=ease((t-t0)/.25)*clamp((t1-t)/.2); cv2.multiply(F,G_ if e>=1 else (255-(255-G_)*e).astype(np.uint8),F,1/255.)
     return f
 def flash(F,k,c=WHT):
     if k>.01: cv2.addWeighted(F,1-k,np.full_like(F,bgr(c)),k,0,F)

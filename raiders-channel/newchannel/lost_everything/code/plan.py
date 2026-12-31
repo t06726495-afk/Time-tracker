@@ -32,13 +32,24 @@ t=w('O1','And'); te=e0('O1'); sw=lambda q:2.6+2.7*math.sin((q-t)*2.05-1.2)+.7*ma
 S(t,Lineup(sweep=sw,z=(1.,1.03)),[words('ALL 15 BELONG TO ONE GUY',88,960,100,w('O1','15',1)-.05,WHT,ax=.5)],lab=False,tr='flash')
 # ================= 7 Dyer
 KK[0]=7; S(te+.32,Title(7,'dyclose',980,1440),k=7,tr='whip',lab=False,cap=False)
-t=s0('70'); a7=C_('aub',[(0,.27),(2.6,.95),(5.4,2.15),(7.2,2.62),(10,3.35)],cx=1270,z=(1,1),flow=True,hh=960,feather=70); tx=w('70','tied')
-S(t,a7,[label('BCS NATIONAL CHAMPIONSHIP',LTX-50,300,t+.35,7,34),words('19 - 19',210,LTX-50,440,tx-.05,WHT),ring(a7.pt(330,1022)[0],a7.pt(0,1022)[1],262,38,tx,t1=w('70','Auburn'),th=7),words('2 MINUTES LEFT',84,LTX-50,600,w('70','two')-.05,ACC[7]),ring(*a7.pt(452,430),96,80,w('70','tackled')-.1,th=8)],tr='flash')
-t=s0('71'); b7=C_('aubrep',[(0,.45),(1.2,1.0),(1.7,1.22),(2.6,1.28),(3.6,1.75)],cx=1270,z=(1,1),flow=False,hh=1080,feather=90); kx,ky=b7.pt(410,718)
-S(t,b7,[words('HIS KNEE',170,LTX-50,400,w('71','knee')-.05),ring(kx,ky,104,66,w('71','knee')+.05,ACC[7],10,t1=w('71','ground')+.45),words('NEVER TOUCHED',118,LTX-50,570,w('71','never')-.05,ACC[7])],tr='zoom')
-t=w('71','So'); S(t,C_('aubrun',[(0,.35),(4,4.35)],cx=1270,z=(1,1),hh=960,feather=70),[label('STILL RUNNING',LTX-50,330,w('71','keeps')-.05,7,40),count(0,37,w('71','37')-.4,.9,num(''),400,ACC[7],LTX-50,560),words('YARDS',150,LTX-50,800,w('71','yards'))])
-t=w('71','A'); S(t,C_('aubkick',[(0,1.35),(3.6,4.7)],cx=1270,z=(1,1),hh=960,feather=70),[words('0:02',300,LTX-50,470,t+.25),label('ON THE CLOCK',LTX-50,660,t+.45,7,44)])
-t=w('71','as'); S(t,C_('aubwin',[(0,.2),(2,2.0)],cx=1270,z=(1,1),hh=960,feather=70),[words('AUBURN 22',150,LTX-50,440,t,ACC[7]),words('OREGON 19',150,LTX-50,620,t+.2,(190,188,184))],tr='flash')
+t=s0('70'); FS=lambda n,m,**a:C_(n+'2',m,full=True,z=(1,1.0),**a); at_=lambda x,y,mid:(x*1920/1171,y*1920/1171-(1080*mid*1920/1171-540)); tx=w('70','tied')   # FS: full-screen clips made by wide.py; at_: old clip pixel -> screen
+a7=FS('aub',[(0,.27),(2.6,.95),(5.4,2.15),(7.2,2.62),(10,3.35)],flow=True)
+def dyring(c,ts,a):   # the circle stays on Dyer while the camera moves
+    def f(F,q):
+        fr=c.src(q-ts)*c.fr; x,y=[float(np.interp(fr,[60,70,80,90,100],k)) for k in ([374,405,439,462,481],[395,412,439,510,575])]; ring(*at_(x,y,.39),150,118,a,th=9)(F,q)
+    return f
+S(t,a7,[corner(t),label('BCS NATIONAL CHAMPIONSHIP',80,655,t+.35,7,34),words('19 - 19',190,80,775,tx-.05,WHT),words('2 MINUTES LEFT',84,80,908,w('70','two')-.05,ACC[7]),dyring(a7,t,w('70','tackled')-.1)],tr='flash')
+KN={20:(300,705),24:(290,715),28:(300,715),32:(335,712),36:(355,722),40:(395,730),44:(425,740),48:(470,752),52:(530,790)}   # his near knee, clip pixels
+def kneering(c,ts,a):   # the circle stays on the knee
+    def f(F,q):
+        fr=c.src(q-ts)*c.fr; x,y=[float(np.interp(fr,list(KN),[v[i] for v in KN.values()])) for i in (0,1)]; ring(*at_(x,y,.62),120,88,a,ACC[7],11)(F,q)
+    return f
+t=s0('71'); kx,ky=at_(410,718,.62)
+ck=FS('aubrep',[(0,.62),(.52,.97),(1.44,1.27),(2.3,1.50),(3.6,1.70)],flow=True); ring(-900,-900,1,1,w('71','knee')+.05); S(t,ck,[words('HIS KNEE',180,1185,235,w('71','knee')-.05),kneering(ck,t,w('71','knee')+.05),words('NEVER TOUCHED',122,1185,405,w('71','never')-.05,ACC[7])],tr='zoom')
+t=w('71','So'); S(t,FS('aubrun',[(0,.35),(4,4.35)]),[corner(t),label('STILL RUNNING',80,620,w('71','keeps')-.05,7,40),count(0,37,w('71','37')-.4,.9,num(''),300,ACC[7],80,775),words('YARDS',120,392,820,w('71','yards'))])
+def tvclock(F,t_,a=w('71','A')): u=1.3+(t_-a)*1.25; blit(F,T('0:02' if u<2.57 else '0:01' if u<3.34 else '0:00',260,WHT if u<3.34 else ACC[7],'An'),80-pads(260),770,1,0,clamp((t_-a-.15)/.12),0,.5)   # ticks when the TV clock ticks
+t=w('71','A'); S(t,FS('aubkick',[(0,1.3),(2.76,4.75)]),[corner(t),tvclock,label('ON THE CLOCK',80,915,t+.3,7,40)])
+t=w('71','as'); S(t,FS('aubwin',[(0,.2),(2,2.0)]),[scrimL(t,900,.6),words('AUBURN 22',150,80,300,t,ACC[7]),words('OREGON 19',150,80,455,t+.2,(205,203,198))],tr='flash')
 t=s0('72'); S(t,Ph('dyjumbo',z=(1.0,1.08),par=0,fx=.4),[scrimL(t,1150,.90,right=True),count(0,143,w('72','143')-.45,.7,num(''),420,ACC[7],1170,440),words('RUSHING YARDS',110,1170,700,w('72','yards')-.05)])
 t=w('72','was'); S(t,Room(7),[spr(cutspr('dyclose',1000,ACC[7]),1430,1090,t,dx=160,z=(1,1.05),ay=1),label('NATIONAL CHAMPIONSHIP GAME',LTX,330,t+.1,7,38),words('OFFENSIVE PLAYER',140,LTX,450,w('72','offensive')-.1),words('OF THE GAME',190,LTX,620,w('72','game')-.35,ACC[7])],tr='whip')
 t=w('72','That'); S(t,Ph('dybo',z=(1.02,1.12)),[scrimL(t,950,.75),label("AUBURN'S FRESHMAN RUSHING RECORD",LTX,560,w('72','broke')-.05,7,36),words("BO JACKSON",130,LTX,680,w('72','bo')-.05,(200,198,194),t1=99999),lambda F,q:line(F,(LTX,680),(LTX+(tw('BO JACKSON',130))*ease((q-w('72','record'))/.25),680),RED,12) if q>=w('72','record') else None,words('MICHAEL DYER',150,LTX,830,w('72','record')+.1,ACC[7])])
@@ -54,9 +65,9 @@ t=s0('75'); tn=w('75','next'); S(t,LU(7,t,6,tn,z=(1,1.03)),[words('1 1/2 YEARS',
 # ================= 6 Prothro
 KK[0]=6; S(e0('75')+.32,Title(6,'prcut',930,1400),tr='whip',lab=False,cap=False)
 t=s0('60'); S(t,Room(6),[calflip([('SEPTEMBER',10,2005)],960,470,[t],6,600)],tr='flash')
-t=w('60','Alabama'); S(t,C_('catch',[(0,0),(3.5,2.55),(5.2,3.9),(6.4,4.75),(7.6,5.35)],cx=1230,z=(1,1),feather=100),[words('4TH & 12',200,LTX-60,380,w('60','fourth')-.05,mw=520),label('RIGHT BEFORE HALFTIME',LTX-60,530,w('60','right')-.05,6,30)],tr='zoom')
+t=w('60','Alabama'); S(t,C_('catch',[(0,0),(3.5,2.55),(5.2,3.9),(6.4,4.75),(7.6,5.35)],full=True,z=(1,1.0),fy=[(0,.52),(3.5,.52),(6.4,.60)]),[corner(t,t1=w('60','deep')),words('4TH & 12',200,80,775,w('60','fourth')-.05,mw=620,t1=w('60','deep')),label('RIGHT BEFORE HALFTIME',80,905,w('60','right')-.05,6,34,t1=w('60','deep'))],tr='zoom')
 t=w('60','So'); S(t,Ph('prcatch',z=(1.05,1.22),par=.02,fx=.5),[words('BEHIND THE DEFENDER',100,960,130,w('60','around')-.05,ax=.5)],tr='flash')
-t=w('60','Then'); S(t,C_('catch',[(0,5.4),(1.8,6.75),(3,8.0)],cx=960,z=(1.02,1.12),fx=.6,fy=.62,feather=120),[])
+t=w('60','Then'); S(t,C_('catch',[(0,5.4),(1.8,6.75),(3,8.0)],full=True,z=(1.02,1.12),fx=.6,fy=.62),[])
 t=w('60','People'); S(t,Ph('prcel',z=(1.02,1.12)),[shade(t+.6,.45),words('THE CATCH',300,960,470,w('60','Catch')-.25,WHT,ax=.5)])
 t=s0('61'); S(t,Room(6),[calflip([('SEPTEMBER',10,2005),('SEPTEMBER',17,2005),('SEPTEMBER',24,2005),('OCTOBER',1,2005)],700,470,[t-1,t+.12,t+.42,t+.72],6,560),words('3 WEEKS',170,1070,420,w('61','weeks')-.1,ACC[6]),words('LATER',170,1070,600,w('61','later')-.05)],tr='whip')
 t=w('61','Florida')-.0; S(t,Ph('bryant2',z=(1.0,1.1),par=0,dark=.8),[scrimL(t,1200,.8),label('OCTOBER 1, 2005',LTX,740,t+.1,6,40),words('FLORIDA AT ALABAMA',120,LTX,850,t+.15)])
@@ -144,8 +155,8 @@ def track(c,ts,K,a,b,col):   # ring that follows a player; K: clip frame -> x,y 
         fr=c.src(q-ts)*c.fr; x,y=[float(np.interp(fr,[k[0] for k in K],[k[i] for k in K])) for i in (1,2)]; X,Y=c.pt(x,y); u=ease((q-a)/.3); cv2.ellipse(F,(int(X),int(Y)),(int(74*(2-u)),int(92*(2-u))),0,0,360,(0,0,0),13,cv2.LINE_AA); cv2.ellipse(F,(int(X),int(Y)),(int(74*(2-u)),int(92*(2-u))),0,0,360,bgr((255,214,60)),7,cv2.LINE_AA)
     return f
 TRK=[(230,1189,555),(245,973,524),(255,809,485),(265,727,491),(272,671,458),(280,629,442),(290,700,470)]
-t=w('31','Ohio'); c3=C_('strip',[(0,.35),(w('31','intercepts')-t,4.55),(w('31','chases')-t+.4,7.9),(w('31','rips')-t,9.0),(w('31','hands')-t+.2,10.5),(w('31','Then')-t+.2,11.7)],cx=960,z=(1,1.0),feather=130)
-S(t,c3,[label('NATIONAL CHAMPIONSHIP  /  JANUARY 3, 2003',LTX+110,900,t+.2,3,36,t1=w('31','Miami',1)),track(c3,t,TRK,w('31','chases')-.05,w('31','rips')+.35,ACC[3])],tr='flash')
+t=w('31','Ohio'); c3=C_('strip',[(0,.35),(w('31','intercepts')-t,4.55),(w('31','chases')-t+.4,7.9),(w('31','rips')-t,9.0),(w('31','hands')-t+.2,10.5),(w('31','Then')-t+.2,11.7)],full=True,z=(1,1.0),fy=.45)
+S(t,c3,[label('NATIONAL CHAMPIONSHIP  /  JANUARY 3, 2003',80,905,t+.2,3,36,t1=w('31','Miami',1)),track(c3,t,TRK,w('31','chases')-.05,w('31','rips')+.35,ACC[3])],tr='flash')
 t=w('31','Then'); tc=w('31','Clarett',1); S(t,Clip('osucrowd',[(0,0),(4.4,.92)],full=True,bright=.34,gray=.4),[spr(cutspr('clcut',860,(255,90,84),box_=(.02,0,.98,.68),mode='sil',fb=.2),1470,1090,t-1,z=(1.02,1.05),ay=1),spr(cutspr('clcut',860,ACC[3],box_=(.02,0,.98,.68),solid=1),1470,1090,tc-.05,z=(1.035,1.08),ay=1),label('DOUBLE OVERTIME',LTX,330,w('31','double')-.05,3,46),words('CLARETT',200,LTX,460,tc-.05,ACC[3]),words('OHIO STATE 31',112,LTX,640,w('31','wins')-.05),words('MIAMI 24',112,LTX,775,w('31','wins')+.12,(190,190,190))],tr='zoom')
 t=s0('32'); S(t,Ph('clcard',z=(1.32,1.38),fy=.12,fx=.42),[scrimL(t,1000,.8,right=True),words('LAST',190,1290,250,w('32','last')-.05),words('COLLEGE GAME',120,1290,430,w('32','college')-.05,ACC[3],mw=560)])
 t=w('32','Ohio'); S(t,Ph('osustad',z=(1.0,1.1),par=0,dark=.6),[words('2003 SEASON',150,960,300,w('32','season')-.4,ax=.5),stamp('SUSPENDED',960,560,w('32','suspended')-.05,190,RED,-5)],tr='whip')

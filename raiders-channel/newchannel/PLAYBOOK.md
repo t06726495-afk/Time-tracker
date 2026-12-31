@@ -63,3 +63,21 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 
 ## Transcripts
 `yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format vtt -o "%(id)s" URL`, then `python3 transcript.py FILE.vtt`. Works on some videos. If YouTube asks for a sign-in, skip that video. No MCP server needed.
+
+## Game clips on screen (the user's note on v4, 2026-12-31)
+- Clips fill the whole screen. Never push a clip to one side in a box with blurry edges and a dark empty half. Words go on top of the footage, in a corner the play is not using.
+- A timer on screen has to match the real game clock at that moment.
+- End a kick on the whole goalpost, so people see it go in.
+- Circles follow the player frame by frame. Read the player's spot off a grid every 4 frames. A circle that sits still ends up on the wrong man.
+- `wide.py` cuts square clips to 16:9 and cleans modern ones (Real-ESRGAN). It does not help 2003-2005 footage much.
+
+## Shorts cut from a long video (set up 2026-12-31)
+- No new voice credits: cut together lines Liam already recorded. Only shorten the pauses. Never change his speed.
+- Score every story first with the claude-shorts sheet (AgriciDaniel/claude-shorts, MIT): hook 30%, makes sense alone 25%, emotion 20%, packed 15%, ending 10%. Pick stories that have real game clips.
+- Never use the story that answers the long video's hook, and never name number 1.
+- Shape: strongest line first (it can come from the end of the story), then the story, then the end card. Best if the ending leads back into the first line, so it loops.
+- The hook words are already on screen in the very first frame. That frame is what people see while scrolling.
+- Stay under 60 seconds. YouTube is stricter with claimed footage on Shorts over a minute.
+- Tall crop: the window follows the player. Keep him between y 500 and 1050, big words around y 1200, captions at y 1395, nothing important below 1470 or right of 940.
+- End card: the countdown list with only this player's name showing, "ONLY #6", "FULL VIDEO ON THE CHANNEL", like and subscribe pressed. Voice B says "And that's only number six. The full countdown is on the channel."
+- The like and subscribe buttons also pop up once at 60-75% with clicks and no words, so the story does not stop.
