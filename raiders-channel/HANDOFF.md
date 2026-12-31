@@ -443,3 +443,8 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - Code: newchannel/announcer/ (refs.py makes the reference clips, gen.py records, pick.py cuts and scores, sample.py lays them on the cards). robo.py is in lost_everything/code.
 - Have it say "Number seven... Michael Dyer." and cut out the name; a name alone glitches. exaggeration .5, cfg .28, two or more seeds. Spell Perrilloux "Perraloo". About 25 seconds per take.
 - After the pick: record all seven, put them in mix2.py 0.20 s after each card lands, music and booms down to about 40% under the name. Ernie Davis (number 1) should be read quietly, no stadium sound. The cards have 1.6 to 2.4 s with no narration, so the picture and chapter times do not change.
+
+### "Lost Everything" v5: announcer names added (2026-12-31, sent)
+- User picked voice B and said to save it for later. Saved in newchannel/announcer/VOICE_B.md (how to use him) and voice_b.py (rebuilds him from scratch, checked: identical). The user also got the reference clip as a file, since no audio goes in the repo.
+- All seven names are in, 0.20 s after each card lands (Ernie Davis 0.45 s, quieter). Picture, length (11:15) and chapter times did not change.
+- POST.md has a new credit line that must stay in the description (VCTK, CC BY 4.0).

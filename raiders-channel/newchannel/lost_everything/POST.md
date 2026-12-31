@@ -21,6 +21,7 @@ If you could give one of them a full, healthy NFL career, who are you picking?
 10:31 Who would you pick?
 
 Voice: elevenlabs.io
+Announcer voice made with the VCTK Corpus (Veaux, Yamagishi, MacDonald), CC BY 4.0
 Game footage and photos belong to their owners (ABC, ESPN, CBS, the NFL and the schools) and are used here for commentary. Not affiliated with the NFL, the NCAA or any team.
 
 #CollegeFootball #NFL #FootballHistory

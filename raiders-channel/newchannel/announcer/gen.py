@@ -2,8 +2,8 @@
 import sys,os,time,torch,torchaudio as ta
 from chatterbox.tts import ChatterboxTTS
 torch.set_num_threads(2); m=ChatterboxTTS.from_pretrained(device='cpu'); print('loaded',flush=True)
-L=[(7,'Number seven... Michael Dyer.'),(5,'Number five... Ryan Perraloo.'),(6,'Number six... Tyrone Prothro.'),(4,'Number four... Marcus Lattimore.'),(3,'Number three... Maurice Clarett.'),(2,'Number two... Marcus Dupree.'),(1,'Number one... Ernie Davis.')]
-only=[int(c) for c in os.environ.get('ONLY','765')]; L=[(k,t,.5) for k,t in L if k in only]; seeds=[int(c) for c in sys.argv[1].split(',')]
+L=[(7,'Number seven... Michael Dyer.'),(5,'Number five... Ryan Perraloo.'),(6,'Number six... Tyrone Prothro.'),(4,'Number four... Marcus Lattimore.'),(3,'Number three... Maurice Kluh-rett.'),(2,'Number two... Marcus Dupree.'),(1,'Number one... Ernie Davis.')]
+only=[int(c) for c in os.environ.get('ONLY','765')]; L=[(k,t,.35 if k==1 else .5) for k,t in L if k in only]; seeds=[int(c) for c in sys.argv[1].split(',')]
 for v in sys.argv[2:]:
     m.prepare_conditionals(f'ref/{v}.wav',exaggeration=.5)
     for seed in seeds:

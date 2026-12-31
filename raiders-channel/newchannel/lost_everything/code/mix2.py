@@ -92,7 +92,13 @@ fx('whoosh-medium-hard',A(w('60','Catch')-.2),-20); fx('boom-hit-strong',A(w('60
 fx('riser-1s-strong',A(w('55','Zero')),-23,end=True); fx('riser-1s-strong',A(Q.END),-22,end=True); fx('boom-hit-medium',A(Q.END)+.04,-15)
 from scipy.signal import butter,sosfiltfilt   # effects make room for the voice: everything above the deep bass drops while he talks
 lo=sosfiltfilt(butter(2,220,'low',fs=SR,output='sos'),F,axis=0).astype(np.float32); e2=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,int(.05*SR)),0,None)); e2=uniform_filter1d(np.clip(maximum_filter1d(e2[::480],7)/.07,0,1),5); dk=1-np.where(np.arange(N)<TI*SR,.62,.48)*np.interp(np.arange(N),np.arange(len(e2))*480,e2); hi_=(F-lo)*dk[:,None]; lo[:int(TI*SR)]*=.50; lo[int(TI*SR):]*=.90; F=(lo+hi_).astype(np.float32)
-o=np.stack([v,v],1)+mm+F; o=np.tanh(o*.95); wf.write('mix.wav',SR,o.astype(np.float32)); wf.write('fx_only.wav',SR,F); json.dump(sorted(LOG),open('fxlog.json','w'))
+# ---------------- the announcer: voice B reads the name on every title card; music and effects step back under him
+sys.path.insert(0,'../../announcer'); from sample import style; TK=json.load(open('../../announcer/takes.json'))['p345']; AN=np.zeros((N,2),np.float32); ga=np.ones(N,np.float32)
+for x in Q.SH:
+    if isinstance(x['bg'],Title):
+        k_=x['bg'].k; z=rd(f"../../announcer/out/p345_{k_}_s{TK[str(k_)]}_name.wav").astype(np.float64); L_=int(len(z)/.93); z=style(z,'deep')*((.085 if k_==1 else .115)/.155); i0=int((A(x['t'])+(.45 if k_==1 else .20))*SR); m=min(len(z),N-i0); AN[i0:i0+m]+=z[:m]; f=int(.05*SR); ga[i0-f:i0]=np.linspace(1,.42,f); ga[i0:i0+L_]=.42; ga[i0+L_:i0+L_+5*f]=np.linspace(.42,1,5*f); print('name',k_,'at %.2f to %.2f, next line starts %.2f'%(i0/SR,(i0+L_)/SR,min(A(q[1]) for q in Q.WD if q[1]>x['t']-.1)))
+mm=mm*ga[:,None]; F=F*ga[:,None]
+o=np.stack([v,v],1)+mm+F+AN; o=np.tanh(o*.95); wf.write('mix.wav',SR,o.astype(np.float32)); wf.write('fx_only.wav',SR,F); json.dump(sorted(LOG),open('fxlog.json','w'))
 r=lambda q,a,b:round(float(20*np.log10(np.sqrt((q[int(a*SR):int(b*SR)]**2).mean())+1e-9)),1)
 print('length',round(TOT,2),'effects',len(LOG),'opening',sum(l[0]<TI for l in LOG),'nan',np.isnan(o).sum()); print('music minus voice',{p_:round(r(mm,A(s0(p_)),A(s0(p_))+8)-r(v,A(s0(p_)),A(s0(p_))+8),1) for p_ in ('70','60','51','40','30','20','14','E0')},'opening',round(r(mm,0,16)-r(v,0,16),1))
 sec=[r(o,i,i+1) for i in range(int(TOT)-1)]; print('quietest seconds',sorted((x,i) for i,x in enumerate(sec))[:5]); print('gap before the first title',r(o,TI-.40,TI-.08))

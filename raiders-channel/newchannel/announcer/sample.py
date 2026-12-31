@@ -2,7 +2,7 @@
 import sys,subprocess,numpy as np,scipy.io.wavfile as wf,json,os
 from PIL import Image,ImageDraw,ImageFont
 from scipy.signal import butter,sosfilt,fftconvolve
-FONT='../fonts/Anton.ttf'; SR=48000; V='7_college_stars_who_lost_everything_v3.mp4'; TK=json.load(open('takes.json')); TK={a:{int(c):d for c,d in b.items()} for a,b in TK.items()}
+FONT='../fonts/Anton.ttf'; SR=48000; V='7_college_stars_who_lost_everything_v3.mp4'; TK=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/takes.json')); TK={a:{int(c):d for c,d in b.items()} for a,b in TK.items()}
 CARD={7:31.54,6:102.68,5:184.70,4:262.22,3:334.31,2:453.18,1:548.35}
 def ld(p,a=None,d=None,ch=1): 
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error']+(['-ss',str(a),'-t',str(d)] if a is not None else [])+['-i',p,'-ac',str(ch),'-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).astype(np.float64); return x.reshape(-1,ch) if ch>1 else x
