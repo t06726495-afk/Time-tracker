@@ -40,6 +40,7 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 | Never put two stories with the same kind of fall back to back | Dyer and Perrilloux split up by Prothro | |
 | Court and contract parts: one fact per line, say what they gave up | Clarett section rewritten | |
 | Like/subscribe line also points at the hook's answer | "One of them is the guy who played all fifteen" at 67% | |
+| A line between players that teases the next fall ("The next guy's took three weeks") | After every player | |
 
 **Prompt that worked:** tell it not to change facts or add claims, make it list old line, new line and why, make it say if the reason is data or general advice, and ask for the 3 weakest spots. The weak spots were worth more than the line edits.
 

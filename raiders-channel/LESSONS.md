@@ -70,3 +70,11 @@
 - 2026-12-30: ElevenLabs v3 charges 1 credit per character. Digits ("108") cost less than words and are read correctly. Its word times drift near the end, so time captions from a whisper pass.
 - 2026-12-30: Let the announcer talk during silent stretches of a play and caption the call in silver with quote marks. Move the clip start so the call isn't cut off.
 - 2026-12-31: Give the context that changes what a fact means. The ranking video said Kenny Pickett took the last snap of a Super Bowl and left out that he was the backup. True, but the user said it made the video feel iffy. If a viewer who knows the story would say "yeah, but", the "but" goes in the script. No comment bait built on half a fact.
+- 2026-12-31: On-screen text tied to a spoken word can grab the wrong copy of that word ("right before" instead of "right there"). A check that compares each word's time with its own shot catches it (two were wrong out of 171 shots).
+- 2026-12-31: Render long videos in 42-second pieces. One wrong shot then costs one piece, not the whole video.
+- 2026-12-31: Before trusting a photo of a player, check the jersey number for that team and year. Dyer was No. 5 at Auburn and No. 26 at Louisville.
+- 2026-12-31: Look at every shot as a small contact sheet, then the busy ones at full size. The first pass found text on faces, a stock watermark, cut-off helmets and scoreboards hidden by captions.
+- 2026-12-31: Hide who is left in a countdown: chapters for number 2 and number 1 have no names, because names in the progress bar would answer the hook.
+- 2026-12-31: Real scoreboards in photos make claims too. A "game over" shot had 0:03 on the clock while the story happens with almost nine minutes left. Check the clock and score in every still, or crop them out.
+- 2026-12-31: Test any audio change by measuring the whole track, not just the overall loudness. A leveler bug silenced most of the mix, and the overall number still looked normal (-14.1).
+- 2026-12-31: White flash cuts go on top of the captions, or the caption's dark strip blinks on every flash.

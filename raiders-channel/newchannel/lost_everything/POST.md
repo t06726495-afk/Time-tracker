@@ -1,0 +1,32 @@
+# Posting package: Lost Everything (video 1 of the new channel)
+
+**Title:** 7 College Football Stars Who Lost Everything Before the NFL
+**Backups if clicks are low after 48 hours:** They Were Supposed to Be NFL Superstars. What Happened? | 7 College Legends, 15 NFL Games Combined
+
+**Cover:** A (three players) first. B (Clarett split, bars) is the backup.
+
+**Description:**
+These seven looked like sure things. Put together, they played 15 NFL regular season games, and one of them played all 15.
+
+If you could give one of them a full, healthy NFL career, who are you picking?
+
+0:00 15 games between them
+0:25 Number 7: Michael Dyer
+1:36 Number 6: Tyrone Prothro
+2:58 Number 5: Ryan Perrilloux
+4:16 Number 4: Marcus Lattimore
+5:28 Number 3: Maurice Clarett
+7:27 Number 2
+9:02 Number 1
+10:25 Who would you pick?
+
+Voice: elevenlabs.io
+Game footage and photos belong to their owners (ABC, ESPN, CBS, the NFL and the schools) and are used here for commentary. Not affiliated with the NFL, the NCAA or any team.
+
+#CollegeFootball #NFL #FootballHistory
+
+**Tags:** college football stars who lost everything, college football what if, college football busts, what happened to college football stars, maurice clarett, marcus dupree, ernie davis, marcus lattimore, tyrone prothro, michael dyer, ryan perrilloux, the catch alabama, ohio state football, college football stories, football documentary, nfl busts, heisman trophy, college football history
+
+**Pinned comment:** I'm taking Marcus Dupree. He set Oklahoma's freshman rushing record, then ran for 239 yards on 17 carries in the Fiesta Bowl. Who are you giving the healthy career to?
+
+Chapters 2 and 1 have no names on purpose: the names would give away who played the 15 games.

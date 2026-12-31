@@ -5,17 +5,17 @@
 One of these players won the Heisman Trophy. One scored the winning touchdown in a national championship game as a freshman. One signed a contract worth up to six million dollars while the NFL still wouldn't let him in.
 
 [ON SCREEN: six silhouettes go dark. One stays lit.]
-All seven looked like they were headed for the NFL. Put together, they played fifteen regular season games. And all fifteen belong to one guy, who's probably not the one you'd guess.
+All seven looked like they were headed for the NFL. Put together, they played 15 regular season games. And all 15 belong to one guy, who's probably not the one you'd guess.
 
 ## Number 7: Michael Dyer
 [ON SCREEN: championship game, tied 19-19, clock just over two minutes. Freeze as he rolls over the tackler.]
 Look at this play. The national championship is tied with just over two minutes left. Auburn freshman Michael Dyer gets tackled, and almost everybody in the building thinks he's down.
 
 [ON SCREEN: zoom on the knee, small gap between knee and grass.]
-Except his knee never touched the ground. So he gets up and keeps running. Thirty-seven yards. A few plays later, Auburn kicks the winning field goal as time runs out.
+Except his knee never touched the ground. So he gets up and keeps running. 37 yards. A few plays later, Auburn kicks the winning field goal as time runs out.
 
 [ON SCREEN: 143 YARDS / OFFENSIVE PLAYER OF THE GAME / BROKE BO JACKSON'S FRESHMAN RECORD]
-Dyer finished with 143 yards and was named the offensive player of the game. That same season, he broke Bo Jackson's freshman rushing record at Auburn. The next year he was even better, with over twelve hundred yards.
+Dyer finished with 143 yards and was named the offensive player of the game. That same season, he broke Bo Jackson's freshman rushing record at Auburn.
 
 [ON SCREEN: map, a line jumping from school to school.]
 Then it came apart one school at a time. Auburn suspended him before their bowl game for breaking team rules, and he transferred to Arkansas State. That March, a trooper pulled him over for speeding and reported finding marijuana and a gun in the car. Dyer wasn't charged, but the school dismissed him that summer. He never played a game there.
@@ -23,11 +23,11 @@ Then it came apart one school at a time. Auburn suspended him before their bowl 
 [ON SCREEN: RAIDERS - SIGNED MAY 2015. CUT SEPTEMBER 5, 2015.]
 He got one more chance at Louisville, and went undrafted. The Raiders signed him after a tryout, and cut him before the season started. The guy who wouldn't go down never got a single carry in a real NFL game.
 
-## Number 6: Tyrone Prothro
-[ON SCREEN: a calendar. September 10, 2005 is circled.]
-This one takes exactly three weeks.
+[ON SCREEN: the lineup. Dyer's silhouette goes dark, the next one lights up. This happens between every story.]
+Dyer's fall took about a year and a half. The next guy's took three weeks.
 
-[ON SCREEN: the catch. Slow it down. Circle the ball behind the defender's back.]
+## Number 6: Tyrone Prothro
+[ON SCREEN: a calendar with September 10, 2005 circled, then the catch. Slow it down. Circle the ball behind the defender's back.]
 September 10th, 2005. Alabama has fourth and twelve right before halftime. They throw it deep to Tyrone Prothro, and there's a defender between him and the ball. So he reaches around the guy and catches it against his back. Then he holds on while they both flip over. People in Alabama still just call it The Catch.
 
 [ON SCREEN: calendar flips to October 1. 21 DAYS LATER. Florida, 87-yard touchdown.]
@@ -40,7 +40,10 @@ The game is over. But on fourth down, they throw it deep to him one more time. H
 The leg got infected. He was in the hospital for about 25 days, and he's had at least ten surgeries. The next summer, The Catch won the ESPY for the best play in all of sports. He never played another down.
 
 [ON SCREEN: Jasper High School, receivers drill.]
-He's worked at a bank, at a car dealership, and in sales for Coca-Cola. As of late 2025, he was married with three kids and coaching receivers at a high school in Alabama. But I still can't get past one thing. They were up 28 points. Why was he even out there?
+As of late 2025, he was married with three kids and coaching receivers at a high school in Alabama. But I still can't get past one thing. They were up 28 points. Why was he even out there?
+
+[ON SCREEN: the lineup.]
+Prothro never got another chance. The next guy got one after another.
 
 ## Number 5: Ryan Perrilloux
 [ON SCREEN: big number 1.]
@@ -53,13 +56,16 @@ Ryan Perrilloux was the top quarterback recruit in the country in 2005. He was c
 In 2007, LSU's starter got hurt right before the SEC Championship Game. Perrilloux stepped in, won it, and was named MVP. A month later, LSU won the national title. The starter was a senior, and Perrilloux was projected to take over. The job was sitting right there.
 
 [ON SCREEN: big number 3.]
-The second number is three. That's how many times LSU suspended him. In May of 2008, four months after that title, they dismissed him for good. The school said he didn't fulfill his obligation as a student athlete.
+The second number is three. That's how many times LSU suspended him. In May of 2008, four months after that title, they dismissed him for good.
 
 [ON SCREEN: quick stamps: SIGNED, CUT, SIGNED, CUT.]
 He went to Jacksonville State, a level down, and was the best offensive player in his conference. Nobody drafted him. The New York Giants gave him a shot in 2011, and for almost two years they kept cutting him and bringing him back.
 
 [ON SCREEN: big number 0. NFL REGULAR SEASON GAMES.]
 Which brings us to the last number. Regular season games he played in the NFL. Zero.
+
+[ON SCREEN: the lineup.]
+Perrilloux had time to fix it. The next guy never did anything wrong.
 
 ## Number 4: Marcus Lattimore
 [ON SCREEN: wide shot of Tennessee and South Carolina players walking to midfield.]
@@ -69,13 +75,16 @@ You know it's bad when the other team walks onto the field too.
 That's Tennessee and South Carolina, 2012. They're all out there for Marcus Lattimore.
 
 [ON SCREEN: 2010: 1,197 YARDS, 17 TOUCHDOWNS. Then a red mark on the left knee.]
-Two years earlier, he was the national freshman of the year. The season after that, he tore up his left knee. He rehabbed for months, and he came back. Now it was the right one. The knee was dislocated, and three of the four major ligaments were torn. ESPN later reported that doctors gave him a twenty percent chance of ever walking normally again.
+Two years earlier, he was the national freshman of the year. The season after that, he tore up his left knee. He rehabbed for months, and he came back. Now it was the right one. The knee was dislocated, and three of the four major ligaments were torn. ESPN later reported that doctors gave him a 20 percent chance of ever walking normally again.
 
 [ON SCREEN: 2013 DRAFT, ROUND 4, 49ERS]
 The 49ers drafted him anyway, in the fourth round. He spent a year and a half trying to get that knee right. Then, one week after he finally got back to practice, he retired. He was 23, and he never played a snap.
 
 [ON SCREEN: dark stage, one microphone.]
 Here's the part I love, though. He moved to Portland and started writing poetry. In 2024, he was named the grand slam poetry champion of Oregon. He left South Carolina with more touchdowns than anybody in school history. Then he found something else he was great at.
+
+[ON SCREEN: the lineup.]
+Lattimore landed on his feet. The next guy won a national title and ended up in prison. And somehow, that's not how it ends.
 
 ## Number 3: Maurice Clarett
 [ON SCREEN: night highway, police lights. AUGUST 9, 2006.]
@@ -99,9 +108,9 @@ Less than a year later, he was in that SUV. He pleaded guilty to aggravated robb
 [ON SCREEN: Ohio Stadium, Victory Bell. SEPTEMBER 5, 2026.]
 But that isn't the end. He got out in 2010, and later he started a behavioral health company back home in Youngstown. And in September of 2026, before Ohio State's first game, they picked somebody to ring the victory bell. They picked Maurice Clarett.
 
-## Quick break
-[ON SCREEN: small like and subscribe buttons, 3 seconds. Behind them, the last two silhouettes, side by side.]
-If you're enjoying this one, hit like and subscribe. It really helps a new channel. Two left. And one of them is the guy who played all fifteen of those games.
+## Like and subscribe
+[ON SCREEN: the lineup, two silhouettes left. Then the like and subscribe buttons get pressed as he says it.]
+Two left. And one of them is the guy who played all 15 of those games. But first, if you're enjoying this, like and subscribe.
 
 ## Number 2: Marcus Dupree
 [ON SCREEN: 1980s film look. High school field in Mississippi.]
@@ -117,10 +126,13 @@ But he wasn't happy at Oklahoma. During his second season, he went home after th
 There was one other option. A new league, the USFL, had just lost a court case over signing underclassmen. So the New Orleans Breakers gave him a five-year deal reported to be worth as much as six million dollars.
 
 [ON SCREEN: season opener 1985. Cut to black on the hit.]
-He got one season out of it. Then, in the 1985 opener, his knee was wrecked, and he left on a stretcher. That was less than three years after high school. Most of the money was never guaranteed.
+He got one season out of it. Then, in the 1985 opener, his knee was wrecked, and he left on a stretcher. Most of the money was never guaranteed.
 
 [ON SCREEN: silhouette from the opening lights back up.]
-For five years, he was a what-if. Then Walter Payton talked him into trying again. He got himself back in shape, got a tryout with the Rams, and in 1990, eight years after that freshman season, he finally played in the NFL. Over two seasons, he played fifteen games and ran for 251 yards. It wasn't the career everybody expected. But of these seven, he's the only one who made it.
+For five years, he was a what-if. Then Walter Payton talked him into trying again. He got himself back in shape, got a tryout with the Rams, and in 1990, eight years after that freshman season, he finally played in the NFL. Over two seasons, he played 15 games and ran for 251 yards. It wasn't the career everybody expected. But of these seven, he's the only one who made it.
+
+[ON SCREEN: the lineup, one silhouette left.]
+Dupree got a second shot at the NFL. Number one never even got his first.
 
 ## Number 1: Ernie Davis
 [ON SCREEN: black and white. Syracuse number 44.]
@@ -148,5 +160,5 @@ He died less than two months later. The Browns retired his number, 45. He never 
 [ON SCREEN: all seven silhouettes light up, one at a time.]
 A coach. A poet. A guy ringing the bell at the school that suspended him. They lost the thing everybody said they were born to do, and some of them still found a way to build something after it.
 
-So here's my question. If you could give one of these seven a full, healthy NFL career, who are you picking? I'd take Marcus Dupree. Tell me why I'm wrong. And if you liked this one, hit like and subscribe. There's a lot more of these stories.
+So here's my question. If you could give one of these seven a full, healthy NFL career, who are you picking? I'd take Marcus Dupree. Tell me why I'm wrong. And if you liked this one, hit like and subscribe.
 [ON SCREEN: end screen, 15 seconds.]

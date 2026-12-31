@@ -407,3 +407,13 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - No 2026 update found for Prothro. The script says "as of late 2025".
 - User said "not yet" on the voice. Don't push it. They also made a new email for a second free ElevenLabs account; told them no, one account only.
 - vidIQ's next-video ideas, view counts confirmed: Heisman winners who never played (169.7K views on a 653-sub channel), top recruits "what happened to them" (401.7K views, TheHuddleHouse, 46.7K subs), full Dupree story (weakest: MattBeGreat already has a 28-min one with 228K, and he's in video 1).
+
+### "Lost Everything" video built (2026-12-31)
+- Files in newchannel/lost_everything/: SCRIPT.md (v3: teaser lines between players, like/subscribe before number 2), SOURCES.md, POST.md (title, description, tags, pinned comment), code/. The video, covers, photos and voice are NOT in the repo (user's rule). They were sent in chat.
+- 11:08 long, 1080p60, 171 shots, Liam (eleven_v3, about 7,700 of 10,000 credits). About 2,280 credits left this month.
+- Build order: photos.py + prep.py (stills, upscale, cutouts), clips.py (cut clips), plan.py (shots tied to spoken words), go.sh (renders 42-second pieces, 4 at a time), music.py, mix.py, cover.py.
+- Fixing one shot: edit plan.py, then `./go.sh N N` for the 42-second piece it's in, then join again. No full re-render needed.
+- Footage: broadcast clips from public X posts, stills from YouTube thumbnails. A copyright claim is possible. The user has said they don't care about claims at this stage.
+- NOT branded with a channel name, because the name isn't confirmed. The channel gets made Sunday Jan 3, first post about a week later.
+- The free ElevenLabs plan has no commercial license. Fine now, matters once the channel earns.
+- Next: the user's notes, one Short from this video, then the channel kit.
