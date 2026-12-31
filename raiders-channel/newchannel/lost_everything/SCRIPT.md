@@ -117,7 +117,7 @@ But he wasn't happy at Oklahoma. During his second season, he went home after th
 There was one other option. A new league, the USFL, had just lost a court case over signing underclassmen. So the New Orleans Breakers gave him a five-year deal reported to be worth as much as six million dollars.
 
 [ON SCREEN: season opener 1985. Cut to black on the hit.]
-He lasted fifteen games. In the 1985 opener, his knee was wrecked, and he left on a stretcher. That was less than three years after high school. Most of the money was never guaranteed.
+He got one season out of it. Then, in the 1985 opener, his knee was wrecked, and he left on a stretcher. That was less than three years after high school. Most of the money was never guaranteed.
 
 [ON SCREEN: silhouette from the opening lights back up.]
 For five years, he was a what-if. Then Walter Payton talked him into trying again. He got himself back in shape, got a tryout with the Rams, and in 1990, eight years after that freshman season, he finally played in the NFL. Over two seasons, he played fifteen games and ran for 251 yards. It wasn't the career everybody expected. But of these seven, he's the only one who made it.
