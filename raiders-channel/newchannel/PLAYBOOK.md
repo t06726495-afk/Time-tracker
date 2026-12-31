@@ -109,3 +109,10 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 - The title stretches it. He was a walk-on, third-string tight end, and we found nothing saying he was on the FBI's Most Wanted list. Same problem as our Pickett line.
 - Some pictures look AI-made (the kid in the driveway, the men with guns at the table). Our rule: use one only if it can pass.
 - Long interview clips from other people's podcasts are the biggest claim risk. Keep them short and talk over the point.
+
+## Clickable titles (from about 60 searches, 2026-12-31)
+The user wants ideas "more click baity and virally engaging". What the huge titles share:
+- **Somebody is accused or hiding something.** "The Game the NFL Wants YOU TO FORGET" 16.8M, the NCAA one 4.6M, "Most RIGGED Moments in NFL History" 4.2M, "These NFL Players Believe Their Super Bowls were Rigged. Why?" 3.8M on 65.8k subs.
+- **One person, one shocking thing.** "He Was So Violent...The NFL BANNED Him" 912k, "He 'Died' On Live TV" 3.4M.
+- **The same subject with a flat title dies.** "Gambling Scandals That Shocked Football" 2.9k. "I Exposed the NFL's Darkest Secret" 46k (says nothing real).
+- Rule for ours: name one shocking TRUE thing, leave out the how or why. Title and cover say different things. If the shocking part is a claim, the title says who claims it or asks it as a question, and the video gives the denial too.

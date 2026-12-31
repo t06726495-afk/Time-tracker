@@ -486,3 +486,12 @@ The user said "5 more". This time picked from hits on small channels where possi
 5. NFL Stars Who Almost Played Baseball. Brady (Expos, 18th round, 1995), Mahomes (Tigers, 37th, 2014), Kyler Murray (A's, 9th overall, 2018), Elway (Yankees, 2nd, 1981). Fits the user's MLB and A's interest. Least proof: no big video on it found.
 Suggested order: Lost Everything, Robbed before Jan 25, Fakes, Super Bowl night around Feb 7.
 Checked and dropped: Wrong Way Riegels / one-play careers (6k), crazy recruiting stories (171k on about 1M subs), Colts midnight move (998k already), one-year wonders and Heisman rankings (done many times).
+
+### Clickbait batch (2026-12-31, sent, waiting on the user's pick)
+The user: "I need something more click baity and virally engaging". Title formula is in newchannel/PLAYBOOK.md.
+1. "Did This Coach Throw the Super Bowl?" (recommended). Raiders vs Bucs, Super Bowl XXXVII. Tim Brown said Callahan sabotaged it, Jerry Rice agreed. MUST include: Callahan denied it, Brown softened it days later, Gannon and Romanowski disagreed. Barret Robbins part told with respect. Best week: about Feb 7.
+2. "He Fumbled on Purpose". Dennis Lundy, Northwestern vs Iowa 1994, admitted fumbling at the 1 to win a $400 bet, one month in prison for lying to a grand jury. Could be the lead of a "games that were really fixed" list. Toledo not checked.
+3. "This NFL Player Fell Into the Ocean. Alone." Rob Konrad, 2015, boat left on autopilot, swam 9 miles with no life jacket. Reports say 9 to 10 hours, his own timeline points to more. Only copy found has 83 views; "NFL Players Who ALMOST DIED" list has 1.0M.
+4. "One Video Cost Him Millions in 10 Minutes". Laremy Tunsil's draft night. Loss estimates run $7M to $16M, so say that. Secret Base did it, 2.4M; do a list of draft nights instead. Fits April. La'el Collins not checked.
+5. "Fired Before His First Game". Mike Price (Alabama 2003, never coached a game), George O'Leary (Notre Dame, 5 days, resume lies; he resigned), Bobby Petrino (Arkansas 2012, check the crash details). No list found.
+If picked, number 1 replaces "The Night Before the Super Bowl" in the posting order.
