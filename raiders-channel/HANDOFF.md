@@ -399,3 +399,11 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - Dupree did reach the NFL (15 games), so the opening turns that into the mystery. The other six played zero regular season games.
 - Facts were checked through search results. Before recording: check the Ernie Davis quote against the magazine page.
 - Next: user notes, then the voice decision (Liam after credits reset, a paid plan, or the user's own voice), then photos and clips. Voice needs about 9,500 ElevenLabs credits, which is nearly a whole free month.
+
+### "Lost Everything" script v2, after the vidIQ pass (2026-12-31, sent)
+- New order: Dyer, Prothro, Perrilloux, Lattimore, Clarett, like/subscribe at 67%, Dupree, Davis. Old order is in git history (v1).
+- vidIQ changed 3 lines. Kept 2 ("first number", "that SUV"). Dropped "Four left..." because moving Dupree fixes the same problem better.
+- Fixed after its flags: Dupree's 15 games are over two seasons, McCoy wording, Dyer run was with just over two minutes left. The Davis quote was replaced with the article's title, so that check is done.
+- No 2026 update found for Prothro. The script says "as of late 2025".
+- User said "not yet" on the voice. Don't push it. They also made a new email for a second free ElevenLabs account; told them no, one account only.
+- vidIQ's next-video ideas, view counts confirmed: Heisman winners who never played (169.7K views on a 653-sub channel), top recruits "what happened to them" (401.7K views, TheHuddleHouse, 46.7K subs), full Dupree story (weakest: MattBeGreat already has a 28-min one with 228K, and he's in video 1).

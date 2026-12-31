@@ -23,5 +23,25 @@ Built from four football videos that did far better than their channel size, plu
 6. Like/subscribe: a short line at 60-75% and again at the end.
 7. Five hook options, pick by reading them out loud. Don't trust hookscore.py: it rated the 1.7M video's opening 48, "WEAK", and its own notes say it barely separates hits from misses.
 
+## Learned from the vidIQ pass on video 1 (2026-12-31)
+vidIQ said its reasons were general advice, not YouTube data. So the fact rules are firm, and the retention ideas stay "to test" until our own graphs back them up.
+
+**Firm (fact and wording):**
+- Keep the time span attached to the number. "In 1990 he made the NFL. It was 15 games" was wrong, because the 15 games were over two seasons.
+- Small connecting words are claims too. "Had to settle for its backup plan" said more than the source did.
+- If sources word a quote differently, use something they all agree on, like the article's title.
+- A callback has to match what the opening scene really showed.
+- Read it out loud for clumsy repeats ("the first one is one").
+
+**To test (fill in from the retention graph):**
+| Idea | How video 1 uses it | Result |
+|---|---|---|
+| Don't answer the hook's question until about 70% | Dupree moved from 27% to 69% | |
+| Never put two stories with the same kind of fall back to back | Dyer and Perrilloux split up by Prothro | |
+| Court and contract parts: one fact per line, say what they gave up | Clarett section rewritten | |
+| Like/subscribe line also points at the hook's answer | "One of them is the guy who played all fifteen" at 67% | |
+
+**Prompt that worked:** tell it not to change facts or add claims, make it list old line, new line and why, make it say if the reason is data or general advice, and ask for the 3 weakest spots. The weak spots were worth more than the line edits.
+
 ## Transcripts
 `yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format vtt -o "%(id)s" URL`, then `python3 transcript.py FILE.vtt`. Works on some videos. If YouTube asks for a sign-in, skip that video. No MCP server needed.
