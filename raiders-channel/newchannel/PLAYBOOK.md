@@ -81,3 +81,4 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 - Tall crop: the window follows the player. Keep him between y 500 and 1050, big words around y 1200, captions at y 1395, nothing important below 1470 or right of 940.
 - End card: the countdown list with only this player's name showing, "ONLY #6", "FULL VIDEO ON THE CHANNEL", like and subscribe pressed. Voice B says "And that's only number six. The full countdown is on the channel."
 - The like and subscribe buttons also pop up once at 60-75% with clicks and no words, so the story does not stop.
+- Never fill the bottom of a tall crop with a mirror image: it shows upside-down players. `fillbot()` in tall.py paints plain grass there instead.
