@@ -361,3 +361,4 @@
 - Shorts signals YouTube names: chose to watch vs swiped, average duration, average % viewed, likes, surveys.
 - Oct 1, 2026 originality change: re-uploads reach fewer people in the Shorts feed. Commentary, real editing and storytelling count as original, so clips need our narration and graphics. Plain clip edits are at risk.
 - Shorts views bug in December, marked fixed Dec 21-22; users still complain. It doesn't explain the 1k ceiling, which started in November.
+- 2026-12-31: the user says the 8-minute video has 1 real view and the rest are their own. The sheet fits (4 live views; both tracked views came from the home/subscription feed). Saquon was at 991 live views about 15 hours after posting, so the 10-12 hour push never came. The user believes it's the account; recommendation is to stop posting on it and start clean. Waiting for a yes on the channel kit.
