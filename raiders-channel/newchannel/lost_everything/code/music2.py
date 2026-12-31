@@ -1,7 +1,8 @@
 # music2.py: music for the whole video with the new opening: story music comes from music.py (its old opening left out), the opening gets a fast beat of its own
 import re,numpy as np
 src=open('music.py').read(); L=src.split('\n'); L=[l for l in L if not l.startswith("seg(0,s0('O1')")]; assert len(L)==len(src.split('\n'))-1
-exec('\n'.join(L).replace("np.save('music.npy'","np.save('music_b.npy'"))
+import os; J_='\n'.join(L).replace("np.save('music.npy'","np.save('music_b.npy'")
+exec(J_ if not os.path.exists('music_b.npy') else J_[:J_.index('X=lambda k')]+"\nn=int(2.6*SR); t=np.arange(n)/SR; ir=lambda s:filt(np.random.default_rng(s).normal(0,1,n),[220,5200],'band')*np.exp(-t/.62)*np.clip(t/.012,0,1); hp=lambda x:filt(x,32,'high')")
 import plan_i as P
 TI=P.TI; wi=P.w; D0=0
 dry=np.zeros(int((TI+1)*SR)); wet=np.zeros_like(dry)
@@ -18,7 +19,7 @@ def beat(a,b,bpm,ch,g=1.,full=True):
     B=60/bpm; n=int(np.ceil((b-a)/(B/4)-1e-6)); A=np.zeros(int((b-a+3)*SR)); Wt=np.zeros_like(A)
     for i in range(n):   # sixteenths
         t=i*B/4; s=i%16; bar=i//16; r_,no=ch[bar%len(ch)]; left=b-a-t
-        if s in (0,6,10): put(A,b808(r_-12 if r_>36 else r_,min(left,B*(1.4 if s!=6 else .9))),t,.50); put(A,kick(),t,.55)
+        if s in (0,6,10): put(A,b808(r_-12 if r_>36 else r_,min(left,B*(1.4 if s!=6 else .9))),t,.20); put(A,kick(),t,.34)
         if s in (4,12) and full: put(A,clap(),t,.26); put(Wt,clap(),t,.10)
         if s%2==0: put(A,hat(),t,.17 if s%4==0 else .11)
         if s in (13,15) or (bar%2 and s in (7,)): put(A,hat(),t,.10)
@@ -30,9 +31,9 @@ def drone(a,b,ms,g=1.): x=strings(ms,b-a-.3,.12,380); put(wet,x[:int((b-a)*SR)],
 tg=P.tg; tA=P.tA; tput=wi('put')-.06; t15=P.t15; tF=P.tF; tL=wi('and',2)-.06; tE=P.tq+.42
 E5=((38,(50,57,62,65)),(38,(50,57,62,65)),(34,(46,53,58,62)),(36,(48,55,60,64)))
 bp=60*10/P.th   # ten beats to the Heisman hit
-beat(0,tg-.02,bp,E5,.95); drone(tg,tA+.02,(26,38,45),1.0)
-for i in range(3): put(dry,kick(),tg+.75+i*.75,.5); put(dry,kick(),tg+.75+i*.75+.2,.26)
-drone(tput,tF,(26,38,41,45),1.0)
+beat(0,tg-.02,bp,E5,.95); drone(tg,tA+.02,(38,45),.55)
+for i in range(3): put(dry,kick(),tg+.75+i*.75,.36); put(dry,kick(),tg+.75+i*.75+.2,.18)
+drone(tput,tF,(38,41,45),.75)
 B=(t15-tput)/8
 for i in range(8): put(dry,kick(),tput+i*B,.25+.04*i)
 for i in range(int((tF-t15-.35)/B)): put(dry,kick(),t15+i*B,.30); put(dry,tick(),t15+i*B+B/2,.14)

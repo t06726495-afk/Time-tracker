@@ -81,3 +81,4 @@
 - 2026-12-31: Hits placed exactly on a word hide the word. After adding effects, run the finished sound through whisper again and lower whatever eats a word.
 - 2026-12-31: Build the opening as its own piece, so it can be redone without touching the other ten minutes.
 - 2026-12-31: Before giving up on free sounds because sites are blocked, search npm. Whole CC0 effect libraries are published there.
+- 2026-12-31: When turning a setting down does nothing, stop turning it and find out why. The bass cut was being added back in one line later, and "bass under 120 Hz" was partly measuring the narrator's voice.

@@ -32,6 +32,10 @@ Taken from two football videos the user sent (a Madden franchise video and a "le
 - Small sounds tied to what's on screen: stamp thud, typing, page turn, lock, counter ticks, mouse clicks on like/subscribe.
 - Loudness: big hits about as loud as the voice, whooshes a bit under, clicks well under. Everything above the deep bass drops while he talks, or the hit eats the word ("ALL" and "guess" both vanished in the first mix).
 - No effects on injuries, illness or death.
+- Check the mix against videos the user likes, not against a guess: compare the 25-75 Hz level, the loud and quiet moments, and how many sounds per second. The first mix had about 8-10 dB too much deep bass in the opening. Target: 25-75 Hz about 13-17 dB under the total.
+- Only the one or two biggest hits ring out. Cut the other booms to under half a second, or their tails pile up.
+- Counters get about 4 quiet ticks, not one per number. No cartoon pops.
+- ears.py is a small listener (free CLAP model). Good for "does this sound like a documentary or a mess" and for whooshes and booms. Bad at very short clicks: it calls them all pops.
 - Free sounds: npm package `@fastmotion/sfx` (320 effects, CC0, no credit needed). Each file lists the exact moment it lands. The ElevenLabs key has no permission for sound effects.
 
 ## Learned from the vidIQ pass on video 1 (2026-12-31)

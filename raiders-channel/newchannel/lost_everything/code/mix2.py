@@ -8,35 +8,35 @@ SR=48000; TI=P.TI; CUT=25.5; D=TI-CUT; TOT=Q.TOT+D; N=int(TOT*SR); w,s0,e0=Q.w,Q
 rd=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).copy()
 a=rd('voice.wav'); b=rd('intro_v.wav'); rm=lambda x:np.sqrt((x[np.abs(x)>.01]**2).mean()); v=np.zeros(N,np.float32); b*=rm(a)/rm(b); v[:len(b)]=b[:N]; c=int(CUT*SR); i=int(TI*SR); q=a[c:c+N-i]; v[i:i+len(q)]+=q
 v*=.125/rm(v); h=SR//10; q=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,int(.8*SR)),0,None))[::h]; v*=np.interp(np.arange(N),np.arange(len(q))*h,uniform_filter1d(np.clip(.135/np.maximum(q,1e-6),.6,1),5))
-M=np.zeros((N,2),np.float32); mi=np.load('music_i.npy'); mb=np.load('music_b.npy'); M[:len(mi)]=mi*1.12; j=int((CUT-.03)*SR); x=mb[j:]; k=int((TI-.03)*SR); n=min(len(x),N-k); M[k:k+n]+=x[:n]
+M=np.zeros((N,2),np.float32); mi=np.load('music_i.npy'); mb=np.load('music_b.npy'); M[:len(mi)]=mi*.88; j=int((CUT-.03)*SR); x=mb[j:]; k=int((TI-.03)*SR); n=min(len(x),N-k); M[k:k+n]+=x[:n]
 n=SR//100; e=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,n*4),0,None)); e=maximum_filter1d(e[::n],35); e=uniform_filter1d(np.clip(e/.06,0,1),18); d=np.interp(np.arange(N),np.arange(len(e))*n,e); g=1-.58*d; g[:int(TI*SR)]=1-.42*d[:int(TI*SR)]; mm=M*(.175*g)[:,None]
 F=np.zeros((N,2),np.float32); LOG=[]
 def fx(i,t,db,pan=0.,rate=1.,cutoff=None,end=False):   # t: when it should land (final timeline); db: loudness of its loudest moment, voice is about -18
     s,at=get(i,rate); s=s*10**(db/20)
-    if cutoff: n_=int(cutoff*SR); s=s[:n_].copy(); f=min(n_,int(.03*SR)); s[-f:]*=np.linspace(1,0,f)[:,None]
+    if cutoff: n_=int((cutoff+at)*SR) if cutoff==.45 else int(cutoff*SR); s=s[:n_].copy(); n_=len(s); f=min(n_,int((.22 if cutoff==.45 else .03)*SR)); s[-f:]*=np.linspace(1,0,f)[:,None]
     at=len(s)/SR if end else at; i0=int((t-at)*SR); z=s[max(0,-i0):]; i0=max(0,i0); m=min(len(z),N-i0)
     if m<=0: return
     F[i0:i0+m]+=z[:m]*np.array([1-pan,1+pan]); LOG.append((round(t,2),i,db))
 # ---------------- the new opening
 p=P.w
-fx('cinematic-drum-big',.03,-15); fx('whoosh-fast-hard',.05,-18)
+fx('cinematic-drum-big',.03,-15,cutoff=.45); fx('whoosh-fast-hard',.05,-18)
 for n_,t in enumerate(P.CUTS): fx(('whoosh-fast-hard','whoosh-fast-medium','swish-hard')[n_%3],t+.03,-19,.3*(1 if n_%2 else -1),1+.04*(n_%4))
 for t in P.ts[1:]: fx('mechanical-shutter-light',t+.01,-24)
-fx('riser-1s-strong',P.tN,-24,end=True); fx('cinematic-slam-massive',P.tN+.02,-14)
-fx('reverse-whoosh-short-strong',P.th,-21,end=True); fx('cinematic-metal-big',P.th+.02,-16); fx('shimmer-medium-bright',P.th+.10,-25)
-tb=P.HITS[2]; fx('reverse-whoosh-medium-strong',tb,-20,end=True); fx('boom-hit-strong',tb+.02,-14); fx('mechanical-shutter-heavy',tb+.02,-20)
-fx('boom-hit-soft',p('touchdown'),-20); fx('riser-1s-strong',P.tf,-21,end=True); fx('cinematic-slam-massive',P.tf+.02,-13); fx('bass-808-medium',P.tf+.02,-18)
+fx('riser-1s-strong',P.tN,-24,end=True); fx('cinematic-slam-massive',P.tN+.02,-14,cutoff=.45)
+fx('reverse-whoosh-short-strong',P.th,-21,end=True); fx('cinematic-metal-big',P.th+.02,-16,cutoff=.45); fx('shimmer-medium-bright',P.th+.10,-25)
+tb=P.HITS[2]; fx('reverse-whoosh-medium-strong',tb,-20,end=True); fx('boom-hit-strong',tb+.02,-14,cutoff=.45); fx('mechanical-shutter-heavy',tb+.02,-20)
+fx('boom-hit-soft',p('touchdown'),-20,cutoff=.45); fx('riser-1s-strong',P.tf,-21,end=True); fx('cinematic-slam-massive',P.tf+.02,-13,cutoff=.45); fx('bass-808-medium',P.tf+.02,-18,cutoff=.45)
 t=p('and'); fx('foley-paper-slide',t+.05,-22); fx('writing-pen-write',p('signed')+.05,-23,cutoff=.75)
 def ticks(t0,t1,n,db,rise=.0,k='data-tick'): [fx(k,t0+(t1-t0)*i/max(1,n-1),db,0,1+rise*i/n) for i in range(n)]
-t6=P.t6; ticks(t6+.04,t6+.85,16,-25,.5); fx('money-register',t6+.97,-19); fx('cinematic-drum-big',t6+.97,-15)
-fx('mechanical-lock-heavy',P.tl,-18); fx('impact-deep-hard',P.tl+.02,-14); fx('cinematic-metal-big',P.tl+.02,-22)
-for n_,t in enumerate(P.TP): fx('click-mouse-firm',t+.02,-19); fx('pop-large-in',t+.03,-21,(n_-3)*.12,1+.05*n_); fx('swish-medium',t+.02,-25,(n_-3)*.12)
+t6=P.t6; ticks(t6+.04,t6+.85,8,-27,.5); fx('money-register',t6+.97,-19); fx('cinematic-drum-big',t6+.97,-15,cutoff=.45)
+fx('mechanical-lock-heavy',P.tl,-18); fx('impact-deep-hard',P.tl+.02,-14,cutoff=.45); fx('cinematic-metal-big',P.tl+.02,-22,cutoff=.45)
+for n_,t in enumerate(P.TP): fx('click-mouse-firm',t+.02,-19); fx('swish-medium',t+.02,-25,(n_-3)*.12)
 for n_,t in enumerate(P.TD[:-1]): fx('mechanical-switch-heavy',t+.01,-19,(n_-3)*.12,1-.03*n_)
-fx('cinematic-thunder-big',P.tA-.01,-18); fx('cinematic-slam-massive',P.tA-.02,-13.5); fx('bass-sub-drop-long',P.tA+.05,-16)
-fx('riser-2s-strong',P.t15,-22,end=True); [fx('data-tick',P.ta+(P.t15-P.ta)*(1-(1-(i+.5)/15)**(1/3)),-23,0,1+.04*i) for i in range(15)]; fx('boom-hit-strong',P.t15+.02,-15); fx('tone-ding-high',P.t15+.02,-26)
+fx('cinematic-thunder-big',P.tA-.01,-18); fx('cinematic-slam-massive',P.tA-.02,-13.5); pass
+fx('riser-2s-strong',P.t15,-22,end=True); [fx('data-tick',P.ta+(P.t15-P.ta)*(1-(1-(i+.5)/15)**(1/3)),-26,0,1+.04*i) for i in range(15)]; fx('boom-hit-strong',P.t15+.02,-15,cutoff=.45); fx('tone-ding-high',P.t15+.02,-26)
 fx('reverse-whoosh-long-strong',P.tF,-19,end=True); fx('cinematic-drum-massive',P.tF+.02,-11); fx('boom-drop-strong',P.tF+.02,-15)
-for n_,t in enumerate(P.TL): fx('whoosh-fast-medium',t+.04,-22,(n_-3)*.14); fx('impact-heavy-firm',t+.10,-16,(n_-3)*.14,1-.03*n_)
-[fx('click-latch-firm',t,-19.5,(4-k)*.12,1+.03*(n_%5)) for n_,(t,k) in enumerate(zip(P.RT,P.RK))]; fx('boom-hit-soft',p('games')+.02,-18); fx('boom-hit-medium',P.tg2+.02,-17); fx('riser-2s-strong',P.tq+.42,-23,end=True)
+for n_,t in enumerate(P.TL): fx('whoosh-fast-medium',t+.04,-22,(n_-3)*.14); fx('impact-heavy-firm',t+.10,-16,(n_-3)*.14,1-.03*n_,cutoff=.25)
+[fx('click-latch-firm',t,-19.5,(4-k)*.12,1+.03*(n_%5)) for n_,(t,k) in enumerate(zip(P.RT,P.RK))]; fx('boom-hit-soft',p('games')+.02,-18,cutoff=.45); fx('boom-hit-medium',P.tg2+.02,-17,cutoff=.45); fx('riser-2s-strong',P.tq+.42,-23,end=True)
 fx('riser-1s-strong',P.tq+.42,-24,end=True)
 # ---------------- the stories
 quiet=lambda t:(s0('62')-.3<t<s0('63')+6) or (s0('10') if '10' in Q.PA else 542)-.2<t<s0('E0')-.4 or w('42','three')-3<t<w('42','three')+2   # his broken leg, the torn knee, and Ernie Davis: no effects
@@ -69,13 +69,13 @@ for e_ in EV:
     if k_=='stamp': fx('impact-heavy-firm',T+.10,-15.5,0,.95); fx('foley-paper-touch',T+.10,-24)
     if k_=='typed': fx('keyboard-typing-quick-medium',T,-24,cutoff=max(.25,min(1.6,e_[2]-t)))
     if k_=='count':
-        n_=int(clip:=max(5,min(16,(e_[2]-t)*18))); (e_[3]>0) and ticks(T+.03,A(e_[2])-.04,n_,-26,.4)
+        n_=4; (e_[3]>0) and ticks(T+.03,A(e_[2])-.08,n_,-28,.4)
         if e_[3]==6e6: fx('money-register',A(e_[2]),-19); fx('boom-hit-medium',A(e_[2]),-17)
         elif e_[3]==0: fx('impact-deep-soft',T+.05,-18)
         else: fx('data-number-land',A(e_[2]),-22)
     if k_=='calflip': fx('props-page-turn',T+.05,-22)
     if k_=='scoreboard': fx('mechanical-switch-heavy',T+.05,-20); fx('boom-hit-soft',T+.05,-20)
-    if k_=='pin': fx('pop-large-in',T+.05,-21)
+    if k_=='pin': fx('impact-light-firm',T+.05,-20)
     if k_=='slots': fx('foley-card-slide',T-.05,-21); fx('boom-hit-medium',T+.12,-17.5)
     if k_=='doors':
         if e_[2]=='shut': fx('mechanical-lock-heavy',T+.02,-20); fx('impact-deep-hard',T+.02,-16)
@@ -83,16 +83,19 @@ for e_ in EV:
     if k_=='cross': fx('impact-medium-firm',T+.03,-18)
     if k_=='bars':
         fx('mechanical-slider-heavy',T+.1,-20); fx('cinematic-metal-big',T+.35,-18)
-    if k_=='twodeals': fx('foley-card-touch',T+.03,-19); fx('pop-large-in',T+.03,-23)
+    if k_=='twodeals': fx('foley-card-touch',T+.03,-19)
     if k_=='ring': fx('writing-marker-draw',T+.02,-25,cutoff=.45)
-    if k_=='depth': fx('pop-large-in' if e_[2]=='d2' else 'swish-soft',T+.04,-22)
+    if k_=='depth': fx('foley-card-touch' if e_[2]=='d2' else 'swish-soft',T+.04,-22)
     if k_=='yards': fx('swish-soft',T+.05,-24)
     if k_=='likesub': fx('click-mouse-firm',T+.02,-16); e_[2]=='sub' and fx('tone-ding-high',T+.10,-23)
 fx('whoosh-medium-hard',A(w('60','Catch')-.2),-20); fx('boom-hit-strong',A(w('60','Catch')-.10),-15)
 fx('riser-1s-strong',A(w('55','Zero')),-23,end=True); fx('riser-1s-strong',A(Q.END),-22,end=True); fx('boom-hit-medium',A(Q.END)+.04,-15)
 from scipy.signal import butter,sosfiltfilt   # effects make room for the voice: everything above the deep bass drops while he talks
-lo=sosfiltfilt(butter(2,220,'low',fs=SR,output='sos'),F,axis=0).astype(np.float32); e2=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,int(.05*SR)),0,None)); e2=uniform_filter1d(np.clip(maximum_filter1d(e2[::480],7)/.07,0,1),5); dk=1-.48*np.interp(np.arange(N),np.arange(len(e2))*480,e2); F=(lo+(F-lo)*dk[:,None]).astype(np.float32)
+lo=sosfiltfilt(butter(2,220,'low',fs=SR,output='sos'),F,axis=0).astype(np.float32); e2=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,int(.05*SR)),0,None)); e2=uniform_filter1d(np.clip(maximum_filter1d(e2[::480],7)/.07,0,1),5); dk=1-.48*np.interp(np.arange(N),np.arange(len(e2))*480,e2); hi_=(F-lo)*dk[:,None]; lo[:int(TI*SR)]*=.50; lo[int(TI*SR):]*=.90; F=(lo+hi_).astype(np.float32)
 o=np.stack([v,v],1)+mm+F; o=np.tanh(o*.95); wf.write('mix.wav',SR,o.astype(np.float32)); wf.write('fx_only.wav',SR,F); json.dump(sorted(LOG),open('fxlog.json','w'))
 r=lambda q,a,b:round(float(20*np.log10(np.sqrt((q[int(a*SR):int(b*SR)]**2).mean())+1e-9)),1)
 print('length',round(TOT,2),'effects',len(LOG),'opening',sum(l[0]<TI for l in LOG),'nan',np.isnan(o).sum()); print('music minus voice',{p_:round(r(mm,A(s0(p_)),A(s0(p_))+8)-r(v,A(s0(p_)),A(s0(p_))+8),1) for p_ in ('70','60','51','40','30','20','14','E0')},'opening',round(r(mm,0,16)-r(v,0,16),1))
 sec=[r(o,i,i+1) for i in range(int(TOT)-1)]; print('quietest seconds',sorted((x,i) for i,x in enumerate(sec))[:5]); print('gap before the first title',r(o,TI-.40,TI-.08))
+
+B25=lambda x:r_(sosfiltfilt(butter(4,[25,75],'band',fs=SR,output='sos'),x)); r_=lambda x:round(float(10*np.log10((x**2).mean()+1e-12)),1); n30=int(TI*SR)   # STEMS
+print('opening, 25-75 Hz: voice',B25(v[:n30]),'music',B25(mm[:n30].mean(1)),'effects',B25(F[:n30].mean(1)),'all',B25(o[:n30].mean(1)),'| full range all',r_(o[:n30].mean(1)))

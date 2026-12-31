@@ -425,3 +425,8 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - The stories start 4.75 seconds later than in v1. Chapter times in POST.md are updated.
 - Checks: 97.7% of the script heard correctly in the final sound (the misses are numbers and names), -14.1 LUFS, no effects during Prothro's injury or the Ernie Davis story except one low boom on his title card.
 - Next: the user's notes, one Short from this video, then the channel kit.
+
+### "Lost Everything" v3: sound cleaned up (2026-12-31, sent)
+- The user sent a reel (no message with it) saying Claude edits on mute, with three free tools: Openverse (free sounds), the real-sound skill, and earshot (Leonxlnx/earshot, listens to audio). Openverse is blocked by this environment's network. Adding earshot was blocked by the session's permission check, so it was not installed.
+- Used a public CLAP model instead (ears.py) and compared the mix with the two videos the user sent. Fixes: deep bass in the opening down about 6 dB, boom tails shortened, counter ticks cut, cartoon pops removed. 476 effects became 388.
+- Picture unchanged. Same length and same chapter times.
