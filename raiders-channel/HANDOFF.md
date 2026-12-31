@@ -430,3 +430,8 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - The user sent a reel (no message with it) saying Claude edits on mute, with three free tools: Openverse (free sounds), the real-sound skill, and earshot (Leonxlnx/earshot, listens to audio). Openverse is blocked by this environment's network. Adding earshot was blocked by the session's permission check, so it was not installed.
 - Used a public CLAP model instead (ears.py) and compared the mix with the two videos the user sent. Fixes: deep bass in the opening down about 6 dB, boom tails shortened, counter ticks cut, cartoon pops removed. 476 effects became 388.
 - Picture unchanged. Same length and same chapter times.
+
+### "Lost Everything" v4: voice fix (2026-12-31, sent, waiting on the user's ears)
+- User: "listen to his voice it's like roboted out". No timestamp given. The opening was the only sped-up part, so that is what was fixed: new take Nd, no speed change, more room over the beat. Opening is now 31.55 s (was 30.25), so the video is 11:15 and the chapter times moved 1-2 seconds (POST.md is updated).
+- The stories were never sped up and measure clean. If the user still hears it there, it is Liam himself on eleven_v3: get a timestamp and re-record that line.
+- ElevenLabs: about 8,500 of 10,000 credits used this month.

@@ -6,10 +6,10 @@ import plan as Q,plan_i as P; from sfx import get
 from G import Title,Lineup
 SR=48000; TI=P.TI; CUT=25.5; D=TI-CUT; TOT=Q.TOT+D; N=int(TOT*SR); w,s0,e0=Q.w,Q.s0,Q.e0
 rd=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).copy()
-a=rd('voice.wav'); b=rd('intro_v.wav'); rm=lambda x:np.sqrt((x[np.abs(x)>.01]**2).mean()); v=np.zeros(N,np.float32); b*=rm(a)/rm(b); v[:len(b)]=b[:N]; c=int(CUT*SR); i=int(TI*SR); q=a[c:c+N-i]; v[i:i+len(q)]+=q
+a=rd('voice.wav'); b=rd('intro3.wav'); rm=lambda x:np.sqrt((x[np.abs(x)>.01]**2).mean()); v=np.zeros(N,np.float32); b*=rm(a)/rm(b); v[:len(b)]=b[:N]; c=int(CUT*SR); i=int(TI*SR); q=a[c:c+N-i]; v[i:i+len(q)]+=q
 v*=.125/rm(v); h=SR//10; q=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,int(.8*SR)),0,None))[::h]; v*=np.interp(np.arange(N),np.arange(len(q))*h,uniform_filter1d(np.clip(.135/np.maximum(q,1e-6),.6,1),5))
 M=np.zeros((N,2),np.float32); mi=np.load('music_i.npy'); mb=np.load('music_b.npy'); M[:len(mi)]=mi*.88; j=int((CUT-.03)*SR); x=mb[j:]; k=int((TI-.03)*SR); n=min(len(x),N-k); M[k:k+n]+=x[:n]
-n=SR//100; e=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,n*4),0,None)); e=maximum_filter1d(e[::n],35); e=uniform_filter1d(np.clip(e/.06,0,1),18); d=np.interp(np.arange(N),np.arange(len(e))*n,e); g=1-.58*d; g[:int(TI*SR)]=1-.42*d[:int(TI*SR)]; mm=M*(.175*g)[:,None]
+n=SR//100; e=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,n*4),0,None)); e=maximum_filter1d(e[::n],35); e=uniform_filter1d(np.clip(e/.06,0,1),18); d=np.interp(np.arange(N),np.arange(len(e))*n,e); g=1-.58*d; g[:int(TI*SR)]=1-.62*d[:int(TI*SR)]; mm=M*(.175*g)[:,None]
 F=np.zeros((N,2),np.float32); LOG=[]
 def fx(i,t,db,pan=0.,rate=1.,cutoff=None,end=False):   # t: when it should land (final timeline); db: loudness of its loudest moment, voice is about -18
     s,at=get(i,rate); s=s*10**(db/20)
@@ -91,7 +91,7 @@ for e_ in EV:
 fx('whoosh-medium-hard',A(w('60','Catch')-.2),-20); fx('boom-hit-strong',A(w('60','Catch')-.10),-15)
 fx('riser-1s-strong',A(w('55','Zero')),-23,end=True); fx('riser-1s-strong',A(Q.END),-22,end=True); fx('boom-hit-medium',A(Q.END)+.04,-15)
 from scipy.signal import butter,sosfiltfilt   # effects make room for the voice: everything above the deep bass drops while he talks
-lo=sosfiltfilt(butter(2,220,'low',fs=SR,output='sos'),F,axis=0).astype(np.float32); e2=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,int(.05*SR)),0,None)); e2=uniform_filter1d(np.clip(maximum_filter1d(e2[::480],7)/.07,0,1),5); dk=1-.48*np.interp(np.arange(N),np.arange(len(e2))*480,e2); hi_=(F-lo)*dk[:,None]; lo[:int(TI*SR)]*=.50; lo[int(TI*SR):]*=.90; F=(lo+hi_).astype(np.float32)
+lo=sosfiltfilt(butter(2,220,'low',fs=SR,output='sos'),F,axis=0).astype(np.float32); e2=np.sqrt(np.clip(uniform_filter1d(v.astype(np.float64)**2,int(.05*SR)),0,None)); e2=uniform_filter1d(np.clip(maximum_filter1d(e2[::480],7)/.07,0,1),5); dk=1-np.where(np.arange(N)<TI*SR,.62,.48)*np.interp(np.arange(N),np.arange(len(e2))*480,e2); hi_=(F-lo)*dk[:,None]; lo[:int(TI*SR)]*=.50; lo[int(TI*SR):]*=.90; F=(lo+hi_).astype(np.float32)
 o=np.stack([v,v],1)+mm+F; o=np.tanh(o*.95); wf.write('mix.wav',SR,o.astype(np.float32)); wf.write('fx_only.wav',SR,F); json.dump(sorted(LOG),open('fxlog.json','w'))
 r=lambda q,a,b:round(float(20*np.log10(np.sqrt((q[int(a*SR):int(b*SR)]**2).mean())+1e-9)),1)
 print('length',round(TOT,2),'effects',len(LOG),'opening',sum(l[0]<TI for l in LOG),'nan',np.isnan(o).sum()); print('music minus voice',{p_:round(r(mm,A(s0(p_)),A(s0(p_))+8)-r(v,A(s0(p_)),A(s0(p_))+8),1) for p_ in ('70','60','51','40','30','20','14','E0')},'opening',round(r(mm,0,16)-r(v,0,16),1))

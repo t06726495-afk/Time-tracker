@@ -1,4 +1,4 @@
-# voice_new.py: the new opening: joins the two takes, squeezes the pauses, keeps word times -> intro.wav, intro_words.json
+# voice_new.py: the opening: joins takes Nd and Nb, squeezes the pauses, never changes the speed -> intro3.wav, intro3_words.json (copy to words_i.json)
 import json,subprocess,numpy as np,scipy.io.wavfile as wf,re
 SR=48000; out=[];T=.12; W=[]; out.append(np.zeros(int(.12*SR),np.float32))
 GAPS={'Na':[.26,.24,.26,.20,.30,.12,.12],'Nb':[]}
@@ -23,8 +23,8 @@ def take(k,cap,special):
             if t<x: return b
             if t<=y: return b+t-x
         return mp[-1][2]+mp[-1][1]-mp[-1][0]
-    for w,s,e in el: W.append([w,round(m2(s),3),round(max(m2(e),m2(s)+.05),3),'N',0 if k=='Na' else 1])
+    for w,s,e in el: W.append([w,round(m2(s),3),round(max(m2(e),m2(s)+.05),3),'N',0 if k!='Nb' else 1])
     print(k,info)
-take('Na',.20,{'nfl':.30,'heisman':.30,'believe':.32,'freshman':.34,'title':.22}); T+=.30; out.append(np.zeros(int(.30*SR),np.float32))
-take('Nb',.20,{'then':.22,'all':1.35,'nfl':.34,'fifteen':.42,'guy':.34})
-v=np.concatenate(out); wf.write('intro.wav',SR,v); json.dump(W,open('intro_words.json','w')); print(round(len(v)/SR,2))
+take('Nd',.16,{'nfl':.24,'heisman':.24,'believe':.24,'freshman':.26,'title':.18}); T+=.26; out.append(np.zeros(int(.26*SR),np.float32))
+take('Nb',.16,{'then':.20,'all':1.20,'nfl':.28,'fifteen':.34,'guy':.26})
+v=np.concatenate(out); wf.write('intro3.wav',SR,v); json.dump(W,open('intro3_words.json','w')); print(round(len(v)/SR,2))

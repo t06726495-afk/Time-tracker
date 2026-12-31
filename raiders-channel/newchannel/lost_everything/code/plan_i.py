@@ -1,6 +1,6 @@
 # plan_i.py: the new fast opening (its own little timeline); ends exactly where the first title card lands
 from G import *
-WD=json.load(open(D+'words_i.json')); nz=lambda x:x.lower().strip('.,?!"“”').replace('’',"'"); TI=30.25
+WD=json.load(open(D+'words_i.json')); nz=lambda x:x.lower().strip('.,?!"“”').replace('’',"'"); TI=31.55
 def w(x,n=0): L=[q for q in WD if nz(q[0])==x]; return L[n][1]
 def we(x,n=0): L=[q for q in WD if nz(q[0])==x]; return L[n][2]
 SH=[]

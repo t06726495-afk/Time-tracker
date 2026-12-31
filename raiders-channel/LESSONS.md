@@ -82,3 +82,4 @@
 - 2026-12-31: Build the opening as its own piece, so it can be redone without touching the other ten minutes.
 - 2026-12-31: Before giving up on free sounds because sites are blocked, search npm. Whole CC0 effect libraries are published there.
 - 2026-12-31: When turning a setting down does nothing, stop turning it and find out why. The bass cut was being added back in one line later, and "bass under 120 Hz" was partly measuring the narrator's voice.
+- 2026-12-31: The user heard Liam as "roboted out". Cause: the opening was sped up 5% with a stretching tool, and the beat sat on top of the words. Fixed with a naturally quicker take and no speed change. The word check (whisper) passed the bad version, so clear words do not mean a natural voice.

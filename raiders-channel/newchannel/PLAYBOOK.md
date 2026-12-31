@@ -35,6 +35,8 @@ Taken from two football videos the user sent (a Madden franchise video and a "le
 - Check the mix against videos the user likes, not against a guess: compare the 25-75 Hz level, the loud and quiet moments, and how many sounds per second. The first mix had about 8-10 dB too much deep bass in the opening. Target: 25-75 Hz about 13-17 dB under the total.
 - Only the one or two biggest hits ring out. Cut the other booms to under half a second, or their tails pile up.
 - Counters get about 4 quiet ticks, not one per number. No cartoon pops.
+- Never speed up or stretch the voice, not even 5%. It turns robotic. Need it faster? Cut pauses or record a faster take. robo.py scores how clean the voice is: raw Liam takes sit around 8 dB, and 6.5 was heard as robotic.
+- In the opening, the beat and effects drop about 60% while he talks.
 - ears.py is a small listener (free CLAP model). Good for "does this sound like a documentary or a mess" and for whooshes and booms. Bad at very short clicks: it calls them all pops.
 - Free sounds: npm package `@fastmotion/sfx` (320 effects, CC0, no credit needed). Each file lists the exact moment it lands. The ElevenLabs key has no permission for sound effects.
 
