@@ -365,3 +365,9 @@
 - 2026-12-31: the user said to use "the Chatterbox voice from the Jeanty video" from now on. That Reel's voice was really Liam (ElevenLabs, out of credits); told them. Default is now Chatterbox's built-in voice, seed 17, exaggeration .45-.5, cfg .42 (jeanty/chatterbox_sample.py). Sent the same Jeanty script in it as a sample; waiting to hear if they like it. Mailata, Metcalf and the 8-minute video already have Liam's voice baked in and need no credits.
 - 2026-12-31: phone verification is limited to 2 channels per number per year; both are used. Deleting channels is not confirmed to free it. The user is aging a new channel.
 - 2026-12-31: the user hated the Chatterbox sample. Chatterbox is NOT the default any more; don't use it for new videos. Liam (ElevenLabs) is the voice they like. Until credits reset: the user's own voice, or wait.
+
+## 2026-12-31: FRESH START (read this first)
+- The user made a new Google account and YouTube channel, uses it as their main account, and is waiting a few days before posting. New content, name, profile, everything. Don't carry over old formats, characters or branding by default. Keep only the lessons and analytics.
+- Goals: videos they like and know about, not a tiny niche, growth, and making money. Money now matters (it didn't on the old channels), so plan for original commentary rather than raw clips.
+- I sent 10 questions about taste, voice, format, time and money. Next: turn the answers into 2-3 channel concepts, then name, profile and first videos. Build nothing before that.
+- Lessons to keep: no cartoon animation, no Chatterbox voice, varied videos, real footage plus commentary, judge Shorts by views/hour in hours 3-12.
