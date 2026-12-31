@@ -23,7 +23,8 @@ That makes `env/` (Python tools), `fonts/`, `sfxpack/` and `clap/`. Run everythi
 
 ## Style
 
-- 1080x1440, 30 fps, full-screen crop, 13 to 18 seconds, short hook, no thumbnail.
+- 1080x1440, 30 fps, full-screen crop, about 18 seconds, short hook, no thumbnail.
+- Pace: known name about 1.3 s, reveal about 2.1 s, first name (with the title) and last reveal about 2.5 s. Half a second less per section was too fast.
 - Close 4K-style shots of players celebrating or just standing there. Not scoring, not warming up.
 - All new clips: nothing that was in an earlier video, and never the same play twice from another angle.
 - Light slow motion is fine if it looks good. No made-up in-between frames on close-ups or fast camera moves.
@@ -56,7 +57,10 @@ Keep a list of every source with its link, and give it to the user.
 
 ## 3. Build the edit
 
-1. Copy `shots_example.py`, fill in the shots, and put the cuts on the song's beats.
+1. Copy `shots_example.py`, fill in the shots, and put the cuts on the song's beats, with every reveal on the first beat of a bar.
+   - Song too short: `longsong.py song.m4a longer.m4a BEAT A B E` repeats a stretch of it without a gap.
+   - `win.py shots.json sheet.png CUT,FRAMES,...` shows whether each clip has enough clean footage for its section.
+   - Countries: `flags.sh fr cm ...`, then show the flag they play for and an arrow to the flag they could have had.
 2. `names.py shots.json v.mp4` renders it.
 3. `strip.py v.mp4 sheet.png CUT,FRAMES,...` shows three frames of every shot. Look for logos at the edges, cut-off faces and text that is too small.
 
@@ -70,7 +74,7 @@ Pack: npm `@fastmotion/sfx` (320 sounds, CC0). Extra: Openverse, CC0 only, if `a
 - Clicks only when something pops on screen. No cartoon pops. No effects on injuries.
 - If there is a voice, turn effects down while it talks.
 
-`sounds_example.json` is a plan that passed the check: `[sound, second it hits, volume against the song in dB, longest length in seconds or null]`.
+`sounds_example.json` is a plan that passed the check: `[sound, second it hits, volume against the song in dB, longest length in seconds or null]`. The volumes only fit that song part: check a new song or new cuts with `heard.py` and adjust.
 
 `mix.py sounds.json song.m4a v.mp4 FINAL.mp4 FINAL-no-music.mp4` makes both versions at about -14 LUFS. `heard.py sounds.json song.m4a` shows whether each effect stands out of the song. About +3 to +7 dB in its best band is enough for a whoosh.
 

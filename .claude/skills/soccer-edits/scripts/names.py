@@ -45,8 +45,31 @@ def line(cv,t,f,cy,col,sy=1.,dy=0,al=1.,reveal=1.):
     if reveal<1: a*=np.clip(((W-tw)/2+tw*reveal-np.arange(W))/40+1,0,1)[None]
     if sy!=1: a=cv2.warpAffine(a,np.float32([[1,0,0],[0,sy,hh/2*(1-sy)]]),(W,hh))
     s1=np.clip(cv2.GaussianBlur(a,(0,0),4)*.75+cv2.GaussianBlur(a,(0,0),15)*.75,0,.82)*al; a=a*al; y0=int(round(cy+dy-hh/2)); r=cv[y0:y0+hh]; r=r*(1-s1[...,None]); r=r*(1-a[...,None])+np.float32(col[::-1])*a[...,None]; cv[y0:y0+hh]=r; return cv
+def sticker(c,w=196,h=147,bd=6,rd=20,m=30):
+    """a flag as a rounded sticker with a white edge and a soft shadow: colour and see-through part"""
+    z=4; a=Image.new('L',((w+2*m)*z,(h+2*m)*z),0); ImageDraw.Draw(a).rounded_rectangle((m*z,m*z,(m+w)*z,(m+h)*z),rd*z,fill=255); b=Image.new('L',a.size,0); ImageDraw.Draw(b).rounded_rectangle(((m+bd)*z,(m+bd)*z,(m+w-bd)*z,(m+h-bd)*z),(rd-bd)*z,fill=255)
+    f=Image.new('RGB',a.size,(255,255,255)); g=Image.open(f'flags/{c}.png').convert('RGB').resize(((w-2*bd)*z,(h-2*bd)*z),Image.LANCZOS); f.paste(g,((m+bd)*z,(m+bd)*z)); f=Image.composite(f,Image.new('RGB',a.size,(255,255,255)),b)
+    s=(w+2*m,h+2*m); f,a=(np.array(q.resize(s,Image.LANCZOS)).astype(np.float32) for q in(f,a)); return f[...,::-1],a/255
+def stick(cv,st,cx,cy,z=1.):
+    f,a=st; h,w=a.shape; M=np.float32([[z,0,cx-w/2*z],[0,z,cy-h/2*z]]); g=lambda x:cv2.warpAffine(x,M,(W,H),flags=cv2.INTER_AREA if z<1 else cv2.INTER_LINEAR); A=g(a); C=g(f*a[...,None]); s=np.clip(cv2.GaussianBlur(A,(0,0),9)*.8,0,.7)[...,None]; return cv*(1-s)*(1-A[...,None])+C
+def arrow(cv,x0,x1,cy,p,col):
+    """grows from left to right"""
+    if p<=0: return cv
+    z=4; x1=x0+(x1-x0)*max(p,.25); hd,ht,sh=64,52,14; im=Image.new('L',(W*z//2,160*z//2),0); d=ImageDraw.Draw(im); q=z//2; y=80*q; d.rounded_rectangle((x0*q,y-sh*q,(x1-hd+8)*q,y+sh*q),sh*q,fill=255); d.polygon([((x1-hd)*q,y-ht*q),(x1*q,y),((x1-hd)*q,y+ht*q)],fill=255)
+    a=np.array(im.resize((W,160),Image.LANCZOS)).astype(np.float32)/255; s=np.clip(cv2.GaussianBlur(a,(0,0),4)*.75+cv2.GaussianBlur(a,(0,0),14)*.7,0,.8)[...,None]; a=a[...,None]; y0=int(cy-80); r=cv[y0:y0+160]; cv[y0:y0+160]=r*(1-s)*(1-a)+np.float32(col[::-1])*a; return cv
+POP=[.45,.85,1.14,1.05]
+def flags(cv,s,i,k,ST,FY=960,fw=196,gap=24,aw=172):
+    """flag they play for; on the reveal it slides left, an arrow grows out of it and the other flag(s) pop in"""
+    me=ST[s['flag']]; to=s.get('to')
+    if not to: return stick(cv,me,W/2,FY,1 if k==0 or i>=4 else POP[i])
+    tw=fw+gap+aw+gap+len(to)*fw+(len(to)-1)*20; L=(W-tw)/2; e=1-(1-min(1,(i+1)/6))**3; x=W/2+(L+fw/2-W/2)*e; a0=L+fw+gap
+    cv=arrow(cv,a0,a0+aw,FY,1-(1-min(1,max(0,(i-2)/5)))**2,(255,255,255))
+    for j,c in enumerate(to):
+        n=i-6-4*j
+        if n>=0: cv=stick(cv,ST[c],a0+aw+gap+fw/2+j*(fw+20),FY,1 if n>=4 else POP[n])
+    return stick(cv,me,x,FY)
 def render(k):
-    s=sh[k]; fr=frames(s); n=len(fr); real='sub' in s; out=[]; drop=k==2; last=k==len(sh)-1; f=fit(s['top'],FT,930,150)
+    s=sh[k]; fr=frames(s); n=len(fr); real='sub' in s; out=[]; drop=k==2; last=k==len(sh)-1; f=fit(s['top'],FT,930,150); ST={c:sticker(c) for c in [s['flag']]+s.get('to',[])} if s.get('flag') else None
     for i in range(n):
         r=n-i; p=(.17 if real else .10)*max(0,1-i/7)**2*(k>0)+(.12*max(0,1-i/9)**2 if drop else 0); im=look(s,fr[i],1.012+.045*i/n+p)
         if not real and k>0 and i<3: im=cv2.blur(im,([61,25,9][i],1))          # new player whips in
@@ -58,8 +81,9 @@ def render(k):
             if i>=3: im=line(im,s['sub'],fit(s['sub'],F2,900,74),YS,(255,255,255),reveal=min(1,(i-2)/6))
         else:
             e={1:.35,2:.8}.get(r,1); e=e if k==0 or i>2 else [.55,1.08,1.03][i]; im=line(im,s['top'],f,YN,(255,255,255) if k else hx('#FFFFFF'),sy=e)
+        if ST: im=flags(im,s,i,k,ST)
         if k==0:
-            ty=[884,968]; a=[.35,.7][r-1] if r<3 else 1
+            ty=T.get('titley',[884,968]); a=[.35,.7][r-1] if r<3 else 1
             if T.get('tag'): im=line(im,T['tag'],fit(T['tag'],F2,900,T.get('tagsize',52)),T.get('tagy',806),(255,255,255),al=a)
             for t,y,c in zip(T['title'],ty,((255,255,255),hx(sh[0]['col']))): im=line(im,t,fit(t,FT,900,84),y,c,al=a)
         out.append(np.clip(im,0,255).astype(np.uint8).tobytes())
