@@ -381,3 +381,13 @@
 - Three concepts offered, waiting for a pick: (1) Saturdays To Sundays: college stars to the NFL, what happened and why [recommended]; (2) Forgotten Downs: football history, dark stories, what-ifs; (3) Ball Knowledge Files: best/worst of every season rankings. Handles @SaturdaysToSundays, @ForgottenDowns, @BallKnowledgeFiles looked unclaimed on Dec 31.
 - ElevenLabs free plan: 10,000 credits, no commercial license, attribution needed. Starter: $6/month, 30,000 credits, commercial license. User decides; not needed until the channel earns.
 - DECIDED 2026-12-31: one all-around football channel (NFL + college). The three concepts are now series on it, not separate channels. The user's point, and right: same audience, and Kai mixes types too. Keep one look, voice and length across all of them. Proposed name: Saturdays To Sundays. Proposed first three: biggest bust from every draft since 2010; the season that killed a powerhouse; worst college QB hype/ranking. Waiting on the name and first video.
+
+### New channel: 5 tested video ideas (2026-12-31)
+Channel gets made Sunday Jan 3; first post about a week later. Instagram waits until this channel shows good stats.
+Method: 53 YouTube searches with yt-dlp (`ytsearch30:`), kept videos with 10x+ more views than subs, then searched each new idea for existing copies. Get sub counts from the channel search filter (`&sp=EgIQAg%3D%3D`); the first number on a channel page can belong to a different channel.
+1. 7 College Football Stars Who Lost Everything Before the NFL <- Not For Long, "7 NFL Stars Who Lost Everything Within 5 Years", 1.7M on 1,790 subs, Dec 2026. No close copy found.
+2. Everything Legal in College Football That's Illegal in the NFL <- Gridiron Evolution, "Why Football Has Two Completely Different Rulebooks", 267k on 2,550. Closest: GOLIM, 19k views.
+3. Why You Don't Want the #1 Pick <- Sapphire Steve, "Why You Shouldn't Win 15 Games", 723k on 2,190. Closest: FivePoints, "The Curse of the #2 Overall Pick", 254k.
+4. NFL Superstars Nobody Wanted in College <- Past Interference, "Heisman Winners Who Never Played in the NFL", 169k on 650. Single-player versions are big; no big list found.
+5. What If the NFL Draft Never Existed? <- Dalton's Ideas, "What if the NFL Expanded to 36 Teams?", 210k on 6,490. Nearly empty.
+Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), fallen powerhouses, banned plays, team names, realigned divisions, players drafted before X.
