@@ -512,3 +512,13 @@ The user pasted a list and asked "does any of this help". Results:
 5. "The Packers Were One Pick Away From Emmitt Smith" / cover ONE PICK. Nothing found.
 Dropped: robbed undefeated teams (69k list, 235k and 634k singles), Raiders Super Bowl (21k), Tunsil (2.4M).
 Post order: Lost Everything, 1, 3 or 4, then 2 around Feb 7. Still waiting on a yes before scripting.
+
+### CURRENT TOP 5, LONG-FORM VERSION (2026-12-31, replaces the top 5 above)
+The user said the last five felt like Shorts titles, then pasted a list of YouTube skills. claude-youtube was read and its competitor-scan step used; nothing installed. The TubeLab skills need an account, youtube-data-skills needs an API key and Google sign-in, Kapwing's needs vidIQ: skipped under the user's rules.
+All searched against the 10K rule. No copy found.
+1. "Every Time Someone Outsmarted College Football" / cover THEY HAD TO CHANGE THE RULES (recommended). Copies Troybert's NFL version. Checked so far: Pickett's fake slide, Oregon's 12 men (may not have been on purpose). Needs about 8 more, checked.
+2. "These College Players Bet on Their Own Games. Then the Feds Showed Up." / cover HE FUMBLED ON PURPOSE. Northwestern: Lundy, the Notre Dame kicker, prison. Little game footage exists. The other three football players were charged with lying; don't say they fixed games.
+3. "How the Worst Losing Streaks in College Football Finally Ended" / cover 0-80. Prairie View 80, Columbia 44, Northwestern 34 (then the Rose Bowl on January 1, 1996).
+4. "Why You Don't Want the #1 Pick" / cover IT'S A TRAP. AP, April 2026: of 19 QBs taken first this century, only Eli Manning won a Super Bowl with his original team, and he was traded there on draft day. Save for April.
+5. "7 College Coaches Who Lost Everything Overnight" / cover FIRED IN 5 DAYS is wrong for O'Leary (he resigned), use GONE IN 5 DAYS. Three checked: O'Leary, Mike Price, Petrino. Needs four more.
+Extra what-if: "These Cities NEED a College Football Team", from Dalton's Ideas (320k on 6,490). Mostly maps.

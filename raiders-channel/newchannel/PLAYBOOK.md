@@ -117,3 +117,19 @@ The user wants ideas "more click baity and virally engaging". What the huge titl
 - **The same subject with a flat title dies.** "Gambling Scandals That Shocked Football" 2.9k. "I Exposed the NFL's Darkest Secret" 46k (says nothing real).
 - Rule for ours: name one shocking TRUE thing, leave out the how or why. Title and cover say different things. If the shocking part is a claim, the title says who claims it or asks it as a question, and the video gives the denial too.
 - **The user's 10K rule (2026-12-31):** don't pick an idea if a video over 10K views already covers the exact same topic. A new angle, or the same idea with a different person, is fine. Search the exact names before pitching.
+
+## Long-form idea or Short idea? (2026-12-31)
+The user: "these just feel like titles of shorts not long form". Right. "He Fumbled on Purpose" is one moment. Test: if the title's question can be answered in 60 seconds, it's a Short.
+- A long title promises **a whole group** (Every, 7, These), **a question that needs 12 minutes** (Why, How), or **a story that keeps getting worse**.
+- The one-moment line still gets used: as the cover text and as the Short that pushes the long video.
+- **Find ideas by scanning whole small channels**, not only by searching our own ideas: `python newchannel/channel_scan.py @handle`. Look for 10x or more over that channel's usual. The idea came from AgriciDaniel/claude-youtube (MIT), which was read, not installed.
+
+| Long video | Views | Subs | Times its usual |
+|---|---|---|---|
+| These NFL Players Believe Their Super Bowls were Rigged. Why? (36m) | 3.8M | 65.8k | 224x |
+| Why You Shouldn't Win 15 Games In an NFL Season (15m) | 723k | 2,190 | 156x |
+| These Cities NEED Pro Sports Teams (18m) | 320k | 6,490 | 39x |
+| How The Longest Win Streaks in College Football Ended (31m) | 1.0M | 9,220 | 24x |
+| Heisman Winners Who Never Played in the NFL (14m) | 169k | 678 | 17x |
+| Every Time Someone Outsmarted The Entire NFL (40m) | 1.2M | 26k | 16x |
+| 7 NFL Stars Who Lost Everything Within 5 Years (15m) | 1.7M | about 1,790 | 15x |
