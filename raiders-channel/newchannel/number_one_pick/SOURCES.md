@@ -1,0 +1,31 @@
+# Sources (checked December 31, 2026, through search results, not by opening every page)
+
+**The big number (1 of 28):** [Eric Fisher is the only one since 1999](https://www.yardbarker.com/r/20250227/0/ar/41824677_13132), February 2025. The only Super Bowl since was won by [Seattle](https://www.cbssports.com/nfl/news/super-bowl-results-winners-mvps-history-full-list/), which has never picked first, so it still holds. It counts players DRAFTED since 1999. Peyton Manning (1998), Orlando Pace (1997) and Drew Bledsoe (1993) also won rings with the team that drafted them. Always say "drafted" or people will bring them up.
+
+**Three teams, seven Super Bowls:** [never picked first](https://thesportscast.net/2026/04/22/nfl-teams-that-have-never-had-the-no-1-overall-pick-in-the-draft/) | [Broncos 3, Ravens 2, Seahawks 2](https://www.cbssports.com/nfl/news/super-bowl-results-winners-mvps-history-full-list/)
+
+**Manning:** [3-13, 28 interceptions, 13-3](https://colts.com/news/colts-season-in-review-1999-10269200) | **Hit rate:** [RotoWire, 56% and 25%](https://www.rotowire.com/football/article/nfl-draft-no-1-qb-history-111476)
+
+**Trap 1:** [Carr, 76](https://www.guinnessworldrecords.com/world-records/87761-most-times-sacked-in-an-nfl-season) | [Williams, 68](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-finished-season-with-68-sacks-third-most-in-nfl-history) | [Mendoza's first start, Cousins trade](https://www.tsn.ca/nfl/article/seahawks-beat-raiders-as-mendoza-sacked-six-times-in-debut-as-starter/) | [Browns, four since 1999](https://clevelandbrowns.com/news/baker-mayfield-becomes-first-qb-taken-at-no-1-by-browns-since-1999-20586431) | [0-16](https://www.theringer.com/nfl/2017/12/31/16836450/how-the-browns-went-0-16)
+
+**Trap 2:** [never before 2016, then six times](https://www.aol.com/articles/cam-ward-fourth-consecutive-no-195630954.html) | [six of eight](https://www.aol.com/articles/another-no-1-pick-qb-044750892.html) | [Fisher](https://www.nfl.com/news/los-angeles-rams-fire-head-coach-jeff-fisher-0ap3000000755854) | [Callahan](https://www.nfl.com/news/brian-callahan-titans-fire-head-coach). The "never before 2016" line comes from that one article, so the script says "according to one report". The close call is the 1952 Rams, whose coach [left after one game](https://en.wikipedia.org/wiki/1952_Los_Angeles_Rams_season), but he resigned.
+
+**Trap 3:** [Russell, 7-18, released, about $36.4 million paid](https://www.nfl.com/news/raiders-pull-plug-on-russell-era-after-three-years-release-qb-09000d5d817fd5ba) | [holdout](https://www.nfl.com/news/russell-signs-deal-practices-with-raiders-09000d5d802233bb) | [Bradford's $50 million](https://www.si.com/nfl/2017/05/09/nfl-minnesota-vikings-sam-bradford) | [Newton's $22 million](https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-newton-panthers-agree-to-four-year-22-million-contract). Russell's deal is $61 million in some places and $68 million with incentives in others. We use 61.
+
+**Trap 4:** [the trade and who it became, page opened and read](https://sports.yahoo.com/bears-no-1-pick-trade-033555932.html) | [Panthers 2-15](https://www.espn.com/nfl/story/_/id/39264892) | [Bears 2025](https://www.chicagobears.com/news/by-the-numbers-bears-2025-season-stats-caleb-williams-ben-johnson) | [Panthers 2025, 8-9](https://www.si.com/nfl/panthers-clinch-nfc-south-title-playoff-thanks-to-falcons)
+
+**Trap 5:** [Berwanger](https://news.wttw.com/2025/04/24/uchicago-legend-was-first-player-ever-drafted-nfl-he-never-played-professional-game) | [Elway](https://www.denverbroncos.com/news/the-shock-waves-may-never-subside-an-oral-history-of-the-broncos-franchise-alter) | [Bo Jackson](https://www.si.com/nfl/2022/10/27/bo-jackson-book-daily-cover) | [Eli](https://nfl.com/news/eli-manning-s-refusal-to-play-gave-chargers-a-bargaining-chip-09000d5d820983dd) | [AP, 19 quarterbacks](https://wtop.com/nfl/2026/04/qbs-taken-no-1-overall-in-the-nfl-draft-this-century-have-rarely-experienced-super-bowl-success/)
+
+**Fisher:** [first overall, Reid](https://www.chiefs.com/news/chiefs-release-eric-fisher-and-mitchell-schwartz) | [2-14 to 11-5, Smith trade](https://chiefs.com/news/a-look-back-at-2013-the-beginning-12385380) | [left tackle in Super Bowl LIV](https://africa.espn.com/nfl/story/_/id/30777368/kansas-city-chiefs-lt-eric-fisher-super-bowl-lv-torn-achilles) | [Smith's seven coordinators](https://www.foxsports.com/stories/other/chiefs-alex-smith-left-a-piece-of-his-heart-in-san-francisco-and-an-impression-too)
+
+**What to do with it:** [Loser's Curse](https://www.chicagobooth.edu/review/equation-first-round-nfl-draft-picks-overvalued) | [the pushback](https://arxiv.org/abs/2411.10400v1) | [Vick, Tomlinson, Brees](https://www.si.com/nfl/2020/04/21/this-day-sports-history-michael-vick-drafted-top-pick-falcons) | [Titans and Derrick Henry](https://www.espn.com/blog/tennessee-titans/post/_/id/29208/how-two-trades-helped-catapult-the-titans-to-the-afc-title-game) | [Stafford and Goff](https://www.tsn.ca/nfl/detroit-lions-knock-off-los-angeles-rams-to-win-first-playoff-game-in-32-years-1.2062578)
+
+## Recheck right before recording (plan is April 2027)
+1. Super Bowl LXI is February 14, 2027. If the winner drafted a player first overall since 1999 and he's still on the team, the "one of 28" line breaks.
+2. The April 2027 draft makes it 29 players. Say 28 if it posts before the draft.
+3. Raiders: is Klint Kubiak still the coach at the end of the 2026 season? If he gets fired in season, it's seven of nine.
+4. The AP number stops at the 2025 draft. Mendoza isn't in it.
+
+## Fair points we kept in
+- Teams that take a quarterback first usually do improve the next year (Fox and theScore both found that). Commenters will say it. The answer: better, yes. Champions, no.
+- Behind the same line, Cousins was sacked 11 times in nine games, so not all of Mendoza's sacks are on the line. The script only says how many he took.

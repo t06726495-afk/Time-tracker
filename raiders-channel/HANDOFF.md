@@ -522,3 +522,11 @@ All searched against the 10K rule. No copy found.
 4. "Why You Don't Want the #1 Pick" / cover IT'S A TRAP. AP, April 2026: of 19 QBs taken first this century, only Eli Manning won a Super Bowl with his original team, and he was traded there on draft day. Save for April.
 5. "7 College Coaches Who Lost Everything Overnight" / cover FIRED IN 5 DAYS is wrong for O'Leary (he resigned), use GONE IN 5 DAYS. Three checked: O'Leary, Mike Price, Petrino. Needs four more.
 Extra what-if: "These Cities NEED a College Football Team", from Dalton's Ideas (320k on 6,490). Mostly maps.
+
+### TWO SCRIPTS WRITTEN: ideas 1 and 4 (2026-12-31)
+The user picked 1 and 4 and asked for one vidIQ message covering both, with the same rules as last time.
+- newchannel/outsmarted_cfb/ SCRIPT.md (about 1,900 words, 12 minutes) and SOURCES.md
+- newchannel/number_one_pick/ SCRIPT.md (about 1,750 words, 11 minutes) and SOURCES.md
+- newchannel/VIDIQ_MESSAGE.txt: the message to paste, prompt on top, both scripts under it
+Next: wait for vidIQ's reply, check every changed fact against SOURCES.md, then update the scripts. No voice or video work until the user says yes.
+Number 1 Pick is planned for April. Its SOURCES.md has a recheck list (Super Bowl LXI, 28 or 29 players, the Raiders coach). Outsmarted can go any time.
