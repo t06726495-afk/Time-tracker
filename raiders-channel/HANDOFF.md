@@ -435,3 +435,11 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 - User: "listen to his voice it's like roboted out". No timestamp given. The opening was the only sped-up part, so that is what was fixed: new take Nd, no speed change, more room over the beat. Opening is now 31.55 s (was 30.25), so the video is 11:15 and the chapter times moved 1-2 seconds (POST.md is updated).
 - The stories were never sped up and measure clean. If the user still hears it there, it is Liam himself on eleven_v3: get a timestamp and re-record that line.
 - ElevenLabs: about 8,500 of 10,000 credits used this month.
+
+### Announcer voice for the title cards (2026-12-31, samples sent, waiting on the user's pick)
+- User: a Chatterbox voice should read the name out at the start of each section, give a few to choose from. This is the one approved use of Chatterbox; Liam still narrates.
+- Sent announcer_voices.mp4 with the first three names on the real cards: A = jmk clean (cleanest, my pick), B = p345 a bit lower with body, C = aew through stadium speakers, D = rms clean.
+- Where the voices come from: jmk, aew, rms are CMU ARCTIC speakers, p345 is a VCTK speaker (CC BY 4.0, needs a credit line). All recorded for building speech tools. Do not clone Liam or any real announcer.
+- Code: newchannel/announcer/ (refs.py makes the reference clips, gen.py records, pick.py cuts and scores, sample.py lays them on the cards). robo.py is in lost_everything/code.
+- Have it say "Number seven... Michael Dyer." and cut out the name; a name alone glitches. exaggeration .5, cfg .28, two or more seeds. Spell Perrilloux "Perraloo". About 25 seconds per take.
+- After the pick: record all seven, put them in mix2.py 0.20 s after each card lands, music and booms down to about 40% under the name. Ernie Davis (number 1) should be read quietly, no stadium sound. The cards have 1.6 to 2.4 s with no narration, so the picture and chapter times do not change.
