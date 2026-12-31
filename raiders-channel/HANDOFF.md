@@ -503,3 +503,12 @@ The user pasted a list and asked "does any of this help". Results:
 - MAYBE: money wasted per win. No copy found over 10K, but near ones are small (most expensive firings 15k). All graphics, so cheap to make.
 - SKIP: Phillip Adams (a 90k video exists; six people killed, two of them kids; "nobody can explain" ignores the CTE finding), SMU death penalty (1.1M, 249k), dead leagues (KTO 2.2M), one-hit wonders (KTO 5.8M), 1905 football deaths (189k), forward pass what-if (all guessing, almost no footage), physical traits (the user already made that video on the old channel).
 - Our own ideas under the same rule: the Callahan Super Bowl one has a 21k video on the exact topic, so it needs a new angle (Super Bowl week still fits). Tunsil fails (2.4M). Fired Before His First Game passes.
+
+### CURRENT TOP 5 (2026-12-31, all searched against the user's 10K rule; replaces the orders above)
+1. "He Fumbled on Purpose" / cover FOR $400. Northwestern betting story. Nothing found.
+2. "He Won a Good Guy Award. Hours Later, He Was Arrested." / cover NIGHT BEFORE THE SUPER BOWL. Eugene Robinson leads, then Stanley Wilson, Barret Robbins, Max McGee (disputed). No list found; videos on Robinson alone are under 2k. Robbins alone has 1.03M, so never title it around him. Post about Feb 7.
+3. "The College Football Star Who Never Existed" / cover EVERYONE BELIEVED IT. Johnny Chung of Plainfield Teachers (1941) leads the fakes list, then Weaver, Hart, Bishop Sycamore. No list found; Hart and Bishop Sycamore alone are over 1M, so keep them short.
+4. "Fired Before His First Game" / cover 5 MONTHS. 0 GAMES. Nothing found.
+5. "The Packers Were One Pick Away From Emmitt Smith" / cover ONE PICK. Nothing found.
+Dropped: robbed undefeated teams (69k list, 235k and 634k singles), Raiders Super Bowl (21k), Tunsil (2.4M).
+Post order: Lost Everything, 1, 3 or 4, then 2 around Feb 7. Still waiting on a yes before scripting.
