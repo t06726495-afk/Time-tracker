@@ -455,7 +455,10 @@ Dropped, already made: draft bust from every year (ThatsGoodSports, 1.1M), falle
 
 ### Three Shorts from "Lost Everything" (2026-12-31)
 - User asked to install what was needed and make the 3 best Shorts without using more ElevenLabs credits. Zero credits used.
-- Prothro 0:56, Clarett 0:58, Dyer 0:56. The first Prothro and Clarett files sent had clipped word endings and were replaced (file names end in _v2). Titles, tags, comments and the scoring table: newchannel/lost_everything/shorts/POST_SHORTS.md.
+- Prothro 0:57, Clarett 0:59, Dyer 0:56. The first Prothro and Clarett files sent had clipped word endings and were replaced (final file names end in _v3). Titles, tags, comments and the scoring table: newchannel/lost_everything/shorts/POST_SHORTS.md.
 - Code is in the same folder: cut.py (voice from old lines), tall.py (tall crop that follows the player), short.py + spec_*.py (picture), smix.py (music and effects), gen_end.py (Voice B's closing line), rend.sh and jn.sh. V.py and VG.py are L.py and G.py with the screen set to 1080x1920 (one sed each, see the top of short.py).
 - Voice B now also says the closing line on Shorts. That is a small step past "names on title cards", so check that the user likes it.
 - Nothing is posted. The long video goes up first. Next in line for a Short: Lattimore, if we find game clips.
+- v3 (2026-12-31): the user sent a revised script for all three. Added "Three weeks earlier" (Prothro) and "Denver still drafted him in the third round" (Clarett), changed "But that isn't the end. And in September" to "But in September", and Dyer now ends "And that's only number seven". All free: splice.py joins words Liam already said. Two big text cards came off The Catch so the play has room.
+- Rank numbers in the user's note (Prothro 4, Clarett 2) came from an older order. The long video has Prothro 6 and Clarett 3, so nothing changed there.
+- Instagram versions exist too (ig.sh NAME): "Follow for more" and "Full countdown on YouTube, link in bio". Instagram for the new channel still waits until it grows, so these are just ready.

@@ -89,3 +89,4 @@
 - 2026-12-31: Three copies of the voice model at once ran the machine out of memory and killed the long video's sound mix. Run one or two at a time, and check that a "done" line really means every step ran.
 - 2026-12-31: Pasted lists of tools can have dead links. vyralcontent/viral-youtube-shorts does not exist at that address. claude-shorts was real; we use its scoring sheet and safe-area numbers, not its editor.
 - 2026-12-31: When cutting lines out of a longer recording, don't trust the word list for where a word ends. It cut the S off "points" and "guns". Look past tiny silences (a word like "points" goes quiet before its S) and run the cut voice through whisper by itself, before any music.
+- 2026-12-31: Check outside notes (vidIQ and so on) against our own files before changing anything. Of the revision notes on the Shorts, the new lines were good, but the rank order, "silent end card", "PROTHROW" and "2004" were not real problems in the finished videos.

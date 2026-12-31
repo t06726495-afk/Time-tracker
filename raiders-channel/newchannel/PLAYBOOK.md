@@ -82,3 +82,6 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 - End card: the countdown list with only this player's name showing, "ONLY #6", "FULL VIDEO ON THE CHANNEL", like and subscribe pressed. Voice B says "And that's only number six. The full countdown is on the channel."
 - The like and subscribe buttons also pop up once at 60-75% with clicks and no words, so the story does not stop.
 - Never fill the bottom of a tall crop with a mirror image: it shows upside-down players. `fillbot()` in tall.py paints plain grass there instead.
+- When a Short jumps back in time, say it out loud ("Three weeks earlier") and show it big. A small label is not enough.
+- Leave the best play alone: one name card, captions, no other big words on top of it.
+- New line needed but no credits? Look for the words in old recordings first (splice.py). Join words from lines that start the same way.

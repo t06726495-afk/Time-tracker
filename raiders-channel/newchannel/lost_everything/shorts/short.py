@@ -3,7 +3,7 @@
 import sys,os,json,subprocess,bisect
 from VG import *
 import tall
-NM=os.environ['SHORT']; WD=json.load(open(D+NM+'_w.json')); VEND=WD[-1][2]; NUM=dict(dyer=7,prothro=6,clarett=3)[NM]; AC=ACC[NUM]; from scipy.io import wavfile as _wf; TC=len(_wf.read(D+NM+'_v.wav')[1])/48000+.04; TOT=TC+3.70   # TC: the end card lands
+NM=os.environ['SHORT']; WD=json.load(open(D+NM+'_w.json')); VEND=WD[-1][2]; NUM=dict(dyer=7,prothro=6,clarett=3)[NM]; AC=ACC[NUM]; from scipy.io import wavfile as _wf; _said=lambda p:(lambda e:np.where(e>.03*e.max())[0][-1]/48000)(np.convolve((lambda x:x if x.ndim==1 else x.mean(1))(_wf.read(p)[1].astype(np.float64))**2,np.ones(480)/480,'same')**.5); TC=len(_wf.read(D+NM+'_v.wav')[1])/48000+.04; ENDW=D+('end_i%d.wav'%NUM if os.environ.get('IG')=='1' else 'end_%d.wav'%NUM); TOT=TC+max(3.70,.16+_said(ENDW)+.12)   # TC: the end card lands
 nz=lambda x:x.lower().strip('.,?!"“”').replace('’',"'")
 def w(p,x,n=0,j=1):   # p: paragraph+sentence, e.g. '70.1'
     k,i=p.split('.'); L=[q for q in WD if q[3]==k and q[4]==int(i) and nz(q[0])==x.lower()]
@@ -65,7 +65,22 @@ def spr2(S_,cx,cy,t0,sc=1.,rot=0,t1=1e9):
         if u<0 or t>=t1: return
         e=ease(u/.35); blit(F,S_,cx,cy+160*(1-e),sc*(1+.01*min(u,4)),rot,clamp(u/.12)*clamp((t1-t)/.1))
     return f
+IG=os.environ.get('IG')=='1'   # IG=1: the Instagram version ("Follow for more", "full countdown on YouTube, link in bio")
+def followbtn(tp,cy,t0,t1=1e9,s=.74):   # one button, pressed by the pointer
+    def pill(on):
+        def mk():
+            z='FOLLOWING' if on else 'FOLLOW FOR MORE'; im=Image.new('RGBA',(1560,320),(0,0,0,0)); d=ImageDraw.Draw(im); d.rounded_rectangle((20,40,1540,280),120,fill=(70,70,78,255) if on else (244,243,240,255)); d.text((780,160),z,font=font(132,'An'),fill=(255,255,255,255) if on else (20,20,24,255),anchor='mm'); return pm(im.resize((780,160),Image.LANCZOS))
+        return memo(('fb',on),mk)
+    def cur():
+        def mk(): im=Image.new('RGBA',(200,240),(0,0,0,0)); d=ImageDraw.Draw(im); P=[(30,20),(30,190),(72,152),(100,216),(132,202),(104,140),(160,136)]; d.polygon(P,fill=(255,255,255,255)); d.line(P+[P[0]],fill=(12,12,16,255),width=12,joint='curve'); return pm(im.resize((92,110),Image.LANCZOS))
+        return memo(('cu',),mk)
+    def f(F,t):
+        u=t-t0
+        if u<0 or t>=t1: return
+        o=clamp((t1-t)/.2); e=1-ease(u/.4); q=1-.10*math.exp(-((t-tp)/.07)**2)+.05*math.exp(-((t-tp-.2)/.09)**2); blit(F,pill(t>=tp),540,cy+140*e,s*q,0,o*clamp(u/.15)); a=eio((t-t0-.15)/max(.2,tp-t0-.2)); blit(F,cur(),980+(690-980)*a,cy+320+(cy+30-cy-320)*a+8*math.exp(-((t-tp)/.07)**2),s,0,o,.15,.08)
+    return f
 def btns(tl,cy=1190):   # like + subscribe, pressed by the pointer; no words, so it never stops the story
+    if IG: ev('sub',tl+.4); return followbtn(tl+.4,cy,tl-.55,tl+1.75)
     ev('like',tl); ev('sub',tl+.75); f0=likesub(tl,tl+.75,540,cy,tl-.55,tl+1.75,.74); return f0
 # ---- end card: the countdown list, only this player's name showing
 def EndCard(t0):
@@ -83,7 +98,9 @@ def EndCard(t0):
             if me: blit(F,T(NAME[k],62,INK,'An',.03,sh=0),240-pads(62),y,1,0,a,0)
             else: blit(F,T('?  ?  ?  ?  ?',48,c1,'M9',.02,sh=0),560,y,1,0,a*(.45+.55*q if k==1 else .62))
     return f
-def endels(t0): ev('like',t0+2.15); ev('sub',t0+2.7); return [slam(f"ONLY #{NUM}",190,1180,t0+.20,WHT,glow=None,k0=.7),lab('FULL VIDEO ON THE CHANNEL',1310,t0+1.1,54),likesub(t0+2.15,t0+2.7,540,1425,t0+1.5,1e9,.74)]
+def endels(t0):
+    if IG: ev('sub',t0+2.7); return [slam(f"ONLY #{NUM}",190,1165,t0+.20,WHT,glow=None,k0=.7),lab('FULL COUNTDOWN ON YOUTUBE',1290,t0+1.1,54),lab('LINK IN BIO',1355,t0+1.35,54),followbtn(t0+2.7,1455,t0+1.6)]
+    ev('like',t0+2.15); ev('sub',t0+2.7); return [slam(f"ONLY #{NUM}",190,1180,t0+.20,WHT,glow=None,k0=.7),lab('FULL VIDEO ON THE CHANNEL',1310,t0+1.1,54),likesub(t0+2.15,t0+2.7,540,1425,t0+1.5,1e9,.74)]
 exec(open(D+f'spec_{NM}.py').read())
 S(TC,EndCard(TC),endels(TC),tr='zoom',cap=False,fx=[shake([TC+.02],22)])
 SH.sort(key=lambda x:x['t'])
