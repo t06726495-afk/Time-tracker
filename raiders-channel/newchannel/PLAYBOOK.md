@@ -87,7 +87,7 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 - New line needed but no credits? Look for the words in old recordings first (splice.py). Join words from lines that start the same way.
 
 ## One-person crime story (studied 2026-12-31, sent by the user)
-"How a College Football Star Became FBI's Most Wanted" by Adam Wienckowski, 21:44, 1.46M views (checked). The user says the channel has under 5k subs (not checked).
+"How a College Football Star Became FBI's Most Wanted" by Adam Wienckowski, 21:44, 1.46M views (checked). The channel has 4,480 subs (checked).
 
 **His own channel is the lesson.** Same maker, same quality, 8 videos:
 - Hits: Owen Hanson 1.4M, Pablo Escobar and Colombian football 954k, the hunt for Tom Brady's stolen jersey 884k. One person or one object, a sport everybody knows, and a crime.
