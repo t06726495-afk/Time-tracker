@@ -378,3 +378,5 @@
 - "Why it sucks to be an NFL kicker" and "every physical advantage in football" are already copied by many tiny channels, mostly under 5k views. Don't copy the MMA titles straight across.
 - College-to-pro stories do well: "What happened to every Heisman winner" has been a 1M+ hit for several channels (all bigger ones).
 - Limits: unverified channels cap uploads at 15 min. A full free month of ElevenLabs is only about one 11-minute video.
+- Three concepts offered, waiting for a pick: (1) Saturdays To Sundays: college stars to the NFL, what happened and why [recommended]; (2) Forgotten Downs: football history, dark stories, what-ifs; (3) Ball Knowledge Files: best/worst of every season rankings. Handles @SaturdaysToSundays, @ForgottenDowns, @BallKnowledgeFiles looked unclaimed on Dec 31.
+- ElevenLabs free plan: 10,000 credits, no commercial license, attribution needed. Starter: $6/month, 30,000 credits, commercial license. User decides; not needed until the channel earns.
