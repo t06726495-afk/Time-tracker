@@ -371,3 +371,10 @@
 - Goals: videos they like and know about, not a tiny niche, growth, and making money. Money now matters (it didn't on the old channels), so plan for original commentary rather than raw clips.
 - I sent 10 questions about taste, voice, format, time and money. Next: turn the answers into 2-3 channel concepts, then name, profile and first videos. Build nothing before that.
 - Lessons to keep: no cartoon animation, no Chatterbox voice, varied videos, real footage plus commentary, judge Shorts by views/hour in hours 3-12.
+
+### New channel: the user's answers and reference research (2026-12-31)
+- Football, NFL and/or college (my choice). Watches NFL > CFB > MLB > a little NBA. Not a one-team channel. Wants rankings, history, what-ifs, "why this happened". Not much arguing. Prefers no own voice or face, but open to both. I make the videos; they help with ideas, scripts and finding footage. Goals: 200 subs in a month, 500-1,000 by summer, about $1,000 a month in a year.
+- References (public view counts, Dec 31): Kai The Beach Kid, 87 long videos, median 107k, 20-30 min, best "WORST QB in every season of the 2010s" 1.2M, also 150+ Shorts. The MMA broski, 22 videos, median 11k, 3 videos make up 80% of views. Football Explainer, latest 150 videos, median 10k, best "Every College Football Story Too Dark For Netflix" 561k, no Shorts.
+- "Why it sucks to be an NFL kicker" and "every physical advantage in football" are already copied by many tiny channels, mostly under 5k views. Don't copy the MMA titles straight across.
+- College-to-pro stories do well: "What happened to every Heisman winner" has been a 1M+ hit for several channels (all bigger ones).
+- Limits: unverified channels cap uploads at 15 min. A full free month of ElevenLabs is only about one 11-minute video.
