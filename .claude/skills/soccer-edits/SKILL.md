@@ -58,6 +58,8 @@ Keep a list of every source with its link, and give it to the user.
 ## 3. Build the edit
 
 1. Copy `shots_example.py`, fill in the shots, and put the cuts on the song's beats, with every reveal on the first beat of a bar.
+   - New song: `beats.py song.wav .5 .95` finds the beat and the loud spots, `hits.py song.wav FIRST BEAT 4,7,9.5,...` checks that every cut lands on a hit. Start where the drop or the main line lands on a reveal. Keep the pace above: use half beats rather than shorter sections.
+   - Songs with silent gaps before the beat make whooshes stick out: turn those down by ear check, not only by the usual volumes.
    - Song too short: `longsong.py song.m4a longer.m4a BEAT A B E` repeats a stretch of it without a gap.
    - `win.py shots.json sheet.png CUT,FRAMES,...` shows whether each clip has enough clean footage for its section.
    - Countries: `flags.sh fr cm ...`, then show the flag they play for and an arrow to the flag they could have had.
