@@ -116,3 +116,4 @@ The user wants ideas "more click baity and virally engaging". What the huge titl
 - **One person, one shocking thing.** "He Was So Violent...The NFL BANNED Him" 912k, "He 'Died' On Live TV" 3.4M.
 - **The same subject with a flat title dies.** "Gambling Scandals That Shocked Football" 2.9k. "I Exposed the NFL's Darkest Secret" 46k (says nothing real).
 - Rule for ours: name one shocking TRUE thing, leave out the how or why. Title and cover say different things. If the shocking part is a claim, the title says who claims it or asks it as a question, and the video gives the denial too.
+- **The user's 10K rule (2026-12-31):** don't pick an idea if a video over 10K views already covers the exact same topic. A new angle, or the same idea with a different person, is fine. Search the exact names before pitching.
