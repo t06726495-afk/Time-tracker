@@ -29,6 +29,8 @@ Game footage and photos belong to their owners (ABC, ESPN, CBS, NBC, FOX, the NC
 
 **Tags:** outsmarted college football, college football loopholes, plays that got banned, banned football plays, fumblerooski, fake slide kenny pickett, oregon 12 men on the field, oregon ohio state 2024, hidden ball trick, pop warner carlisle, plainfield teachers college, 1973 pitt recruiting class, tony dorsett, fainting irish, fake injuries college football, bret bielema kickoff, music city bowl 2010, college football history, football rules explained
 
+**End screen (YouTube Studio, last 15 seconds, from 12:19):** put a video box over WATCH THIS NEXT and the subscribe button over the circle.
+
 **Pinned comment:** I'm bringing back the fumblerooski. Who's with me? And which one did I leave out?
 
 **Ready replies for the likely comments**

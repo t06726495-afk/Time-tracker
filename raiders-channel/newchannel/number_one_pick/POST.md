@@ -28,6 +28,8 @@ Game footage and photos belong to their owners (the NFL, its teams, ESPN, CBS, F
 
 **Tags:** number 1 pick nfl draft, first overall pick curse, nfl draft 2027, nfl draft busts, why the number 1 pick is a trap, jamarcus russell, bryce young trade, caleb williams bears, fernando mendoza raiders, david carr sacked 76 times, cam ward titans, eli manning chargers, john elway colts, bo jackson buccaneers, eric fisher chiefs, losers curse nfl draft, nfl draft explained, nfl history, worst team in the nfl
 
+**End screen (YouTube Studio, last 15 seconds, from 10:59):** put a video box over WATCH THIS NEXT and the subscribe button over the circle.
+
 **Pinned comment:** Your team gets the first pick tomorrow. Keep it or trade it? Tell me your team too.
 
 **Ready replies for the likely comments**
