@@ -3,7 +3,8 @@
 **Title:** Why Your Team Doesn't Want the #1 Pick
 **Backups if clicks are low after 48 hours:** The #1 Pick Is a Trap | 28 First Picks. Only One Won It All.
 
-**Cover:** A (IT'S A TRAP, Bryce Young on draft night) first. B (1 OF 28) is the backup.
+**Cover (new, 2027-01-01):** A, David Carr on draft day next to Carr worn out years later, "76 sacks later." B, Bryce Young walking off under a BEARS WIN board, "He went first.", is the backup. The older covers are retired. The user hasn't picked yet.
+- The 76 is [Carr's rookie season, still the record](https://www.guinnessworldrecords.com/world-records/87761-most-times-sacked-in-an-nfl-season). The second photo is from later on, so the real count by then was higher ([249 in Houston](https://en.wikipedia.org/wiki/David_Carr_(American_football))). If a comment brings up 249, they're right, and it helps the video.
 
 **Description:**
 Since 1999, twenty-eight players have gone first overall. Guess how many won a Super Bowl with the team that drafted them.

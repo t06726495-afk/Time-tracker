@@ -3,7 +3,8 @@
 **Title:** Every Time Someone Outsmarted College Football
 **Backups if clicks are low after 48 hours:** He Broke the Rules on Purpose... and It Worked | 9 Times Somebody Outsmarted College Football
 
-**Cover:** A (THEY HAD TO CHANGE THE RULES) first. B (LEGAL SATURDAY, BANNED THURSDAY) is the backup. Both dates are right: the game was Saturday, December 4, 2021, and [the ban went out Thursday, December 9](https://africa.espn.com/college-football/story/_/id/32835751/fake-slide-pitt-kenny-pickett-blown-dead-new-ncaa-rules-interpretation).
+**Cover (new, 2027-01-01):** A, the real frame of Kenny Pickett's fake slide, "Banned." It's also the first thing people see in the video. B, Dan Lanning with a finger up, "12 men. On purpose?", is the backup. Keep that question mark: Lanning never said it was on purpose. The older covers are retired. The user hasn't picked yet.
+- The game was Saturday, December 4, 2021, and [the ban went out Thursday, December 9](https://africa.espn.com/college-football/story/_/id/32835751/fake-slide-pitt-kenny-pickett-blown-dead-new-ncaa-rules-interpretation).
 
 **Description:**
 A fake slide. A ball up the back of a jersey. A team that won every week and didn't exist. Nine times somebody read college football's rulebook closer than the people who wrote it, and what the NCAA did about it.

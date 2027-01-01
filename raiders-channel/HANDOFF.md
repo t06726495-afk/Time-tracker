@@ -568,7 +568,7 @@ The user sent TheHuddleHouse's video on the 18 perfect-rated college recruits (2
 
 ### The user's eight reference videos (2027-01-01, sent as screenshots with no words)
 Taken as examples to learn from. What they showed is in PLAYBOOK.md ("Eight videos the user sent").
-- **Changed because of it:** a new cover C for Lost Everything (one player, "0 NFL GAMES"). Code: `newchannel/lost_everything/code/coverC.py`. Waiting on the user to pick.
+- **Changed because of it:** a cover C for Lost Everything, since replaced by the new covers (see the last section).
 - **Not changed:** the 24 QBs video keeps its idea and title. Rodgers is a big name, and TheHuddleHouse has only done him in two Shorts about a different list. The user still hasn't said whether to record it or wait for vidIQ.
 - **Idea 1, recommended: "The Only QBs With a PERFECT Game and a 0.0."** Every quarterback who has had both the best possible passer rating (158.3) and the worst (0.0). It uses "only" and "perfect", the strongest pattern in the user's examples, and every story has its own high and low. Cover: one quarterback split in half, 158.3 and 0.0. Nothing like it found. The closest are NFL Throwback's "Best & Worst Games by QB Legends" (102K, a clip reel) and "GREAT GAMES BY BAD QUARTERBACKS" (311K). Checked so far:
   - Peyton Manning broke the career passing yards record on November 15, 2015 and was [benched in the same game](https://www.cbsnews.com/colorado/news/manning-benched-after-4th-pick-broncos-fall-to-chiefs-29-13/), 5 of 20 for 35 yards and four interceptions, [a 0.0](https://www.foxnews.com/sports/icymi-in-nfls-week-10-peytons-career-low-rating-of-0-0.print). He also had [four perfect games](https://www.si.com/nfl/colts/news/peyton-manning-week-peyton-perfection-homecoming), one of them in the playoffs.
@@ -583,3 +583,13 @@ Taken as examples to learn from. What they showed is in PLAYBOOK.md ("Eight vide
 - **Idea 4: NFL players with a perfect 10 athletic score.** Open, but there are at least 31 of them, so "the only N" isn't true unless it's narrowed (quarterbacks only, or first-rounders only).
 - **Blocked by the 10K rule:** Prairie View's 80 losses, worst head coach ever, highest-paid college players, the end of hard hits (204K), the death of the fullback (282K), how college football lost its soul (302K).
 
+### New covers for all three finished videos (2027-01-01, sent, waiting on the user's pick)
+The user asked "can you make better thumbnails" after sending the eight reference videos.
+- **Lost Everything:** A "Zero NFL games." (Prothro, Clarett, Lattimore), B the same words with Perrilloux's face.
+- **#1 Pick:** A "76 sacks later." (David Carr, then and later), B "He went first." (Bryce Young).
+- **Outsmarted:** A "Banned." (the fake slide itself), B "12 men. On purpose?" (Dan Lanning).
+- A is my pick for each. All real photos. Every older cover is retired.
+- Code and the style rules: `newchannel/covers/`. Pictures are only in the session's scratchpad, never in the repo.
+- Left out: the referee (not sharp, and the signal means something else), and a then-and-now of Clarett (Clarett is doing well now, so a sad photo of today tells the wrong story).
+- The posting packages already sent as text files still name the old covers. Send fresh ones on posting day.
+- **Still open from before:** write the perfect game and 0.0 script next, or record the 24 QBs script (about 6,000 voice credits). Don't start either without a yes.

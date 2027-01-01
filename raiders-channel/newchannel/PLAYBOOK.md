@@ -196,5 +196,12 @@ How College Football's Losingest Team Won It All (g0at, 254K, almost two hours) 
 - They've done Aaron Rodgers only as Shorts, about the three junior college quarterbacks ranked above him (36K and 10K). No long one.
 - To list every long video on a channel without the Shorts: `yt-dlp --flat-playlist` on `https://www.youtube.com/playlist?list=UULF` plus the channel ID without its first two letters.
 - **One big argument can carry a tiny channel.** The Rem Hive's other hit is also an argument (295K, 268x). Lists are safer, arguments go further.
-- **Covers:** one or two big people, zero to five words, plain background, one color that pops. The words react to the title instead of repeating it ("Alone." "No Longer Needed" "It's looking bad"). Our first Lost Everything cover repeated it, so there's a cover C now: one player, "0 NFL GAMES".
+- **Covers:** one or two big people, zero to five words, plain background, one color that pops. The words react to the title instead of repeating it ("Alone." "No Longer Needed" "It's looking bad"). Our first Lost Everything cover repeated it.
 
+## Our cover style (2027-01-01)
+Set after the user asked for better thumbnails. Full rules and code: `covers/README.md`.
+- One real photo or frame, one to four words in a heavy serif, a period at the end, no outline, one color that pops.
+- **Show the first thing people see in the video.** The best of the six is a frame of the fake slide, which is how that video opens.
+- A before and after works when the same person changed a lot (David Carr). Don't use a sad photo of today for someone who is doing well now (Maurice Clarett).
+- Words on a picture of a gesture must match the gesture. A referee with both hands on the head is calling too many men on the field, so "That's legal?" would have been wrong.
+- YouTube lets a channel test up to three covers on one video, once the channel has advanced features. Load A and B there when it does.

@@ -19,4 +19,5 @@
 - Dupree: Mississippi sued him and others in 2022 over welfare money. He denied wrongdoing. No current status found, so the script doesn't say what he's doing now.
 - Perrilloux: ESPN reported a failed drug test from unnamed sources. The script uses only the school's statement.
 - Dupree losing 100 pounds, and Perrilloux being cut seven times: sources disagree.
+- Perrilloux as the top quarterback recruit of 2005: [Rivals says No. 1](https://n.rivals.com/content/athletes/ryan-perrilloux-14336/featured/news), [cfbtrack puts Mark Sanchez first](https://cfbtrack.com/recruiting/rankings/2005/quarterbacks). It stays in the script, but not on a cover.
 - A line from inside the Davis article: sources word it differently, so the script uses only the title, which they all agree on.

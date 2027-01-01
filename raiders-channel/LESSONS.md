@@ -110,3 +110,8 @@
 - 2027-01-01: Before calling a video a hit, look up what's normal for that channel. 204K was an ordinary week for FieldFlix. 129K was 117 times normal for The Rem Hive.
 - 2027-01-01: When a test name is close to our title, open it and see what it is. "What if College Football had a Fantasy Draft?" (128K) is a video game video, so the idea is fine but the word "draft" in our title is not.
 - 2027-01-01: Before saying a channel "never did" something or that something "always works", scan its whole list. The newest 60 videos said "the name decides it" and "never did Rodgers". All 1,682 uploads showed the same star flopping and then hitting, and two Rodgers Shorts.
+- 2027-01-01: Test a cover at real phone size with the time badge drawn on. Two of the six looked finished until the badge covered the last word.
+- 2027-01-01: Look through the video's own clips for the cover first. The best one was already in the opening seconds.
+- 2027-01-01: Know what a gesture means before putting words on it. Football fans know the referee signals.
+- 2027-01-01: If sources disagree on a ranking, it can go in the script with a source, but not on a cover.
+- 2027-01-01: After changing paths in saved code, run the saved copy and compare. Ours had a broken line, and the first "same" result only meant that nothing had run.
