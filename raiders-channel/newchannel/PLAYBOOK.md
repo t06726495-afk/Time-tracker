@@ -174,3 +174,24 @@ The user: "these just feel like titles of shorts not long form". Right. "He Fumb
 | Heisman Winners Who Never Played in the NFL (14m) | 169k | 678 | 17x |
 | Every Time Someone Outsmarted The Entire NFL (40m) | 1.2M | 26k | 16x |
 | 7 NFL Stars Who Lost Everything Within 5 Years (15m) | 1.7M | about 1,790 | 15x |
+
+## Eight videos the user sent (2027-01-01)
+Raw views fool you. Compare each one with what is normal for its own channel (`python newchannel/channel_scan.py @handle`).
+
+| Video | Views | Channel's usual | Times |
+|---|---|---|---|
+| The War On Creativity In Modern Sports (The Rem Hive, 9 videos) | 129K | 1.1K | 117x |
+| Every 2026 First Round Pick Already on Fraud Watch (Jayse NBA) | 115K | 6.6K | 18x |
+| Meet the Worst NFL QB Ever (Stark Raving Sports) | 177K | 25K | 7x |
+| What if College Football Didn't Have Conferences? (Dalton's Ideas) | 40K | 7K | 6x |
+| The Fake Call That Cost An NFL Team $250,000 (FieldFlix) | 204K | 156K | 1.3x |
+| 23 WR Recruits RANKED ABOVE Malachi Toney (TheHuddleHouse, one day old) | 8.4K | 10.5K | 0.8x |
+| 17 QB Recruits RANKED ABOVE Jared Goff (TheHuddleHouse) | 6K | 10.5K | 0.6x |
+
+How College Football's Losingest Team Won It All (g0at, 254K, almost two hours) couldn't be compared: the channel page didn't open.
+
+- **On a "ranked above" list, the name does the work.** Same channel, same title shape, quarterbacks only: Shedeur Sanders 226K, Patrick Mahomes 165K, Joe Burrow 158K, Brock Purdy 64K, Dak Prescott 15K, Jared Goff 6K to 13K. The middle of all 36 is 14K. The same name can swing too (a second Burrow one did 72K, a second Purdy one 5.5K). He has never done Aaron Rodgers.
+- **"PERFECT rated" beats "ranked above".** His best two are "only 13 perfect rated recruits" (401K) and "only 18" (290K).
+- **One big argument can carry a tiny channel.** The Rem Hive's other hit is also an argument (295K, 268x). Lists are safer, arguments go further.
+- **Covers:** one or two big people, zero to five words, plain background, one color that pops. The words react to the title and never repeat it. Our first Lost Everything cover broke that, so there's a cover C now: one player, "0 NFL GAMES".
+

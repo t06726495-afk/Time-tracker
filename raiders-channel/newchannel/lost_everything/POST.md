@@ -3,7 +3,7 @@
 **Title:** 7 College Football Stars Who Lost Everything Before the NFL
 **Backups if clicks are low after 48 hours:** They Were Supposed to Be NFL Superstars. What Happened? | 7 College Legends, 15 NFL Games Combined
 
-**Cover:** A (three players) first. B (Clarett split, bars) is the backup.
+**Cover:** C (Clarett alone, "0 NFL GAMES") is my pick, made 2027-01-01. A (three players) is the backup, because its words repeat the title. B (Clarett split, bars) is third. The user hasn't picked yet.
 
 **Description:**
 These seven looked like sure things. Put together, they played 15 NFL regular season games, and one of them played all 15.

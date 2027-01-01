@@ -106,3 +106,6 @@
 - 2027-01-01: On a list video, look for links between the people on it. Number 24 replaced number 19 in the booth, number 6's team cut number 15, and number 4 beat number 5 in a Super Bowl. Those pull people forward better than "wait for the next one".
 - 2027-01-01: If our theory has an obvious "yeah, but", say it ourselves. "Rodgers got to sit for three years" needs "Cam, Lamar and Josh Allen all started as rookies".
 - 2027-01-01: Check every link in a sources file against the real search results before saving it, so none are typed from memory.
+- 2027-01-01: Cover words must not repeat the title. Our playbook already said so, and the first Lost Everything cover still said LOST EVERYTHING under a title with those words. Read the title and the cover out loud together before sending.
+- 2027-01-01: Before calling a video a hit, look up what's normal for that channel. 204K was an ordinary week for FieldFlix. 129K was 117 times normal for The Rem Hive.
+- 2027-01-01: When a test name is close to our title, open it and see what it is. "What if College Football had a Fantasy Draft?" (128K) is a video game video, so the idea is fine but the word "draft" in our title is not.
