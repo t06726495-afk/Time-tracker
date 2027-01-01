@@ -109,3 +109,4 @@
 - 2027-01-01: Cover words must not repeat the title. Our playbook already said so, and the first Lost Everything cover still said LOST EVERYTHING under a title with those words. Read the title and the cover out loud together before sending.
 - 2027-01-01: Before calling a video a hit, look up what's normal for that channel. 204K was an ordinary week for FieldFlix. 129K was 117 times normal for The Rem Hive.
 - 2027-01-01: When a test name is close to our title, open it and see what it is. "What if College Football had a Fantasy Draft?" (128K) is a video game video, so the idea is fine but the word "draft" in our title is not.
+- 2027-01-01: Before saying a channel "never did" something or that something "always works", scan its whole list. The newest 60 videos said "the name decides it" and "never did Rodgers". All 1,682 uploads showed the same star flopping and then hitting, and two Rodgers Shorts.

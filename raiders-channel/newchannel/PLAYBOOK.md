@@ -190,8 +190,11 @@ Raw views fool you. Compare each one with what is normal for its own channel (`p
 
 How College Football's Losingest Team Won It All (g0at, 254K, almost two hours) couldn't be compared: the channel page didn't open.
 
-- **On a "ranked above" list, the name does the work.** Same channel, same title shape, quarterbacks only: Shedeur Sanders 226K, Patrick Mahomes 165K, Joe Burrow 158K, Brock Purdy 64K, Dak Prescott 15K, Jared Goff 6K to 13K. The middle of all 36 is 14K. The same name can swing too (a second Burrow one did 72K, a second Purdy one 5.5K). He has never done Aaron Rodgers.
-- **"PERFECT rated" beats "ranked above".** His best two are "only 13 perfect rated recruits" (401K) and "only 18" (290K).
+- **On a "ranked above" list, the name sets the ceiling.** All 169 of TheHuddleHouse's long videos checked. Best result per quarterback: Baker Mayfield 226K, Shedeur Sanders 226K, Patrick Mahomes 165K, Joe Burrow 158K, Jalen Hurts 70K, Brock Purdy 64K, Dak Prescott 15K, Lamar Jackson 14K, Jared Goff 13K.
+- **A flop doesn't kill a good idea.** The same star usually flopped first and hit on a later try, when the channel was bigger: Mayfield 2.8K then 226K, Mahomes 2.9K then 165K, Hurts 2.4K then 70K, Burrow 2.1K, 72K, then 158K. So if one of ours dies on a brand-new channel, redo it later with a new cover.
+- **"PERFECT rated" is the strongest version.** Seven long videos, the middle one at 95K (best 401K and 290K). The 36 quarterback "ranked above" ones sit at 9K in the middle, and the whole channel at 2.2K.
+- They've done Aaron Rodgers only as Shorts, about the three junior college quarterbacks ranked above him (36K and 10K). No long one.
+- To list every long video on a channel without the Shorts: `yt-dlp --flat-playlist` on `https://www.youtube.com/playlist?list=UULF` plus the channel ID without its first two letters.
 - **One big argument can carry a tiny channel.** The Rem Hive's other hit is also an argument (295K, 268x). Lists are safer, arguments go further.
 - **Covers:** one or two big people, zero to five words, plain background, one color that pops. The words react to the title instead of repeating it ("Alone." "No Longer Needed" "It's looking bad"). Our first Lost Everything cover repeated it, so there's a cover C now: one player, "0 NFL GAMES".
 
