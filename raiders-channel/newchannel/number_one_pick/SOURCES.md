@@ -20,12 +20,16 @@
 
 **What to do with it:** [Loser's Curse](https://www.chicagobooth.edu/review/equation-first-round-nfl-draft-picks-overvalued) | [the pushback](https://arxiv.org/abs/2411.10400v1) | [Vick, Tomlinson, Brees](https://www.si.com/nfl/2020/04/21/this-day-sports-history-michael-vick-drafted-top-pick-falcons) | [Titans and Derrick Henry](https://www.espn.com/blog/tennessee-titans/post/_/id/29208/how-two-trades-helped-catapult-the-titans-to-the-afc-title-game) | [Stafford and Goff](https://www.tsn.ca/nfl/detroit-lions-knock-off-los-angeles-rams-to-win-first-playoff-game-in-32-years-1.2062578)
 
-## Recheck right before recording (plan is April 2027)
-1. Super Bowl LXI is February 14, 2027. If the winner drafted a player first overall since 1999 and he's still on the team, the "one of 28" line breaks.
-2. The April 2027 draft makes it 29 players. Say 28 if it posts before the draft.
-3. Raiders: is Klint Kubiak still the coach at the end of the 2026 season? If he gets fired in season, it's seven of nine.
-4. The AP number stops at the 2025 draft. Mendoza isn't in it.
+## Timing: January, not April
+The Dolphins are about to lock up the first pick of the 2027 draft ([a loss to the Bills in Week 17 does it](https://sports.yahoo.com/nfl/articles/dolphins-clinch-no-1-pick-180630492.html), page opened and read, December 31). January is also safer: the "1 of 28" line can't break until the Super Bowl on February 14, and it stays 28 until the April draft.
+
+## Recheck right before recording
+1. Did Miami lock up the pick? If yes, the last question can be "The Dolphins have it this year. Should they keep it, or trade it?"
+2. Raiders: is Klint Kubiak still the coach? If he gets fired in season, it's seven of nine.
+3. The AP number stops at the 2025 draft. Mendoza isn't in it.
 
 ## Fair points we kept in
 - Teams that take a quarterback first usually do improve the next year (Fox and theScore both found that). Commenters will say it. The answer: better, yes. Champions, no.
 - Behind the same line, Cousins was sacked 11 times in nine games, so not all of Mendoza's sacks are on the line. The script only says how many he took.
+- Russell: vidIQ said $36 million was wrong and it should be $39 million. Both are right. He'd been paid about $36.4 million when they cut him and was still owed $3 million. The script says "more than 36 million", which is true either way.
+- Loser's Curse: the first version of the paper is from 2005, before the 2011 rookie pay cut. The script now says so.

@@ -61,6 +61,23 @@ vidIQ said its reasons were general advice, not YouTube data. So the fact rules 
 
 **Prompt that worked:** tell it not to change facts or add claims, make it list old line, new line and why, make it say if the reason is data or general advice, and ask for the 3 weakest spots. The weak spots were worth more than the line edits.
 
+## Learned from the vidIQ pass on videos 2 and 3 (2027-01-01)
+Again, vidIQ said every line edit was general advice, not YouTube data.
+**Firm (for the ear):**
+- A listener can't look back. Any "it", "one", "that guy" or "those guys" has to point at something said in the same breath. Say the noun again.
+- Say which season. "In the 2025 season, the Bears won", not "by 2025".
+- Every section needs a line into the next one, even right after the big reveal. Ask the next question out loud ("So is the answer to just trade the pick?").
+**Structure (to test on the retention graph):**
+- Once the hook's answer is out, the next section has to be the best one left. We had Pitt's signing class right after the 72-year answer. Now the answer goes straight into the finale, and the two share a person.
+- A section with no single play to picture goes in the middle, never after the payoff.
+- Two ideas in one section feel like two sections. Move the second one where it does a job (the Browns moved to the ending, next to the teams that never picked first).
+- A list with the same outcome over and over: shrink it to one short line each.
+**Checking its facts (4 flags, 2 right, 1 half right, 1 wrong):**
+- Right: the 1973 limit was voted in January, not "later that year", and "70 extra" was really 70 total.
+- Half right: the 1953 rule change. Sources disagree, so the script says so.
+- Wrong: Russell's $36 million. So look up every flag before changing anything.
+- Checking a flag can improve the story. The Pitt limit had small print that let that class through.
+
 ## Transcripts
 `yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format vtt -o "%(id)s" URL`, then `python3 transcript.py FILE.vtt`. Works on some videos. If YouTube asks for a sign-in, skip that video. No MCP server needed.
 

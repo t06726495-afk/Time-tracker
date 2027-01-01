@@ -10,13 +10,13 @@ This play was legal on a Saturday. By the next weekend, it was banned.
 This coach broke a rule on purpose to beat Joe Paterno. Then he did it again on the very next play.
 
 [ON SCREEN: a wall of players filling the screen, one every beat. LAST YEAR IT WAS ALLOWED.]
-This coach signed a whole new football team in one year. It was the last year you were allowed to.
+This coach signed a whole new team in one year. The last year you were allowed to.
 
 [ON SCREEN: a 1941 newspaper score. The team's name fades out and leaves a blank space.]
-And this team was winning every week, and it didn't even exist.
+And this team won every single week. It didn't exist.
 
 [ON SCREEN: music drops. 1953 on the left, 2025 on the right, a line slowly crossing between them.]
-But one trick on this list is different. A team got ripped for it in 1953, and nobody put a real price on it until 2025. That's 72 years. And you've probably watched somebody do it.
+But one trick on this list is different. A team got ripped for it in 1953, and nobody put a real price on it until 2025. That's 72 years. And you've probably seen somebody do it.
 
 [ON SCREEN: a rulebook slams shut. Half a second of silence. First title card.]
 These are the times somebody outsmarted college football.
@@ -35,10 +35,10 @@ Except Pickett never goes down. He stutters his feet, stays up, and runs 58 yard
 He said he did it on purpose, but he hadn't planned it. Wake Forest's coach said there was no rule against it, and that maybe there should be.
 
 [ON SCREEN: calendar, less than a week. Then a 2022 rulebook page.]
-He got one in less than a week. The NCAA told officials that if a runner even starts to fake a slide, blow the whistle. The next year, they put it in the rulebook.
+He got his rule in less than a week. The NCAA told officials that if a runner even starts to fake a slide, blow the whistle. The next year, they put it in the rulebook.
 
 [ON SCREEN: a page turns.]
-Pickett was at least trying to score. The next guy got flagged on purpose.
+Pickett was at least trying to score. The next coach was trying to get flagged.
 
 ## 2006: The Kickoff Nobody Wanted
 [ON SCREEN: a game clock starting on the kick instead of the catch.]
@@ -73,13 +73,13 @@ Carlisle's winning at halftime. Harvard kicks off to start the second half. The 
 Harvard starts grabbing people. Nobody has it.
 
 [ON SCREEN: back of a jersey, football shape under it, elastic at the waist.]
-It's up the back of Charles Dillon's jersey. Warner had elastic sewn into the waist so it wouldn't fall out. And Dillon's a guard, running with both hands empty, so nobody even looks at him. He goes all the way for a touchdown.
+The ball's up the back of Charles Dillon's jersey. Warner had elastic sewn into the waist so it wouldn't fall out. And Dillon's a guard, running with both hands empty, so nobody even looks at him. He goes all the way for a touchdown.
 
 [ON SCREEN: HARVARD 12, CARLISLE 11. Small text: Warner had tried it earlier at Cornell.]
 Warner had tried it once before, when he coached Cornell. Doing it to Harvard is what made it famous. Harvard still came back and won by one.
 
 [ON SCREEN: jerseys with football-shaped patches. Then a crimson ball against a crimson jersey. Label: THE LEGEND.]
-And there's a legend that goes with this one. The story is that in 1908, Warner sewed football-shaped patches on his players' jerseys, so everybody looked like they had the ball. Then they went to play Harvard. And Harvard's coach painted the game balls crimson, the same color as Harvard's jerseys. I couldn't find proof of that one from back then. But I really want it to be true.
+There's a legend that goes with this one, too. The story goes that in 1908, Warner sewed football-shaped patches on his players' jerseys, so everybody looked like they had the ball. So Harvard's coach painted the game balls crimson, to match his team's jerseys. I couldn't find proof of that from back then. But I really want it to be true.
 
 [ON SCREEN: a page turns to an empty field.]
 At least Carlisle had a real ball. The next team didn't have a ball, or a field, or any players.
@@ -126,7 +126,29 @@ Now here's the painful part. Earlier that same season, Tennessee thought it beat
 The next season, the NCAA added the ten-second runoff. If your penalty stops the clock in the last minute, the other team can take ten seconds off. With that rule, Tennessee wins.
 
 [ON SCREEN: a page turns.]
-Carolina had no idea what it was doing. Nebraska knew exactly what it was doing.
+Carolina had too many guys for one play. The next coach had them for four years.
+
+## 1973: The Signing Day
+[ON SCREEN: PITT 1972: 1-10.]
+In 1972, Pitt won one game. So they hired Johnny Majors. And that January, the NCAA voted in a brand new limit. Thirty new football scholarships a year.
+
+[ON SCREEN: the NCAA's own newsletter, February 1973. Zoom in on the line about the 1973-74 school year.]
+But read the small print. It didn't count anybody who started school that fall. So for one more class, there was no limit.
+
+[ON SCREEN: players filling the screen, a counter racing past 30. 65? 76? 100? Then MAJORS: 70 HIGH SCHOOL SENIORS.]
+Majors signed a whole new team. People can't even agree on the number. It's somewhere from 65 to 100. Majors said he had 70 high school seniors alone. One of them was a local running back named Tony Dorsett.
+
+[ON SCREEN: 1973: 6-5-1. FIESTA BOWL.]
+That fall, they went from one win to six, and made a bowl game.
+
+[ON SCREEN: Dorsett running. 1976: 12-0. NATIONAL CHAMPIONS. DORSETT, HEISMAN.]
+And by the time those guys were seniors, Dorsett won the Heisman, and Pitt went 12 and 0 and won the national title.
+
+[ON SCREEN: THE MAJORS RULE, with a question mark. A door closing.]
+Some people called that limit the Majors Rule, like he caused it. Majors said it was already in the works before he got there. He just got in right before they locked the door.
+
+[ON SCREEN: a page turns.]
+And Nebraska found a door nobody had even thought to lock.
 
 ## 1984: The Fumble on Purpose
 [ON SCREEN: Orange Bowl, January 2, 1984. MIAMI 17, NEBRASKA 0.]
@@ -158,11 +180,11 @@ Notre Dame's number one in the country, and they're losing to Iowa. There are a 
 [ON SCREEN: clock freezes at 0:02. The word INJURED with quotation marks around it.]
 He's fine. But the rules said the clock stops for an injury. Notre Dame gets one more play, and scores.
 
-[ON SCREEN: clock freezes at 0:06. NOTRE DAME 14, IOWA 14.]
+[ON SCREEN: clock freezes at 0:06. NOTRE DAME 14, IOWA 14. Small text: THEY MET AGAIN IN THE PLAYOFF, JANUARY 1, 2027.]
 Then at the end of the game, with six seconds left, another Notre Dame lineman goes down. The clock stops. They score again. The game ends in a tie, 14 to 14.
 
-[ON SCREEN: 1953 newspaper columns.]
-It was legal. Sportswriters ripped them for it anyway.
+[ON SCREEN: 1953 newspaper columns. THE FAINTING IRISH.]
+It was legal. The papers ripped them anyway, and people started calling them the Fainting Irish. The rules committee called it dishonest. The accounts don't agree on whether they really changed the rule. But either way, it came back.
 
 [ON SCREEN: jump to 2010. OREGON: 54.7 POINTS A GAME. Then 15.]
 Now jump to 2010. Oregon has the best offense in the country, almost 55 points a game. Cal holds them to 15. And on one play, a Cal lineman is standing there, totally fine, and a moment later he's on the ground holding his leg.
@@ -174,26 +196,7 @@ Cal's defensive line coach was Tosh Lupoi. He admitted he'd told a player to fak
 It took until 2025 for a rule with a real price. Now, if a guy goes down after the ball is spotted and the medical staff comes out, it costs his team a timeout. If they don't have one, it's five yards.
 
 [ON SCREEN: a page turns.]
-So that's the one that took 72 years. And we're not done with Tosh Lupoi. But first, there's a coach who didn't need a trick play. He just signed everybody.
-
-## 1973: The Signing Day
-[ON SCREEN: PITT 1972: 1-10.]
-In 1972, Pitt won one game. So they hired Johnny Majors. And back then, there was basically no limit on how many players you could give a scholarship to.
-
-[ON SCREEN: players filling the screen. 65? 76? 100? Then MAJORS: 70 HIGH SCHOOL SENIORS.]
-So he signed a whole new team. People can't even agree on the number. It's somewhere from 65 to 100. Majors said he had 70 high school seniors alone. One of them was a local running back named Tony Dorsett.
-
-[ON SCREEN: 1973: 6-5-1. FIESTA BOWL.]
-That fall, they went from one win to six, and made a bowl game.
-
-[ON SCREEN: a door closing. NEW LIMIT: 30 A YEAR.]
-Later that year, the NCAA put in a limit. Thirty a year. Some people called it the Majors Rule. Majors said that wasn't fair, because it was already in the works before he got there.
-
-[ON SCREEN: 1976: 12-0. NATIONAL CHAMPIONS. DORSETT, HEISMAN.]
-Either way, his guys were already in the building. By 1976, Dorsett won the Heisman, and Pitt went 12 and 0 and won the national title. He got in right before they locked the door.
-
-[ON SCREEN: a page turns.]
-Pitt beat everybody with 70 extra guys. The last one only needed one.
+So that's the one that took 72 years. The last one got shut down in four days. And you're about to hear a name you know.
 
 ## 2024: Twelve Men
 [ON SCREEN: October 12, 2024. OREGON 32, OHIO STATE 31. 0:10 LEFT. 3RD AND 25.]

@@ -92,3 +92,5 @@
 - 2026-12-31: Check outside notes (vidIQ and so on) against our own files before changing anything. Of the revision notes on the Shorts, the new lines were good, but the rank order, "silent end card", "PROTHROW" and "2004" were not real problems in the finished videos.
 - 2026-12-31: Be careful with "it never happened" and "nobody ever". One source said no team had done something from 1936 to 2016, and a quick check found a 1952 close call. Say "according to one report", or look for the exception first.
 - 2026-12-31: Most sports sites can't be opened from here, only searched. Search summaries sometimes disagree or get a year or score wrong, so check any number that carries the story in two places.
+- 2027-01-01: vidIQ's fact flags are worth checking but not worth trusting. Of four, two were right, one was half right and one was wrong. Look each one up before changing a line.
+- 2027-01-01: Old NCAA newsletters open from here (ncaanewsarchive.s3.amazonaws.com, 1970s on). First stop for "when did this rule change".

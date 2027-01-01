@@ -530,3 +530,10 @@ The user picked 1 and 4 and asked for one vidIQ message covering both, with the 
 - newchannel/VIDIQ_MESSAGE.txt: the message to paste, prompt on top, both scripts under it
 Next: wait for vidIQ's reply, check every changed fact against SOURCES.md, then update the scripts. No voice or video work until the user says yes.
 Number 1 Pick is planned for April. Its SOURCES.md has a recheck list (Super Bowl LXI, 28 or 29 players, the Raiders coach). Outsmarted can go any time.
+
+### vidIQ's reply on both scripts, and scripts v2 (2027-01-01)
+The user pasted vidIQ's full reply and said "take all this in learn and adapt and then make both". Both SCRIPT.md files are now v2, and what we learned is in PLAYBOOK.md.
+- Outsmarted: Pitt moved ahead of Nebraska so the 72-year answer runs straight into the Oregon finale. Pitt section rewritten (limit voted in January 1973, didn't count that fall's class). Like/subscribe at 69%.
+- Number 1 Pick: new title "Why Your Team Doesn't Want the #1 Pick". Browns moved to the ending, coach list shortened, question added after Eric Fisher. Like/subscribe at 62%. Post in JANUARY, not April (Dolphins about to lock up the pick).
+- Voice: told the user the $1 Starter month is 30,000 credits. The two scripts need about 20,000. Waiting for them to upgrade the SAME account. Don't record before they say it's done.
+- VIDIQ_MESSAGE.txt is the v1 text that was sent to vidIQ.

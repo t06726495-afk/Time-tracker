@@ -1,4 +1,4 @@
-# Why You Don't Want the #1 Pick
+# Why Your Team Doesn't Want the #1 Pick
 
 Cover: IT'S A TRAP
 
@@ -16,7 +16,7 @@ One. And he's not a quarterback.
 Meanwhile, three teams have never picked first in their entire history. Those three teams have seven Super Bowls.
 
 [ON SCREEN: six coach photos drop off the screen, one at a time.]
-And the coach who gets that shiny new quarterback? From 2016 to 2025, six out of eight got fired before the season was even over.
+And the coach who gets that shiny new quarterback? From 2016 to 2025, six out of eight got fired before that rookie season was even over.
 
 [ON SCREEN: music drops. The one lit silhouette, turned away. HOW DID HE GET OUT? Half a second of silence.]
 So why does every losing fan beg for this pick? And if it's a trap, who's the one guy who got out?
@@ -50,14 +50,11 @@ Twenty-two years later, the Bears took Caleb Williams first. Sixty-eight sacks. 
 [ON SCREEN: RAIDERS, 2026. MENDOZA, FIRST START: 6 SACKS.]
 In 2026, the Raiders took Fernando Mendoza, and they tried to be smart about it. They sat him behind Kirk Cousins for about two months. Then they traded Cousins. In Mendoza's first start, he got sacked six times.
 
-[ON SCREEN: BROWNS. 1999. 2000. Then 2017. 2018. Each year stamps on: PICK 1.]
-And if one great player really fixed it, you wouldn't be back the next year. The Browns picked first in 1999. Then they picked first again in 2000. They did the same thing in 2017 and 2018, because in Myles Garrett's rookie year, they went 0 and 16. That's four first picks since 1999, more than any other team. They've never been to a Super Bowl.
-
 [ON SCREEN: a rookie quarterback standing behind an empty line.]
 Everybody asks if the quarterback is ready for the team. Nobody asks if the team is ready for the quarterback.
 
 [ON SCREEN: TRAP 2 card slides in.]
-At least those guys kept their jobs. Their coaches didn't.
+At least the quarterbacks kept their jobs. A lot of their coaches didn't.
 
 ## Trap 2: Your Coach Is Gone
 [ON SCREEN: timeline from 1936 to 2015. 0.]
@@ -67,10 +64,10 @@ The first NFL draft was in 1936. And for the next 80 years, according to one rep
 Then the Rams took Jared Goff in 2016, and fired Jeff Fisher in December.
 
 [ON SCREEN: BROWNS 2018: JACKSON. JAGUARS 2021: MEYER.]
-The Browns took Baker Mayfield. They fired Hue Jackson halfway through the year. The Jaguars took Trevor Lawrence. Urban Meyer was gone after 13 games, and that one was about a lot more than football.
+Baker Mayfield went to the Browns. Hue Jackson, gone, halfway through the year. Trevor Lawrence went to the Jaguars. Urban Meyer, gone after 13 games. And that one was about a lot more than football.
 
 [ON SCREEN: PANTHERS 2023: REICH, 11 GAMES. BEARS 2024: EBERFLUS, 12 GAMES. TITANS 2025: CALLAHAN, 6 GAMES.]
-The Panthers took Bryce Young. Frank Reich lasted 11 games. The Bears took Caleb Williams. Matt Eberflus lasted 12. The Titans took Cam Ward. Brian Callahan lasted six.
+Bryce Young's coach lasted 11 games. Caleb Williams' coach lasted 12. Cam Ward's coach lasted six.
 
 [ON SCREEN: 6 OF 8. The two left standing: MURRAY 2019, BURROW 2020.]
 That's six out of eight in ten years. Only Kyler Murray and Joe Burrow finished their rookie year with the coach they started with.
@@ -79,14 +76,14 @@ That's six out of eight in ten years. Only Kyler Murray and Joe Burrow finished 
 So picture being that rookie. You just moved to a new city. You're learning a whole new offense. And before the year's even over, the guy who's teaching it to you gets fired. Now you get a new coach, and a new offense, and you start over. I don't think that's bad luck. A team that picks first was already in trouble. The new quarterback doesn't buy the coach more time. He just makes everybody less patient.
 
 [ON SCREEN: TRAP 3 card slides in.]
-Losing a coach is bad. Losing 36 million dollars is worse.
+Losing a coach is bad. Losing more than 36 million dollars is worse.
 
 ## Trap 3: The Money
 [ON SCREEN: RAIDERS, 2007. JAMARCUS RUSSELL.]
 In 2007, the Raiders took JaMarcus Russell first. Back then, there was no set price for a rookie, so he held out. All of training camp, and right through the first game of the season.
 
 [ON SCREEN: a contract, SIX YEARS, $61 MILLION. Then 25 STARTS, 7 WINS.]
-He finally signed for six years and 61 million dollars. He started 25 games for them and won seven. After three seasons, they cut him. They'd paid him about 36 million dollars.
+He finally signed for six years and 61 million dollars. He started 25 games for them and won seven. After three seasons, they cut him. By then, they'd paid him more than 36 million dollars.
 
 [ON SCREEN: SAM BRADFORD, RAMS, 2010. $50 MILLION GUARANTEED.]
 Three years later, the Rams gave Sam Bradford 50 million guaranteed. At the time, that was the most guaranteed money in NFL history. For anybody. And he hadn't played a single down.
@@ -98,7 +95,7 @@ That was so crazy that the league changed the rules. The very next year, Cam New
 So the money part got fixed. Nothing else did.
 
 [ON SCREEN: TRAP 4 card slides in.]
-And all of that is if the pick was yours to begin with. The next team paid extra to get in the trap.
+And that's what happens when the pick is already yours. The next team paid extra to get in the trap.
 
 ## Trap 4: The Price
 [ON SCREEN: BEARS, MARCH 2023. FOR SALE sign on the number 1.]
@@ -114,7 +111,7 @@ They take Bryce Young. They go 2 and 15, the worst record in the league. Which m
 Except they'd already traded it. To Chicago. And that's how the Bears got Caleb Williams.
 
 [ON SCREEN: BEARS 2025: 11 WINS, NFC NORTH, FIRST PLAYOFF WIN IN 15 YEARS. Then PANTHERS 2025: NFC SOUTH, 8-9.]
-By 2025, the Bears had won their division, and their first playoff game in 15 years. And to be fair to Bryce Young, Carolina won its division that year too. With a losing record.
+In the 2025 season, the Bears won their division, and their first playoff game in 15 years. And to be fair to Bryce Young, Carolina won its division that year too. With a losing record.
 
 [ON SCREEN: ONE PICK FOR SALE, TWO FIRST PICKS PAID.]
 So Carolina finished with the worst record in football, and the prize went to somebody else.
@@ -161,12 +158,15 @@ Four years later, they traded up for Patrick Mahomes. He went tenth. And in Febr
 [ON SCREEN: 28 SILHOUETTES, 1 LIT.]
 Twenty-eight first picks. And the only one who won it all for the team that drafted him is the one nobody asked to be the hero.
 
+[ON SCREEN: a FOR SALE sign drops onto the number 1.]
+So is the answer to just trade the pick?
+
 ## So What Do You Do With It?
 [ON SCREEN: THE LOSER'S CURSE. Two economists' names, a simple value line.]
-Two economists studied this, and one of them, Richard Thaler, later won a Nobel Prize. They found that teams overvalue the top picks by a lot. The first pick might actually be the worst value in the whole first round. They called it the Loser's Curse.
+Two economists studied this, and one of them, Richard Thaler, later won a Nobel Prize. They found that teams overvalue the top picks by a lot. The first pick might actually be the worst value in the whole first round. They called it the Loser's Curse. But they studied drafts from before that rookie pay cut, so the money part isn't as bad now.
 
 [ON SCREEN: small text: OTHER RESEARCHERS DISAGREE WHEN IT COMES TO STAR QUARTERBACKS.]
-Other researchers have pushed back. They say if you want a superstar quarterback, the top is still the place to get one.
+And other researchers have pushed back. They say if you want a superstar quarterback, the top is still the place to get one.
 
 [ON SCREEN: 2001. The number 1 goes to Atlanta. The number 5 comes back. TOMLINSON. Then pick 32, BREES.]
 But look at the Chargers in 2001. They had the first pick, and they couldn't agree on a contract with Michael Vick. So they traded it to Atlanta and moved down four spots. They got LaDainian Tomlinson, who's in the Hall of Fame. And with their own second-round pick, they got Drew Brees.
@@ -182,10 +182,13 @@ Then Detroit traded him to the Rams for Jared Goff, another first pick, plus two
 
 ## Ending
 [ON SCREEN: the three helmets again, names on now. BRONCOS 3, RAVENS 2, SEAHAWKS 2.]
-Remember those three teams that have never picked first? It's the Broncos, the Ravens, and the Seahawks. They've never had the pick, and they've got seven Super Bowls between them. Seattle won one in February of 2026.
+Remember those three teams that have never picked first? It's the Broncos, the Ravens, and the Seahawks. They've got seven Super Bowls between them. And Denver got John Elway without ever picking first. They just took him from the team that did.
 
-[ON SCREEN: the trap around the number 1 opens and closes.]
-And Denver got John Elway without ever picking first. They just took him from the team that did. So yeah, I think it's a trap. The player can be great. But if you've got the first pick, you're usually not ready for him.
+[ON SCREEN: BROWNS. 1999. 2000. 2017. 2018. Each year stamps on: PICK 1. Then SUPER BOWLS PLAYED IN: 0.]
+Now look at the Browns. They picked first in 1999. Then they picked first again in 2000. Then again in 2017. They took Myles Garrett, a great player, and went 0 and 16. So they picked first again in 2018. That's four times since 1999, more than any other team. They've never been to a Super Bowl.
+
+[ON SCREEN: IT'S A TRAP. The trap snaps shut.]
+So yeah, I think it's a trap. The player can be great. But if you've got the first pick, you're usually not ready for him.
 
 [ON SCREEN: KEEP IT or TRADE IT.]
 Here's what I'd do. If my coach is safe and my line is good, I keep it. If not, I trade it to somebody desperate. So say your team gets the first pick tomorrow. Are you keeping it, or trading it? Tell me your team, and tell me why. And if you liked this one, hit like and subscribe.
