@@ -101,3 +101,8 @@
 - 2027-01-01: Run the finished sound through whisper again after adding effects. Hits that land exactly on a word hide the word.
 - 2027-01-01: Wikimedia refuses bursts of requests, X refuses several at once, and ElevenLabs Starter takes 3 at a time. Go one by one, and stop at the first refusal.
 - 2027-01-01: Very short voice takes come out rushed. Join the line to its neighbor, or add [calm] or [thoughtful]. The v3 voice costs about half a credit per character right now.
+- 2027-01-01: Open the source page before pitching an idea from it. I said "top 10 first" from a picture of the list, and the article turned out to have no overall top 10 at all.
+- 2027-01-01: Word a record so it can't go stale. "No rookie had ever done that" stays true forever. "He has the rookie record" can be wrong by the time we post. Things that change (contracts, court dates, who is on a team) go on screen, where they're free to fix.
+- 2027-01-01: On a list video, look for links between the people on it. Number 24 replaced number 19 in the booth, number 6's team cut number 15, and number 4 beat number 5 in a Super Bowl. Those pull people forward better than "wait for the next one".
+- 2027-01-01: If our theory has an obvious "yeah, but", say it ourselves. "Rodgers got to sit for three years" needs "Cam, Lamar and Josh Allen all started as rookies".
+- 2027-01-01: Check every link in a sources file against the real search results before saving it, so none are typed from memory.

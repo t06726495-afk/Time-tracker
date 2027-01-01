@@ -555,10 +555,13 @@ The user upgraded ElevenLabs ($1 month) and asked for both videos, then five rou
 **Post order:** Lost Everything about January 10, #1 Pick about January 17, Outsmarted about January 24. Nothing gets posted without the user's OK for that video.
 **If a claim shows up:** each quote is one short clip, so it can be cut without touching Liam.
 
-### NEXT IDEA: the 10 highest-graded NFL prospects (2027-01-01, from the user)
-The user sent TheHuddleHouse's video on the 18 perfect-rated college recruits (288,892 views, 8:24) and a picture of Shane P. Hallam's all-time draft grades, and wants that format for NFL prospects: by position, number 1 at each position, or a top 10.
-- **Top 10 is open.** The closest video is the NFL's own "Top 10 NFL Draft Prospects" (444k), and it only covers the 2021 class.
-- **"Number 1 at every position" is blocked** by the 10K rule: KTO, "Most Generational Prospect At Every Position Since 2000", 568k.
-- Plan: top 10 first, then a series, one position per video.
-- The grades are one analyst's, from 2004 on. Say "since 2004" and credit him. His page (draftsharks.com) doesn't open from here yet.
-- Sean Taylor, Nick Mangold and Kellen Winslow II are on the list. Tell those straight, with no effects.
+### NEXT VIDEO: 24 QBs graded above Aaron Rodgers (2027-01-01, script written, waiting on the user)
+The user sent TheHuddleHouse's video on the 18 perfect-rated college recruits (288,892 views, 8:24) and Shane P. Hallam's draft grades, and wants that format for NFL prospects, by position. Then said "keep going".
+- **The idea:** "What Happened to the 24 QBs Graded ABOVE Aaron Rodgers?" Hallam's quarterback list has 25 names and Rodgers is the last one. We keep a running score, the 24 against Rodgers, in MVPs and Super Bowls won as the starter. Final: the 24 have 2 MVPs and 5 rings, Rodgers has 4 MVPs and 1 ring.
+- **Files:** `newchannel/above_rodgers/` has SCRIPT.md (about 2,030 words, about 13:50 with the name cards), SOURCES.md (every fact with a link, the recheck list) and VIDIQ_MESSAGE.txt (ready to paste).
+- **Next step:** the user runs it through vidIQ and says go. Don't spend voice credits before that. The voice key can't read the balance, so ask the user to check it.
+- **Correction to the first plan:** "top 10 first" was wrong. The article (draftsharks.com, which opens now) ranks inside each position only. It has no overall top 10 and no grade numbers.
+- **10K rule:** nobody has done this quarterback list. "Number 1 at every position" is blocked (KTO, "Most Generational Prospect At Every Position Since 2000", 568k). "Players drafted before Rodgers" has been done a lot, but that is a different list.
+- **Same format, still open:** 24 running backs graded above Christian McCaffrey, and 18 defensive linemen graded above Aaron Donald (the grades version; "drafted before Aaron Donald" is taken).
+- **Post it around January 31, before February 13 (MVP) and February 14 (Super Bowl).** After that the score can change.
+- YouTube downloads ask for a sign-in again from this session. Don't work around it. Look on X for the Geno Smith and Andrew Luck clips.
