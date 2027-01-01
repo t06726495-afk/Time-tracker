@@ -193,5 +193,5 @@ How College Football's Losingest Team Won It All (g0at, 254K, almost two hours) 
 - **On a "ranked above" list, the name does the work.** Same channel, same title shape, quarterbacks only: Shedeur Sanders 226K, Patrick Mahomes 165K, Joe Burrow 158K, Brock Purdy 64K, Dak Prescott 15K, Jared Goff 6K to 13K. The middle of all 36 is 14K. The same name can swing too (a second Burrow one did 72K, a second Purdy one 5.5K). He has never done Aaron Rodgers.
 - **"PERFECT rated" beats "ranked above".** His best two are "only 13 perfect rated recruits" (401K) and "only 18" (290K).
 - **One big argument can carry a tiny channel.** The Rem Hive's other hit is also an argument (295K, 268x). Lists are safer, arguments go further.
-- **Covers:** one or two big people, zero to five words, plain background, one color that pops. The words react to the title and never repeat it. Our first Lost Everything cover broke that, so there's a cover C now: one player, "0 NFL GAMES".
+- **Covers:** one or two big people, zero to five words, plain background, one color that pops. The words react to the title instead of repeating it ("Alone." "No Longer Needed" "It's looking bad"). Our first Lost Everything cover repeated it, so there's a cover C now: one player, "0 NFL GAMES".
 
