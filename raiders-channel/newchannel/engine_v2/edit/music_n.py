@@ -10,7 +10,7 @@ def hit(*a): H.extend(a)
 W=lambda p,x,i=0:w(p,x,i)-.05
 # ---- opening: straight in, drops out for ONE
 q_=W('N0','Guess'); o1=w('N0','One')-.04; nq=W('N0','And'); mw=W('N0','Meanwhile'); th=W('N0','Those'); co=W('N0','And',1); fr=W('N0','From')
-add('trap',0,W('N0','Since'),92,Dm,g=1.25,L={'808','clap','hat','str','spc'}); add('trap',W('N0','Since'),q_,92,Dm,g=1.25,L={'808','clap','hat','str','arp','spc'}); hit((0,.9),(w('N0','First')if 0 else W('N0','The',1),.7))
+sn=Q.BE('first'); add('trap',sn,W('N0','Since'),92,Dm,g=1.25,L={'808','clap','hat','str','spc'}); add('trap',W('N0','Since'),q_,92,Dm,g=1.25,L={'808','clap','hat','str','arp','spc'}); hit((sn,1.1),(w('N0','First')if 0 else W('N0','The',1),.7))
 add('low',q_,o1,92,Dk,g=1.05,L={'low','tik','spc','hrt'}); U.append((o1,2.2,.14)); hit((o1+.02,1.15)); add('drone',o1,nq,60,None,g=.75,ms=(38,45,50)); add('low',nq,mw,92,Dk,g=1.,L={'low','pul','tik'}); hit((w('N0','quarterback')-.02,.7))
 add('trap',mw,th,92,E5,g=1.15,L={'808','hat','spc','str'}); add('trap',th,co,92,E5,g=1.25,L={'808','clap','hat','spc','str','arp'}); hit((th,.6)); add('low',co,fr,92,Dk,g=1.05,L={'low','pul','spc','tik'}); add('trap',fr,s0('N1')-.05,92,Dm,g=1.25,L={'808','clap','hat','spc','str'}); hit((w('N0','six')-.02,.8))
 b2=W('N1','And'); add('low',s0('N1')-.05,b2,92,Am,g=1.,L={'low','pno','str'}); hit((w('N1','trap')-.02,1.1)); add('drone',b2,w('N1','trap')+1.0,60,None,g=.9,ms=(38,45,50)); add('low',w('N1','trap')+1.0,CT['a']-.05,92,Dk,g=.95,L={'low','spc','tik'}); card_('a',1.1)

@@ -7,7 +7,7 @@ soft=lambda t:ih-.2<t<hz_        # the fake injury: paper, clock and marker only
 mute=lambda t:(s0('h0')-.2<t<s0('h1')+1.6) or (w('h2','another')-.3<t<w('h2','clock')-.1) or (w('h4','And')-.2<t<s0('h5')-.2)   # somebody is on the ground: nothing at all
 W=lambda p,x,n=0:w(p,x,n)
 # opening
-fx('cinematic-drum-big',.03,-16,cutoff=.6); crowd(.1,2.9,-30,.1,.5,1); fx('riser-1s-strong',W('N0','banned')-.03,-24,end=True); fx('reverse-whoosh-short-strong',W('N0','again'),-23,end=True); fx('riser-2s-strong',W('N1',"that's")+.55,-23,end=True); fx('cinematic-slam-massive',W('N1','72'),-14.5,cutoff=1.2); fx('digital-power-down',W('N0','exist')-.05,-24)
+fx('cinematic-drum-big',s0('N0')-.03,-15,cutoff=.6); crowd(.0,s0('N0')+1.9,-27,.05,1.,1); fx('riser-1s-strong',s0('N0')-.04,-27,end=True); fx('riser-1s-strong',W('N0','banned')-.03,-24,end=True); fx('reverse-whoosh-short-strong',W('N0','again'),-23,end=True); fx('riser-2s-strong',W('N1',"that's")+.55,-23,end=True); fx('cinematic-slam-massive',W('N1','72'),-14.5,cutoff=1.2); fx('digital-power-down',W('N0','exist')-.05,-24)
 titles({},{},quietk=('h',))
 fx('riser-1s-strong',CT['a']-.02,-23,end=True)
 # 2021

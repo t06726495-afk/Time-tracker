@@ -88,6 +88,30 @@ Again, vidIQ said every line edit was general advice, not YouTube data.
 - Circles follow the player frame by frame. Read the player's spot off a grid every 4 frames. A circle that sits still ends up on the wrong man.
 - `wide.py` cuts square clips to 16:9 and cleans modern ones (Real-ESRGAN). It does not help 2003-2005 footage much.
 
+## Real voices and real footage (learned building videos 2 and 3, 2027-01-01)
+The first three versions of both videos were mostly photos and graphics. They only got good when real footage and real voices went in, so plan those at the script stage.
+- **Real voices.** A coach or announcer saying the line himself beats another graphic. 1.3 to 3.4 seconds each, 8 or 9 in a 12-minute video, dropped into the gap between two of Liam's sentences.
+- **Open on one.** "Oh, he faked the slide!" and "With the first pick" (with the trap slamming shut on it) are the first sounds of the two videos. Then Liam starts.
+- Listen to the sound already inside every clip you download. Most of the best lines were sitting there.
+- Check every word of a quote with two speech-to-text models, on the quote alone. Put the speaker and the date on screen. If the name isn't captioned in the source, write THE TV CALL.
+- Liam's recording is never touched. Only the silent gap gets wider. The music drops to a third and the effects to under a third while the quote plays. `bites.py` does this.
+- Real quotes and clips can draw a copyright claim. Keep them short, and the video should still work if one has to come out.
+- **Footage.** Throwback accounts, film historians, fans and beat reporters on X have clips that YouTube search never shows. Ask for one post at a time with pauses. About half have no video.
+- Measure the share of moving footage before the first full render (`mov.py X`). Under about a third, go find more. The longest stretch without any should be under 30 seconds if footage exists.
+- No footage of the real play? Dim a real photo or old film behind the graphic, not an empty room. Old film of other teams gets labelled: REAL 1933 FILM, DIFFERENT TEAMS.
+- Crop out other companies' watermarks, burned-in captions and score boxes. Rebuild a table as our own graphic instead of showing someone else's.
+
+## Checking the pictures (every one of these was a real mistake we caught)
+- Every face, against the source title, the jersey or a caption. Two wrong players were in the #1 Pick video until an audit.
+- A name on screen must sit on that person's picture. Mendoza's photo was behind "KIRK COUSINS, TRADED" until the last round.
+- Every moving shot at its start and its end (`clipsheet.py`). TV logos, cut-off score bars and someone walking in front of the camera only show up there.
+- Every circle that follows a player, every half second (`circ.py`). One slid off its player in the last second. Slowing the clip fixed it.
+- The mood has to match the word. A head hanging down or an angry face does not say "happier".
+- Every clock. Never make up digits for a game clock. Find the real times or leave it out.
+- Every scoreboard in the background. Another game's score box had slipped in.
+- Every underline, circle and cross-out at full size. A red line was crossing out the wrong team.
+- Small labels over a crowd or jersey need a dark chip behind them, or nobody can read them.
+
 ## Shorts cut from a long video (set up 2026-12-31)
 - No new voice credits: cut together lines Liam already recorded. Only shorten the pauses. Never change his speed.
 - Score every story first with the claude-shorts sheet (AgriciDaniel/claude-shorts, MIT): hook 30%, makes sense alone 25%, emotion 20%, packed 15%, ending 10%. Pick stories that have real game clips.

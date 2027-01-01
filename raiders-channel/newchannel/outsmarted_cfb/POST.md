@@ -11,16 +11,16 @@ A fake slide. A ball up the back of a jersey. A team that won every week and did
 Which one was genius, and which one was just cheating?
 
 0:00 Legal on Saturday, banned by the weekend
-0:46 2021: The fake slide
-1:38 2006: The kickoff nobody wanted
-2:42 1903: The hidden ball
-3:59 1941: The team that wasn't there
-5:02 2010: The accident
-6:20 1973: The signing day
-7:25 1984: The fumble on purpose
-8:30 1953 to 2025: The fake injury
-10:13 2024: Twelve men
-11:38 Genius or cheating?
+0:48 2021: The fake slide
+1:41 2006: The kickoff nobody wanted
+2:45 1903: The hidden ball
+4:03 1941: The team that wasn't there
+5:05 2010: The accident
+6:24 1973: The signing day
+7:32 1984: The fumble on purpose
+8:39 1953 to 2025: The fake injury
+10:22 2024: Twelve men
+11:54 Genius or cheating?
 
 Announcer voice made with the VCTK Corpus (Veaux, Yamagishi, MacDonald), CC BY 4.0
 Game footage and photos belong to their owners (ABC, ESPN, CBS, NBC, FOX, the NCAA and the schools) and are used here for commentary. Newspaper pages marked RECREATED were made for this video. Not affiliated with the NCAA or any school.

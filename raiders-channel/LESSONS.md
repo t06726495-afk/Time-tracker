@@ -94,3 +94,10 @@
 - 2026-12-31: Most sports sites can't be opened from here, only searched. Search summaries sometimes disagree or get a year or score wrong, so check any number that carries the story in two places.
 - 2027-01-01: vidIQ's fact flags are worth checking but not worth trusting. Of four, two were right, one was half right and one was wrong. Look each one up before changing a line.
 - 2027-01-01: Old NCAA newsletters open from here (ncaanewsarchive.s3.amazonaws.com, 1970s on). First stop for "when did this rule change".
+- 2027-01-01: Watching a finished video start to end finds things the single-frame checks miss: a doubled old caption, another company's watermark, a TV logo in a corner. Watch the start, middle and end of every shot.
+- 2027-01-01: Check the picture under every name, and check clips at their start and end, not just the middle. The last round still found the wrong player behind a name, a circle that slid off its man, and score bars peeking in at the bottom.
+- 2027-01-01: Repeated words need the occurrence number. `W_('and')` is the first "and" in the whole passage, and it put a Brees clip over the Vick line.
+- 2027-01-01: Freeze a copy of the code before a long render, and only re-render the 21-second pieces that changed.
+- 2027-01-01: Run the finished sound through whisper again after adding effects. Hits that land exactly on a word hide the word.
+- 2027-01-01: Wikimedia refuses bursts of requests, X refuses several at once, and ElevenLabs Starter takes 3 at a time. Go one by one, and stop at the first refusal.
+- 2027-01-01: Very short voice takes come out rushed. Join the line to its neighbor, or add [calm] or [thoughtful]. The v3 voice costs about half a credit per character right now.

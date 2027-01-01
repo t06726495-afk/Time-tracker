@@ -18,6 +18,21 @@
 
 **Oregon:** [the play, the loophole, October 16](https://cbssports.com/college-football/news/ncaa-closes-12-man-penalty-loophole-oregon-exploited-in-pivotal-moment-of-win-over-ohio-state) | [Lanning's words](https://sports.yahoo.com/oregon-coach-dan-lanning-on-ducks-late-12-men-penalty-vs-ohio-state-this-is-one-that-was-something-we-had-obviously-worked-on-131631497.html) | [may not have been on purpose](https://www.si.com/college-football/oregon-12-men-penalty-may-not-have-been-intentional-gambit-rule-change) | [Lupoi, Oregon coordinator 2022 to 2025](https://www.on3.com/teams/oregon-ducks/news/oregon-coaching-profile-tosh-lupoi) | [Rose Bowl](https://abcnews.go.com/Sports/wireStory/6-ohio-state-routs-top-ranked-oregon-41-117259711) | [national title](https://collegefootballplayoff.com/sports/2025/1/21/NCG-recap.aspx)
 
+## Added while editing (January 1, 2027)
+**Real voices in the video.** Each one is 1.4 to 3.4 seconds, and the words were checked by two speech-to-text models:
+- "Oh, he faked the slide!" (the cold open) and "Oh my goodness, did you see that?": the live call, in [Sports Illustrated's clip](https://x.com/SInow/status/1469141184173916162)
+- "And like a kid, I said, hooray! We got a tailback!": Johnny Majors, named on screen in the Tony Dorsett feature [posted by Louis Riddick](https://x.com/LRiddickESPN/status/2131731761742725162)
+- "I was totally fooled.": the 1984 Orange Bowl broadcast, in [this clip](https://x.com/KirkDBorne/status/1995737134804734175)
+- "They had confusion and too many guys on the field.": the Oregon and Ohio State broadcast, in [Sharp Football's clip](https://x.com/SharpFootball/status/1845320775525429709)
+- "So, you can see the result.": Dan Lanning, Monday, October 14, 2024 ([video](https://x.com/BrennaGreene_/status/1846009493475545275), [quoted in text too](https://x.com/PeteThamel/status/1846025346220445877))
+- "And was it on purpose?" and "But I got my dancing shoes on this morning, Dan.": [The Dan Patrick Show](https://x.com/dpshow/status/1846614667902193934), October 16, 2024
+
+**Real film:** [Yale vs. Princeton, 1903](https://x.com/rodger/status/1716471428957048941) | [Michigan vs. Cornell, 1933](https://x.com/umichBentley/status/1245841122167001089) | [football in the 1910s](https://x.com/FilmHistoric/status/1305185377758609408) | [football in 1950](https://x.com/FilmHistoric/status/1948484451823952063). Every old clip that isn't the real game says so on screen.
+
+**Kickoff clock:** 0:23, then 0:14, then 0:04 ([TribLive](https://archive.triblive.com/news/badgers-ploy-exploits-new-rule-vs-psu)) | **Halftime in 1903:** Carlisle led and went up 11-0 before Harvard won 12-11 ([Wikipedia](https://en.wikipedia.org/wiki/1903_Carlisle_Indians_football_team)) | **Pitt's title:** 27-3 over Georgia, 12-0 ([Wikipedia](https://en.wikipedia.org/wiki/1977_Sugar_Bowl)) | **Orange Bowl:** January 2, 1984 ([Huskers.com](https://huskers.com/news/2002/07/09/1984-orange-bowl))
+
+**No footage found for:** Wisconsin's 2006 kickoffs, the 2010 Music City Bowl, LSU and Tennessee in 2010, Cal's 2010 fake injury, Notre Dame and Iowa in 1953. Those parts use real photos and drawn-up plays.
+
 ## Watch out
 - Title says "Every Time" and the video has nine. If comments complain, "9 Times" is the honest backup title.
 - Lupoi: Cal hired him as head coach in December 2025 and fired him after one 4-8 season. He's now Ole Miss's defensive coordinator ([AP](https://www.yourvalley.net/stories/former-cal-coach-tosh-lupoi-lands-new-job-as-ole-miss-defensive-coordinator,749867)). Not in the script. Good for the pinned comment.

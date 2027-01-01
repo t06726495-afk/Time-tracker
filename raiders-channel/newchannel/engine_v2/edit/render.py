@@ -1,5 +1,5 @@
 # render.py: captions, name tag, transitions; frame(t); python3 render.py part A B out.mp4 | sheet out.jpg i0 i1 frac | at t1 t2 ...
-import sys,subprocess
+import sys,subprocess,math
 import os; PG=.50; exec("from %s import *"%os.environ.get("PLAN","plan")); endshots()
 def caps():   # one line at a time: phrases first, long phrases split into even halves
     P=[];cur=[]
@@ -72,7 +72,8 @@ def frame(t,raw=False,idx=None):
     if tr=='jawout' and u<.24: jaws(F,.50*(1-(u/.24)**1.6))
     if nt=='whip' and lft<.10 and d>.6: whip(F,(1-lft/.10)**2*.8,-(1 if (i+1)%2 else -1))
     if nt=='zoom' and lft<.10 and d>.6: zoomt(F,(1-lft/.10)**2*.7,False)
-    if nt=='jaw' and lft<.20: q=1-lft/.20; jaws(F,q*q*q)
+    if tr=='snap' and u<.44: a=15*math.exp(-u*15); jaws(F,1. if u<.12 else 1-((u-.12)/.32)**1.7,a*math.sin(u*88),a*math.cos(u*71))   # the trap shuts on the shot before, holds, then opens on this one
+    if nt in ('jaw','snap') and lft<.20: q=1-lft/.20; jaws(F,q*q*q)
     if tr=='fade' and u<.6: dim(F,clamp(u/.6))
     if nt=='fade' and lft<.5: dim(F,clamp(lft/.5))
     if t>TOT-.8: dim(F,clamp((TOT-t)/.8))

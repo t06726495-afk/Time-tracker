@@ -8,7 +8,7 @@ def jaws_(t,db=-15.5,open_=False):   # the trap shuts: metal teeth, a heavy lock
     fx('riser-1s-strong',t-.02,-25,end=True); fx('cinematic-metal-big',t+.02,db,cutoff=1.1); fx('mechanical-lock-heavy',t+.02,db-1.5); fx('boom-drop-medium',t+.02,db-3); HARD.append(t)
 def creak(t0,t1,db=-26): fx('mechanical-ratchet-heavy',t0+.05,db,0,.8,cutoff=max(.35,min(1.3,t1-t0)))
 # ---- opening
-fx('cinematic-drum-big',.03,-16,cutoff=.6); crowd(.1,2.4,-31,.1,.5,1); fx('riser-1s-strong',W('N0','best')-.03,-25,end=True); fx('shimmer-short-bright',W('N0','best'),-27); fx('riser-2s-strong',W('N0','One')-.05,-22,end=True); fx('digital-power-down',W('N0','quarterback'),-25); fx('riser-1s-strong',W('N0','six')-.05,-24,end=True)
+sn=Q.BE('first'); crowd(.0,sn+2.2,-29,.05,.6,1); jaws_(sn,-7.5); fx('cinematic-slam-massive',sn+.02,-11.5,cutoff=.75); fx('mechanical-latch-heavy',sn+.02,-12); fx('riser-1s-strong',W('N0','best')-.03,-25,end=True); fx('shimmer-short-bright',W('N0','best'),-27); fx('riser-2s-strong',W('N0','One')-.05,-22,end=True); fx('digital-power-down',W('N0','quarterback'),-25); fx('riser-1s-strong',W('N0','six')-.05,-24,end=True)
 creak(W('N1','And'),W('N1','trap')-.1,-23); jaws_(W('N1','trap')-.02,-15)
 # ---- title cards: a and g are the prize, the rest are traps
 for k,t in CT.items():

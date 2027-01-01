@@ -537,3 +537,28 @@ The user pasted vidIQ's full reply and said "take all this in learn and adapt an
 - Number 1 Pick: new title "Why Your Team Doesn't Want the #1 Pick". Browns moved to the ending, coach list shortened, question added after Eric Fisher. Like/subscribe at 62%. Post in JANUARY, not April (Dolphins about to lock up the pick).
 - Voice: told the user the $1 Starter month is 30,000 credits. The two scripts need about 20,000. Waiting for them to upgrade the SAME account. Don't record before they say it's done.
 - VIDIQ_MESSAGE.txt is the v1 text that was sent to vidIQ.
+
+### BOTH VIDEOS BUILT (2027-01-01, sent, waiting on the user's OK to post)
+The user upgraded ElevenLabs ($1 month) and asked for both videos, then five rounds of watching and fixing.
+- **Outsmarted** (video 1): 12:34. Finished file `outsmarted_final.mp4`, covers `outsmarted_A.jpg` and `outsmarted_B.jpg`.
+- **#1 Pick** (video 2): 11:13. Finished file `onepick_final.mp4`, covers `onepick_A.jpg` and `onepick_B.jpg`. A little under the 12-minute target because the approved script is shorter.
+- Titles, descriptions, chapters, tags and pinned comments: `newchannel/outsmarted_cfb/POST.md` and `newchannel/number_one_pick/POST.md`. Every quote, clip and on-screen fact: the SOURCES.md next to each.
+- The code is in `newchannel/engine_v2/`. No video, photo or audio is in the repo (the user's rule), so the files only live in the session and in what was sent to the user.
+**What the five rounds changed**
+1. Timing, missing pictures, words covering faces.
+2. Every face checked. Two wrong players came out of the #1 Pick video. Made-up clock digits, another game's score box, a stand-in referee photo and a red line over the wrong team came out of Outsmarted.
+3. Dark spots, still stretches, real newspaper pages read line by line, sound checked with whisper.
+4. Real footage and 15 short real quotes (17 after round 5). Moving footage went from 9% to 37% in #1 Pick and from 15% to 30% in Outsmarted (counting the animated fields).
+5. Watched both start to end. New openings: the announcer yelling "Oh, he faked the slide!" and "With the first pick" with the trap slamming shut. Then every moving shot was checked at its start and end. That caught the worst one: Fernando Mendoza's photo behind Kirk Cousins's name. It also caught a circle that drifted off Eric Fisher, another game's scoreboard behind Cam Newton, TV logos and cut-off score bars, a doubled caption, two watermarks, an undated film label, and angry or sad faces under "RAMS HAPPIER" and "LIONS HAPPIER".
+**No public footage found for:** the 2006 Wisconsin kickoffs, the 2010 Music City Bowl, LSU and Tennessee 2010, Cal 2010, David Carr's sacks, Sam Bradford's rookie year, Jay Berwanger. Those parts use photos and graphics.
+**Recheck right before posting the #1 Pick video:** which team has clinched the 2027 first pick, Klint Kubiak still coaching the Raiders, no first overall pick winning Super Bowl LXI with his own team (February 14, 2027), and Mendoza's stats.
+**Post order:** Lost Everything about January 10, #1 Pick about January 17, Outsmarted about January 24. Nothing gets posted without the user's OK for that video.
+**If a claim shows up:** each quote is one short clip, so it can be cut without touching Liam.
+
+### NEXT IDEA: the 10 highest-graded NFL prospects (2027-01-01, from the user)
+The user sent TheHuddleHouse's video on the 18 perfect-rated college recruits (288,892 views, 8:24) and a picture of Shane P. Hallam's all-time draft grades, and wants that format for NFL prospects: by position, number 1 at each position, or a top 10.
+- **Top 10 is open.** The closest video is the NFL's own "Top 10 NFL Draft Prospects" (444k), and it only covers the 2021 class.
+- **"Number 1 at every position" is blocked** by the 10K rule: KTO, "Most Generational Prospect At Every Position Since 2000", 568k.
+- Plan: top 10 first, then a series, one position per video.
+- The grades are one analyst's, from 2004 on. Say "since 2004" and credit him. His page (draftsharks.com) doesn't open from here yet.
+- Sean Taylor, Nick Mangold and Kellen Winslow II are on the list. Tell those straight, with no effects.

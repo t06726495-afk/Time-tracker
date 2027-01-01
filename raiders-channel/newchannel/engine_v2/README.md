@@ -16,6 +16,13 @@ Code only. No video, photo or audio files are kept here. `WORK` stands for the w
 5. `render.py at t…` for single frames, `rend.sh X [pieces]` for the real thing (21-second pieces, four at a time, from a frozen copy of the code).
 6. `mix_X.py` builds the sound from the events in the plan, `join.sh X name` puts it on the picture and sets the loudness.
 7. Checks after: `watch.py` (sheet of every shot), `gap.py X frames` (spots where nothing changes), `mixchk.py` (whisper listens to the finished sound).
+8. More checks, each one added because it caught a real mistake:
+   - `clipsheet.py X out_`: every moving shot at its start and end. Finds TV logos, score bars and people walking past the camera.
+   - `trkt.py X` lists when each circle is on, `circ.py X out name t0 t1…` shows it every half second.
+   - `csheet.py clip step out`: a contact sheet of one clip, for picking the right moment.
+   - `bright.py X frames` (dark share), `mov.py X` (share of moving footage), `pcat.sh X out.jpg t…` (full-size frames from finished pieces).
+   - `wchk.sh X file name`: whisper on the whole finished video, in four parts at once.
+9. Real quotes: `bites.py` cuts and levels them, `qt.py` draws the words on screen in time.
 
 ## announcer_takes/ : the announcer voice for the title cards
 See `../announcer/VOICE_B.md`.

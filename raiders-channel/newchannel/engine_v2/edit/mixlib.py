@@ -131,7 +131,12 @@ def finish(AN,offs,music,out,mg=.30,quietk=(),sub_f=.90,sub_open=.55,base='../an
     A=np.zeros((N,2),np.float32); ga=np.ones(N,np.float32); rep=[]
     for k,(take,lv) in AN.items():
         z=rd(f'{base}{take}_cut.wav').astype(np.float64); L_=int(len(z)/.93); z=style(z,'deep')*(lv/.155); t=CT[k]+offs.get(k,.20); i0=int(t*SR); m=min(len(z),N-i0); A[i0:i0+m]+=z[:m]; f=int(.05*SR); ga[i0-f:i0]=np.linspace(1,.42,f); ga[i0:i0+L_]=.42; ga[i0+L_:i0+L_+5*f]=np.linspace(.42,1,5*f); nx=min(q[1] for q in Q.WD if q[1]>CT[k]+.05); rep.append((k,round(t,2),round(t+L_/SR,2),'next line',round(nx,2),'ROOM' if nx-t-L_/SR>.05 else 'TOO LONG'))
-    mm=mm*ga[:,None]; FF=FF*ga[:,None]; o=np.stack([v,v],1)+mm+FF+A; o=np.tanh(o*.95); wf.write(out,SR,o.astype(np.float32)); json.dump(sorted(LOG),open(out.replace('.wav','_log.json'),'w'))
+    gm=np.ones(N,np.float32); gf=np.ones(N,np.float32)   # the real quotes: same loudness as the narration, music and effects step back while they play
+    for b in (json.load(open(f'bites_{VID}.json')) if os.path.exists(f'bites_{VID}.json') else []):
+        z=rd(f"bt/{b['k']}.wav"); i0=int((b['t']-b['lead'])*SR); m=min(len(z),N-i0); A[i0:i0+m]+=z[:m,None]; a_,c_=int((b['t']-.05)*SR),int((b['t']+b['d']+.03)*SR)
+        for g_,lo_,up in ((gm,.34,.30),(gf,.30,.08)): f1,f2=min(int(.07*SR),max(0,a_)),int(up*SR); g_[max(0,a_)-f1:max(0,a_)]=np.minimum(g_[max(0,a_)-f1:max(0,a_)],np.linspace(1,lo_,f1)); g_[max(0,a_):c_]=lo_; g_[c_:c_+f2]=np.minimum(g_[c_:c_+f2],np.linspace(lo_,1,f2))
+        nx=min(q[1] for q in Q.WD if q[1]>b['t']); pv=max([0.]+[q[2] for q in Q.WD if q[2]<=b['t']+.02]); rep.append(('quote',b['k'],b['t'],'after the voice by',round(b['t']-pv,2),'next word in',round(nx-b['t']-b['d'],2)))
+    mm=mm*(ga*gm)[:,None]; FF=FF*(ga*gf)[:,None]; o=np.stack([v,v],1)+mm+FF+A; o=np.tanh(o*.95); wf.write(out,SR,o.astype(np.float32)); json.dump(sorted(LOG),open(out.replace('.wav','_log.json'),'w'))
     r_=lambda x:round(float(10*np.log10((x**2).mean()+1e-12)),1); B=lambda x:r_(sosfiltfilt(butter(4,[25,75],'band',fs=SR,output='sos'),x)); [print('announcer',*r) for r in rep]
     print('length',round(TOT,2),'effects',len(LOG),'in the opening',sum(l[0]<OPEN for l in LOG)); P=[p for p in Q.PA]; print('music minus voice',{p:round(r_(mm[int(s0(p)*SR):int((s0(p)+6)*SR)].mean(1))-r_(v[int(s0(p)*SR):int((s0(p)+6)*SR)]),1) for p in P[::4]}); print('effects minus voice',{p:round(r_(FF[int(s0(p)*SR):int(e0(p)*SR)].mean(1))-r_(v[int(s0(p)*SR):int(e0(p)*SR)]),1) for p in P[::4]})
     a=int(OPEN*SR); print('25-75 Hz: opening',B(o[:a].mean(1)),'of',r_(o[:a].mean(1)),'| rest',B(o[a:a+300*SR].mean(1)),'of',r_(o[a:a+300*SR].mean(1)))

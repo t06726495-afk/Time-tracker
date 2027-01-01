@@ -8,7 +8,7 @@ add=lambda *a,**k:S.append(sec(*a,**k))
 def card_(k,g=.9): H.append((CT[k]+.03,g)); U.append((CT[k],1.5,.10))
 def gap(a,b): K.append((a,b))
 # opening: drumline and brass, straight in
-te=w('N0','exist'); add('march',0,te-.05,110,Dm,g=1.30,L={'sn','bd','br','cr','bas','qd','str'}); H+=[(0,.7),(w('N0','banned'),.6),(w('N0','again'),.5),(w('N0','allowed'),.5)]
+te=w('N0','exist'); add('march',s0('N0')-.05,te-.05,110,Dm,g=1.30,L={'sn','bd','br','cr','bas','qd','str'}); H+=[(s0('N0')-.03,.9),(w('N0','banned'),.6),(w('N0','again'),.5),(w('N0','allowed'),.5)]
 t1=w('N1','A')-.05; t72=s0('N1') and w('N1',"that's")-.02; add('drone',te+.3,t1,60,None,g=.5); H.append((w('N1','different'),.6))
 add('low',t1,t72,100,Dk,g=.95,L={'low','tik','spc','hrt'}); U.append((t72,1.8,.12)); H.append((t72+.02,1.)); add('drone',t72,w('N1','And')-.05,60,None,g=.8,ms=(38,45,50))
 add('march',w('N1','And')-.05,CT['a']-.05,110,Dm,g=1.25,L={'sn','bd','br','bas','str'}); card_('a',1.)
