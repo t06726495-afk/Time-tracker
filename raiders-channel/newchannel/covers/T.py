@@ -49,11 +49,11 @@ def save(F,n,q=93):
 os.makedirs(R+'thumb/out',exist_ok=True)
 import importlib.util
 def _load(p,n): s=importlib.util.spec_from_file_location(n,p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
-def raw(d,n,tw,mix=.25):   # the original photo enlarged the plain way, with only a little of the AI-sharpened copy mixed in, so faces stay natural
+def raw(d,n,tw,mix=.25,k=.7):   # the original photo enlarged the plain way, with only a little of the AI-sharpened copy mixed in, so faces stay natural
     if d=='lost': p,b=_load(R+'lost/ed/photos.py','ml').path(n)
     else:
         M=_load(R+'two/ed/photos.py','mt'); q,i,b=(M.PO if n in M.PO else M.PN)[n]; f=M.I[q]['f'] if isinstance(M.I[q],dict) and 'f' in M.I[q] else M.I[q]; p=M.B+f[i]
-    a=cv2.imread(p); k=a.shape[1]/1280; b=[int(v*k) for v in b]; a=a[b[1]:b[3],b[0]:b[2]]; th=round(tw*a.shape[0]/a.shape[1]); l=cv2.resize(a,(tw,th),interpolation=cv2.INTER_LANCZOS4).astype(np.float32); l=sharp(l,.7,2.6)
+    a=cv2.imread(p); k=a.shape[1]/1280; b=[int(v*k) for v in b]; a=a[b[1]:b[3],b[0]:b[2]]; th=round(tw*a.shape[0]/a.shape[1]); l=cv2.resize(a,(tw,th),interpolation=cv2.INTER_LANCZOS4).astype(np.float32); l=sharp(l,k,2.6) if k else l
     s,m=photo(d,n); s=cv2.resize(s,(tw,th),interpolation=cv2.INTER_AREA); m=cv2.resize(m,(tw,th),interpolation=cv2.INTER_LINEAR); return s*mix+l*(1-mix),m
 def cutimg(n): z=np.load(f'{R}thumb/cut_{n}.npz'); return z['arr_0'].astype(np.float32),z['arr_1'].astype(np.float32)/255
 def place(a,m,cx,top,s):   # scaled cutout; cx,top = where the source point (middle of the top edge) lands. returns full-canvas picture and mask
@@ -67,3 +67,22 @@ def rimedge(m,k=5): return np.clip(cv2.dilate(m,cv2.getStructuringElement(cv2.MO
 def solid(m,k=41,th=.5):   # fill gaps inside a person's outline (white stripes the cutout model dropped)
     b=(m>th).astype(np.uint8); c=cv2.morphologyEx(cv2.copyMakeBorder(b,k,k,k,k,cv2.BORDER_CONSTANT,value=0),cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(k,k)))[k:-k,k:-k]; n,lb,st,_=cv2.connectedComponentsWithStats(c); c=(lb==1+np.argmax(st[1:,4])).astype(np.uint8); iv=cv2.copyMakeBorder(1-c,1,0,1,1,cv2.BORDER_CONSTANT,value=1); iv=cv2.copyMakeBorder(iv,0,1,0,0,cv2.BORDER_CONSTANT,value=0); n,l2,s2,_=cv2.connectedComponentsWithStats(iv,connectivity=4); hole=np.isin(l2,[j for j in range(1,n) if j!=l2[0,0] and s2[j,4]<.05*c.size])[1:-1,1:-1]; c=np.maximum(c,hole.astype(np.uint8)).astype(np.float32); e=cv2.erode(c,np.ones((5,5),np.uint8)); return np.maximum(m*c,blur(e,1.2))
 def clahe(a,c=2.,g=6): x=a[...,0].clip(0,255).astype(np.uint8); return np.repeat(cv2.createCLAHE(c,(g,g)).apply(x).astype(np.float32)[...,None],3,2)
+# --- added after comparing 324 covers from 27 sports channels ---
+def soft(a,knee=188,top=250): return np.where(a>knee,knee+(top-knee)*(1-np.exp(-(a-knee)/(top-knee))),a)   # bright cloth keeps its folds instead of going flat white
+def behind(a,m,r): w=(1-np.clip(m*1.3,0,1))[...,None]+1e-3; return blur(a*w,r)/blur(np.repeat(w,3,2),r)   # blurred background without the person's colors bleeding into it
+def dehalo(a,k=6): b=cv2.medianBlur(a.clip(0,255).astype(np.uint8),21); return np.minimum(a,cv2.dilate(b,np.ones((9,9),np.uint8)).astype(np.float32)+k)   # takes the bright outline off old TV frames
+def strip(F,x0,y0,x1,y1,rgb=(196,20,30),seed=5,ang=0.,amp=9,white=15):   # a torn strip of colored paper: rough edges, a white torn core and a soft shadow. goes past the frame if x0<0 or x1>W
+    r=np.random.default_rng(seed); q=lambda n,k,a: np.interp(np.arange(n),np.arange(0,n+k,k),r.normal(0,a,n//k+2)[:len(np.arange(0,n+k,k))])
+    e=lambda n: q(n,130,amp)+q(n,34,amp*.55)+q(n,9,amp*.28)+q(n,3,1.); yy,xx=grid(); cx,cy=(x0+x1)/2,(y0+y1)/2; t=np.deg2rad(ang); X=(xx-cx)*np.cos(t)+(yy-cy)*np.sin(t)+cx; Y=-(xx-cx)*np.sin(t)+(yy-cy)*np.cos(t)+cy
+    ix=X.clip(0,W-1).astype(int); iy=Y.clip(0,H-1).astype(int); T_,B_,L_,R_=y0+e(W),y1+e(W),x0+e(H),x1+e(H); d=np.minimum(np.minimum(Y-T_[ix],B_[ix]-Y),np.minimum(X-L_[iy],R_[iy]-X)); a=np.clip(d+.5,0,1)
+    c=white*.45+q(W,60,white*.30)+q(W,14,white*.22); k=np.clip((d-c[ix].clip(2.5,None))/2.2+.5,0,1)[...,None]   # k: 1 = colored face of the paper, 0 = white torn core
+    n=sum(cv2.resize(r.normal(0,1,(H//s+2,W//s+2)).astype(np.float32),(W,H),interpolation=cv2.INTER_CUBIC)*v for s,v in((1,2.6),(3,2.4),(26,2.6),(190,5.))); col=np.array(rgb[::-1],np.float32)+n[...,None]; col=col*(1.05-.10*((Y-y0)/max(y1-y0,1)).clip(0,1))[...,None]; wh=np.array((236,242,245),np.float32)+n[...,None]*1.6
+    sh=blur(np.roll(a,(13,5),(0,1)),17)[...,None]; F=F*(1-.50*sh*(1-a[...,None])); return over(F,col*k+wh*(1-k),a)
+def ring(F,cx,cy,rx,ry,rgb=(232,24,32),w=17,seed=2,turn=1.10,rot=-.5):   # a circle drawn with a marker: a little uneven, and the ends overlap
+    r=np.random.default_rng(seed); n=900; t=np.linspace(0,2*np.pi*turn,n)+rot-np.pi/2; g=np.interp(np.linspace(0,1,n),np.linspace(0,1,9),r.normal(0,.018,9)); dr=1+g+np.linspace(-.035,.05,n); im=np.zeros((H*2,W*2),np.uint8)
+    P=np.stack([cx+rx*dr*np.cos(t),cy+ry*dr*np.sin(t)],1); th=w*(1+.13*np.sin(np.linspace(0,7,n)))*np.clip(np.minimum(np.linspace(.55,9,n),np.linspace(7,.45,n)),0,1)
+    for i in range(n-1): cv2.line(im,tuple((P[i]*2).round().astype(int).tolist()),tuple((P[i+1]*2).round().astype(int).tolist()),255,max(2,int(round(th[i]*2))),cv2.LINE_AA)
+    a=cv2.resize(im,(W,H),interpolation=cv2.INTER_AREA).astype(np.float32)/255; sh=blur(np.roll(a,(5,3),(0,1)),7)[...,None]; F=F*(1-.5*sh); return over(F,np.zeros_like(F)+np.array(rgb[::-1],np.float32),a)
+def ratio(F,a,rgb,name=''):   # how well the words stand out (web rule: 4.5 is good, 3 is the least for big letters). F = picture before the words go on, a = the words
+    lin=lambda v: np.where(v<=.04045,v/12.92,((v+.055)/1.055)**2.4); L=lambda c: (lin(np.asarray(c,np.float32)/255)*np.array((.2126,.7152,.0722))).sum(-1); ys,xs=np.where(cv2.dilate((a>.5).astype(np.uint8),np.ones((25,25),np.uint8))>0)
+    b=L(blur(F,2)[ys,xs][:,::-1].clip(0,255)); t=float(L(rgb)); q=(np.maximum(t,b)+.05)/(np.minimum(t,b)+.05); print(f'   words vs background {name}: usual {np.median(q):.1f}, weakest spots {np.percentile(q,5):.1f}')

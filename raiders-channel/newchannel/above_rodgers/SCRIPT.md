@@ -1,6 +1,6 @@
 # What Happened to the 24 QBs Graded ABOVE Aaron Rodgers?
 
-Cover: HE WAS LAST (Rodgers alone at the draft table in 2005, his name at the bottom of a long list)
+Cover: "He was last." (Rodgers waiting at the 2005 draft next to the list, line 25 circled in red)
 Backup cover: 24 VS 1
 Backup titles: 24 QBs Were Graded Higher Than Aaron Rodgers. I Kept Score. | Can 24 Quarterbacks Beat One Aaron Rodgers?
 

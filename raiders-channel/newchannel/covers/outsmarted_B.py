@@ -1,3 +1,4 @@
 from T import *
-a,_=raw('two','lanfinger',1920,.6); A=crop(a,0,24,1.045); A=con(sat(A,.90),1.08,128)*1.05; yy,xx=grid(); A=A*(1+.07*np.exp(-(((xx-1450)/520)**2+((yy-380)/380)**2)))[...,None]
-F=over(A,np.zeros_like(A)+np.array((28,22,18),np.float32),line('12 men.','B',fits('12 men.','B',800),286,986)); F=over(F,np.zeros_like(F)+np.array((34,26,206),np.float32),line('On purpose?','B',fits('On purpose?','B',880),480,986)); save(F,'O2')
+# Outsmarted, B: Dan Lanning with a finger up. Keep the question mark, he never said it was on purpose
+a,_=raw('two','lanfinger',1920,.6); A=crop(a,0,24,1.045); A=soft(con(sat(A,1.06),1.08,128)*1.05,214)
+F=strip(A,1010,92,2000,336,seed=23); t='12 men.'; z=fits(t,'B',770); q=line(t,'B',z,272,1076); ratio(F,q,(255,255,255),t); F=over(F,np.zeros_like(F)+255,q); t='On purpose?'; z=fits(t,'B',820); q=line(t,'B',z,506,1040); ratio(F,q,(18,20,24),t); F=over(F,np.zeros_like(F)+np.array((24,20,18),np.float32),q); save(grain(F,3),'O2')

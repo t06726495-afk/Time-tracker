@@ -115,3 +115,7 @@
 - 2027-01-01: Know what a gesture means before putting words on it. Football fans know the referee signals.
 - 2027-01-01: If sources disagree on a ranking, it can go in the script with a source, but not on a cover.
 - 2027-01-01: After changing paths in saved code, run the saved copy and compare. Ours had a broken line, and the first "same" result only meant that nothing had run.
+- 2027-01-01: To learn what works, compare hits and flops from the same channel. Looking at hits alone makes everything in them look like the reason.
+- 2027-01-01: Judge a cover on a page with the real videos it will sit next to. One of our new layouts looked better alone and worse on the page.
+- 2027-01-01: Open the original photo before changing its colors. Ours of Bryce Young was bright until we darkened it, and it got lost at phone size.
+- 2027-01-01: When the user pastes a list of tools, take the method if the tool needs an account, money or a connector. TubeLab's method took one short script.

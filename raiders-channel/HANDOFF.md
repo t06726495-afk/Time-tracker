@@ -583,13 +583,16 @@ Taken as examples to learn from. What they showed is in PLAYBOOK.md ("Eight vide
 - **Idea 4: NFL players with a perfect 10 athletic score.** Open, but there are at least 31 of them, so "the only N" isn't true unless it's narrowed (quarterbacks only, or first-rounders only).
 - **Blocked by the 10K rule:** Prairie View's 80 losses, worst head coach ever, highest-paid college players, the end of hard hits (204K), the death of the fullback (282K), how college football lost its soul (302K).
 
-### New covers for all three finished videos (2027-01-01, sent, waiting on the user's pick)
-The user asked "can you make better thumbnails" after sending the eight reference videos.
-- **Lost Everything:** A "Zero NFL games." (Prothro, Clarett, Lattimore), B the same words with Perrilloux's face.
+### Covers for all three finished videos, version 2 (2027-01-01, sent, waiting on the user's pick)
+The user asked "can you make better thumbnails", got six, then pasted a list of thumbnail skills and connectors. Version 2 came from using what was free on that list.
+- **Lost Everything:** A "Zero NFL games." (Lattimore's draft day frame in a 49ers hat), B the same words over three players.
 - **#1 Pick:** A "76 sacks later." (David Carr, then and later), B "He went first." (Bryce Young).
-- **Outsmarted:** A "Banned." (the fake slide itself), B "12 men. On purpose?" (Dan Lanning).
-- A is my pick for each. All real photos. Every older cover is retired.
-- Code and the style rules: `newchannel/covers/`. Pictures are only in the session's scratchpad, never in the repo.
+- **Outsmarted:** A "Banned." (the fake slide, knee circled), B "12 men. On purpose?" (Dan Lanning).
+- A is my pick for each. All real photos. The words sit on a torn red strip on five of the six. Every older cover is retired.
+- Code, steps and the study tool: `newchannel/covers/`. Pictures are only in the session's scratchpad, never in the repo.
+- **The pasted list:** read four of the five skills (claude-youtube, TubeLab thumbnail-concepts, claude-youtube-editor, Charlie Hills). Nothing installed. TubeLab needs an account, so its method (study 50 or more covers first) is now our own `study.py`. claude-youtube-editor draws the picture and the face with Gemini and needs Google billing. Charlie Hills writes prompts for Gemini. thumbnail-generator, not opened, puts faces on people with Gemini and costs money per picture. Our covers use real photos, so none of the drawing was needed. vidIQ, Kapwing and Higgsfield are connectors, and the rule is no connectors.
+- What the study found is in PLAYBOOK.md ("Our cover style").
+- **For the 24 QBs video:** two channels won with the star next to the draft list, his name circled (Lateral 345K, Fantasy Phenoms 629K). So plan Rodgers next to Hallam's list with line 25 circled, and "He was last."
+- Close to Lost Everything but a different list: Tapes & Numbers, "College Football Legends Who Never Stood A Chance In The NFL" (219K).
 - Left out: the referee (not sharp, and the signal means something else), and a then-and-now of Clarett (Clarett is doing well now, so a sad photo of today tells the wrong story).
-- The posting packages already sent as text files still name the old covers. Send fresh ones on posting day.
 - **Still open from before:** write the perfect game and 0.0 script next, or record the 24 QBs script (about 6,000 voice credits). Don't start either without a yes.

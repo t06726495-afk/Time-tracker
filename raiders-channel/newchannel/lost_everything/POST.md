@@ -3,7 +3,7 @@
 **Title:** 7 College Football Stars Who Lost Everything Before the NFL
 **Backups if clicks are low after 48 hours:** They Were Supposed to Be NFL Superstars. What Happened? | 7 College Legends, 15 NFL Games Combined
 
-**Cover (new, 2027-01-01):** A, "Zero NFL games." on torn paper over Prothro, Clarett and Lattimore in black and white. B, the same words next to Perrilloux's face, is the backup. None of the four ever played in an NFL regular season game. The older covers are retired. The user hasn't picked yet.
+**Cover (version 2, 2027-01-01):** A, "Zero NFL games." under the real draft day frame of Marcus Lattimore in a 49ers hat. He was drafted and [never played a snap](https://www.npr.org/sections/thetwo-way/2014/11/05/361851292/49ers-running-back-retires-from-nfl-without-playing-a-snap). B, the same words over Prothro, Clarett and Lattimore in black and white on red, is the backup. None of them ever played in an NFL regular season game. Older covers are retired. The user hasn't picked yet.
 
 **If a comment says Mark Sanchez was the top quarterback recruit in 2005:** Rivals had [Perrilloux at No. 1](https://n.rivals.com/content/athletes/ryan-perrilloux-14336/featured/news). Some other lists [have Sanchez first](https://cfbtrack.com/recruiting/rankings/2005/quarterbacks). Both are fair, and it's a good one to ask people about.
 

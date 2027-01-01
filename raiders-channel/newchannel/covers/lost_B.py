@@ -1,5 +1,9 @@
 from T import *
-a,m=cutimg('pe'); A,M=place(a,m,566,-70,1.0); yy,xx=grid(); r=np.random.default_rng(5); n=sum(cv2.resize(r.normal(0,1,(H//k+2,W//k+2)).astype(np.float32),(W,H),interpolation=cv2.INTER_CUBIC)*v for k,v in((2,2.2),(9,2.4),(60,3.),(220,4.)))
-B=np.zeros((H,W,3),np.float32)+np.array((44,36,22),np.float32)+n[...,None]; B=glow(B,(60,50,30),1380,420,760,620,.8); B=vig(B,.5)
-P=sharp(A,.35,1.8); P=con(sat(P,.74),1.12,88)*1.18; F=B*(1-.5*blur(np.roll(M,(14,16),(0,1)),40)[...,None]); F=over(F,P,M)
-x=1124; z=fits('Zero NFL','B',736); F=put(F,np.maximum(line('Zero NFL','B',z,476,x),line('games.','B',z,660,x)),(255,255,255),.4,16); save(grain(F,6),'L2')
+# Lost Everything, B: three players with zero NFL games. Black and white on bright red, the words on a torn strip of paper across the top (the time badge sits bottom right)
+yy,xx=grid(); r=np.random.default_rng(8); n=sum(cv2.resize(r.normal(0,1,(H//k+2,W//k+2)).astype(np.float32),(W,H),interpolation=cv2.INTER_CUBIC)*v for k,v in((2,3.),(7,3.),(50,4.),(200,5.)))
+F=np.zeros((H,W,3),np.float32)+np.array((30,22,192),np.float32)+n[...,None]; F=vig(F,.30,960,560)
+def add(F,n,cx,top,s,g,c=1.12,fill=0):
+    a,m=cutimg(n); m=solid(m,fill) if fill else m; lo,hi=levels(a,m); A,M=place(a,m,cx,top,s); G=sharp(bw(A,lo,hi,g,c),.45,2.); sh=blur(np.roll(M,(8,0),(0,1)),26)[...,None]; F=F*(1-.55*sh); return over(F,G.clip(4,250),M)
+F=add(F,'la',1590,262,.72,.92,fill=71); F=add(F,'cd',1020,226,.86,.80); F=add(F,'pr',300,232,.68,.74,fill=31)
+q=lambda k,a: np.interp(np.arange(W),np.arange(0,W+k,k),r.normal(0,a,W//k+2)[:len(np.arange(0,W+k,k))]); L=284+q(150,9)+q(40,6)+q(10,3)+q(3,1.2); D=L-17-q(60,6)-q(14,4); pm=np.clip(L[None]-yy,0,1); pap=paper(6,(238,234,226)); sh=blur(np.roll(pm,16,0),18)[...,None]; F=F*(1-.62*sh*(1-pm[...,None])); edge=np.clip(yy-D[None],0,1)[...,None]; pap=pap*(1-edge)+np.array((246,250,252),np.float32)*edge; F=over(F,pap,pm)
+z=fits('Zero NFL games.','B',1740); x=88; b=204; F=over(F,np.zeros_like(F)+np.array((30,20,200),np.float32),line('Zero','B',z,b,x)); F=over(F,np.zeros_like(F)+np.array((24,20,18),np.float32),line('NFL games.','B',z,b,x+wid('Zero ','B',z))); save(grain(F,5),'L2')

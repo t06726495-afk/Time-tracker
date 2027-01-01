@@ -1,34 +1,38 @@
-# Covers (new style, 2027-01-01)
-
-The user asked "can you make better thumbnails". The old ones had thick outlines, ray bursts and metal spikes. The ones the user sends as examples are one real photo and a few plain words.
+# Covers (version 2, 2027-01-01)
 
 Covers are pictures, so they never go in this repo. Only the code is here.
 
 ## The look
-- One real photo or a real frame from the video. Full screen, or people cut out on a plain textured background.
-- One to four words, in Source Serif 4 Black, ending in a period. White on dark photos, black and red on light ones.
-- No outline around the letters, just one soft shadow.
-- One color that pops. Torn paper edges when two pictures or a headline meet.
+- One real photo or a real frame from the video, bright enough to stand out on a dark page.
+- One to four words in Source Serif 4 Black, ending in a period.
+- The words sit on a torn strip of red paper. That strip is our signature, so people know it's us without a channel name.
+- On a play, one circle around the thing to look at.
 - The words react to the title and never repeat it.
 
-## Before sending a cover
-1. Run `phone.py`. It draws YouTube's time badge on and shows the covers 168 and 120 pixels wide, in dark mode, light mode and black and white.
-2. Keep words out of the bottom right: nothing past three quarters of the way across in the bottom quarter.
-3. Look at it full size for cutout mistakes and smeared faces. If a face looks AI-made, use another photo.
-4. Check every word like a fact in the script. If sources disagree, it stays off the cover.
+## Steps for every new cover
+1. **Study first.** `python study.py sheet.png "search" "search"` shows which covers beat their own channel on that topic. Takes about 20 seconds. No account, no key.
+2. Look through the video's own clips for one real moment. Open the original photo before changing its colors.
+3. Draw A and B. They should be different ideas, not the same one in two colors.
+4. Run `phone.py`: 168 and 120 pixels wide, time badge on, dark, light, and black and white. Nothing important in the bottom right corner.
+5. Run `study.py` again with `--ours cover.jpg` to see ours on the page with the real ones.
+6. Look at it full size for bad cutouts, halos and faces that look AI-made.
+7. Check every word like a fact in the script. If sources disagree, it stays off the cover.
+
+Naming: a new idea gets a new letter, a touch-up of the same idea gets a number (A, A2, B).
 
 ## Files
 | File | Makes |
 |---|---|
-| `T.py` | Shared tools: cutouts, black and white, torn paper, text, shadows |
+| `study.py` | The winning covers on any topic, with ours mixed in if you want |
+| `T.py` | Shared tools: torn strip, marker circle, cutouts, text, contrast check |
 | `cut.py` | Cuts people out of photos (IS-Net, Apache-2.0) |
 | `slide_frame.py`, `slide_enlarge.py` | Pulls the fake slide frame out of the replay and enlarges it (Real-ESRGAN, BSD-3) |
 | `lost_A.py`, `lost_B.py` | Lost Everything |
 | `pick_A.py`, `pick_B.py` | #1 Pick |
 | `outsmarted_A.py`, `outsmarted_B.py` | Outsmarted |
 | `phone.py` | Saves everything at 1280x720 and does the phone test |
-| `sheet.py` | Old covers next to the new ones |
+| `sheet.py` | Side-by-side pictures to show the user |
 
-Set `WORK` to the folder that holds `lost/`, `two/` and `thumb/`, go into `thumb/`, then run the scripts. Order: `cut.py pr cd la pe yg`, the two slide scripts, the covers, `phone.py`.
+Set `WORK` to the folder that holds `lost/`, `two/` and `thumb/`, go into `thumb/`, then run the scripts. Order: `cut.py pr cd la yg`, the two slide scripts, the covers, `phone.py`.
 
 Fonts are free to use (SIL Open Font License): `npm i @fontsource/source-serif-4`, turned into .ttf with fontTools and saved as `thumb/fonts/SrcB.ttf`. Inter was already installed.

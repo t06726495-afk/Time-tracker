@@ -1,4 +1,5 @@
 from T import *
-a,_=raw('two','youngwalk',1920,.45); A=crop(a,0,0,1.); c,m=cutimg('yg'); M=cv2.warpAffine(m,np.float32([[780/1300,0,570],[0,1080/1800,0]]),(W,H),flags=cv2.INTER_AREA)
-bg=blur(A,5); yy,xx=grid(); k=np.clip(np.exp(-(((xx-1660)/330)**2+((yy-250)/170)**2))*1.8,0,1)[...,None]; B=bg*(1-k)+A*k; B=con(sat(B,.95),1.05)*.66; B=B*(1-k)+np.clip(B*1.5,0,255)*k; P=con(sharp(A,.3),1.08)*1.04
-z=fits('He went','B',650); F=vig(B,.42); F=put(F,np.maximum(line('He went','B',z,470,56),line('first.','B',z,656,56)),(255,255,255),.6,20); F=over(F,P,M); save(grain(F,4),'P2')
+# #1 Pick, B: Bryce Young walks off under the real BEARS WIN board
+a,_=raw('two','youngwalk',2560,.45); c,m=cutimg('yg'); M=cv2.warpAffine(m,np.float32([[1040/1300,0,760],[0,1440/1800,0]]),(2560,1440),flags=cv2.INTER_AREA); s=1920/1900; x0,y0=660,24
+bgf=behind(a,M,5); A=crop(a,x0,y0,s); K=crop(M,x0,y0,s); bg=crop(bgf,x0,y0,s); yy,xx=grid(); k=np.clip(np.exp(-(((xx-1560)/420)**2+((yy-340)/200)**2))*2.0,0,1)[...,None]; B=bg*(1-k)+A*k; B=con(sat(B,1.14),1.04)*.98; P=soft(con(sat(sharp(A,.25),1.06),1.06)*1.07,196); F=over(B,P,K)
+F=strip(F,-80,812,1392,1030,seed=21); t='He went first.'; z=fits(t,'B',1240); q=line(t,'B',z,980,66); ratio(F,q,(255,255,255),t); F=over(F,np.zeros_like(F)+255,q); save(grain(F,4),'P2')

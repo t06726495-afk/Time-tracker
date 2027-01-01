@@ -1,7 +1,7 @@
 # phone.py: saves every cover at 1280x720, then shows them at phone size (168 and 120 px wide) with YouTube's time badge drawn on, in dark, black and white, and light
 import os
 from PIL import Image,ImageDraw,ImageFont
-R=os.environ.get('WORK','.').rstrip('/')+'/'; N={'L1':'Lost_Everything_cover_A_zero_NFL_games','L2':'Lost_Everything_cover_B_one_face','P1':'Number_1_Pick_cover_A_76_sacks','P2':'Number_1_Pick_cover_B_he_went_first','O3':'Outsmarted_cover_A_banned','O2':'Outsmarted_cover_B_12_men'}
+R=os.environ.get('WORK','.').rstrip('/')+'/'; N={'L1':'Lost_Everything_A_draft_hat','L2':'Lost_Everything_B_three_players','P1':'Number_1_Pick_A_76_sacks','P2':'Number_1_Pick_B_he_went_first','O1':'Outsmarted_A_banned','O2':'Outsmarted_B_12_men'}
 os.makedirs(R+'send/covers',exist_ok=True)
 for k,n in N.items(): Image.open(R+f'thumb/out/{k}.jpg').convert('RGB').resize((1280,720),Image.LANCZOS).save(R+f'send/covers/{n}.jpg',quality=93,subsampling=0,optimize=True)
 S=Image.new('RGB',(1180,500),(15,15,15)); d=ImageDraw.Draw(S); d.rectangle((0,310,1180,500),fill=(250,250,250)); ft=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Bold.otf',11)
