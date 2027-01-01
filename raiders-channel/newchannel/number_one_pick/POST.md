@@ -1,0 +1,38 @@
+# Posting package: The #1 Pick Is a Trap
+
+**Title:** Why Your Team Doesn't Want the #1 Pick
+**Backups if clicks are low after 48 hours:** The #1 Pick Is a Trap | 28 First Picks. Only One Won It All.
+
+**Cover:** A (IT'S A TRAP, Bryce Young on draft night) first. B (1 OF 28) is the backup.
+
+**Description:**
+Since 1999, twenty-eight players have gone first overall. Guess how many won a Super Bowl with the team that drafted them.
+
+There are five traps that come with the first pick, and one guy who got out. If your team had it tomorrow, would you keep it or trade it?
+
+0:00 One out of 28
+0:44 Why everybody wants it
+1:22 Trap 1: You're still the worst team
+2:24 Trap 2: Your coach is gone
+3:49 Trap 3: The money
+4:47 Trap 4: The price
+5:38 Trap 5: He can say no
+7:05 The one who got out
+8:03 So what do you do with it?
+9:39 Keep it or trade it?
+
+Announcer voice made with the VCTK Corpus (Veaux, Yamagishi, MacDonald), CC BY 4.0
+Game footage and photos belong to their owners (the NFL, its teams, ESPN, CBS, FOX and NBC) and are used here for commentary. Not affiliated with the NFL or any team.
+
+#NFL #NFLDraft #Football
+
+**Tags:** number 1 pick nfl draft, first overall pick curse, nfl draft 2027, nfl draft busts, why the number 1 pick is a trap, jamarcus russell, bryce young trade, caleb williams bears, fernando mendoza raiders, david carr sacked 76 times, cam ward titans, eli manning chargers, john elway colts, bo jackson buccaneers, eric fisher chiefs, losers curse nfl draft, nfl draft explained, nfl history, worst team in the nfl
+
+**Pinned comment:** Your team gets the first pick tomorrow. Keep it or trade it? Tell me your team too.
+
+**Ready replies for the likely comments**
+- "Eli and Stafford won Super Bowls." They did, but not for the team that drafted them. That's the whole point of the 28.
+- "The Colts won with Peyton Manning." They did, but he went first in 1998. The count starts in 1999.
+- "Teams with a first pick quarterback do get better." True. Better, yes. Champions, no.
+
+**Post it before the Super Bowl on February 14, 2027.** If a team wins with a player it took first overall, the 1 of 28 is wrong. Recheck that right before posting.
