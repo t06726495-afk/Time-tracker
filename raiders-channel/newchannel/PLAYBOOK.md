@@ -249,3 +249,21 @@ BobJuke's middle video has 349 views. One video (117K) is 38% of all the channel
 - Change the music when the story turns.
 - One joke or format break the viewer hasn't seen from us before (the hit used a game-style "achievement unlocked").
 - Never use: one look for every video, a caption under every line, specks, the same photo twice, a loop under everything.
+
+## Getting to monetized (2027-01-02, from a 30-day plan video the user sent, checked)
+**The video's numbers are going out of date.** For new channels, YouTube's ad tier goes from 4,000 to 8,000 qualified watch hours in 365 days (or 20M Shorts views in 90 days) on February 1, 2027. It still needs 1,000 subscribers. Source: YouTube Help and the YouTube blog, read through search excerpts because the pages are blocked here.
+- The 500-subscriber tier (3 uploads in 90 days, 3,000 hours) gives fan funding and shopping, not ad money.
+- Shorts feed watch time doesn't count toward the hours.
+- 8,000 hours is about 120,000 views at 4 minutes watched, or 96,000 at 5. Minutes watched matter as much as views.
+
+**Keep**
+- Every video points to the next one that fits it, by name, in the last line and the end screen. Go back and add end screens to old videos once a better match is up.
+- When one works, make the logical sequel, not a copy. Each video should be able to become a series.
+- Study outliers: small channels where one video beat their normal by a lot (`covers/study.py`).
+- Title and cover before the script. Editing last.
+- Read four numbers: impressions, click rate, average view duration, returning viewers. Change one thing at a time.
+
+**Skip or bend**
+- "Shorts don't matter" is only true for watch hours. Ours stay at one per long video, as a door to it.
+- Two or three long videos in week one: one good one a week beats that while the channel is new and the look is being fixed.
+- Thirty days to monetized isn't realistic for us.
