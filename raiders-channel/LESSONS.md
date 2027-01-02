@@ -119,3 +119,9 @@
 - 2027-01-01: Judge a cover on a page with the real videos it will sit next to. One of our new layouts looked better alone and worse on the page.
 - 2027-01-01: Open the original photo before changing its colors. Ours of Bryce Young was bright until we darkened it, and it got lost at phone size.
 - 2027-01-01: When the user pastes a list of tools, take the method if the tool needs an account, money or a connector. TubeLab's method took one short script.
+- 2027-01-02: When the user says a cover isn't at the level, compare the photos first. We changed words and stickers twice when the real gap was a blurry TV frame against a sharp press photo.
+- 2027-01-02: YouTube keeps four full-size stills per video. Many are press photos, free and with no login.
+- 2027-01-02: Read the lettering on helmets and jerseys before using a photo. Gibberish means AI made it.
+- 2027-01-02: Name people from the title, the caption or the jersey number, never from their looks. A team video without his name in it isn't proof.
+- 2027-01-02: Check the inside of a cutout too. One jersey was half see-through and looked like dirt.
+- 2027-01-02: If a check finds nothing, run it on something it must find. Ours missed a photo only because that video wasn't on the list.

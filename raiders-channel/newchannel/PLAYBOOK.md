@@ -198,7 +198,7 @@ How College Football's Losingest Team Won It All (g0at, 254K, almost two hours) 
 - **One big argument can carry a tiny channel.** The Rem Hive's other hit is also an argument (295K, 268x). Lists are safer, arguments go further.
 - **Covers:** one or two big people, zero to five words, plain background, one color that pops. The words react to the title instead of repeating it ("Alone." "No Longer Needed" "It's looking bad"). Our first Lost Everything cover repeated it.
 
-## Our cover style (version 2, 2027-01-01)
+## Our cover style (version 3, 2027-01-02)
 Steps and code: `covers/README.md`.
 
 **What 324 covers showed.** Six best and six worst long videos from each of 27 sports channels, so channel size can't explain the difference.
@@ -216,14 +216,17 @@ The top rows are 102 hits and 102 flops from 17 story channels, counted by eye.
 
 - **The topic decides most of it.** Hits and flops on the same channel look alike. A great cover won't save a weak idea, so the 10K check and the idea come first.
 - What leaned the right way: few words, more color (hits were more colorful on 18 of 25 channels), and a mark on the play.
-- White words on a red strip or box: six hits, two flops. Some thumbnail guides say to avoid red and white because YouTube uses those colors. Our count is small, but it points the other way, so the strip stays.
+- White words on a red strip or box: six hits, two flops. Some thumbnail guides say to avoid red and white because YouTube uses those colors. Our count is small. We tried the strip on version 2 and the user said it still wasn't at the level of the examples, so it's gone.
 - **On our topics:** rule and trick videos win with a bright game frame and an arrow or circle. Videos about busts win with faces, a then and now, or a number ("26 years, 26 busts", "Total plays in NFL: 4"). "Drafted before" videos win with the star next to the draft list, his own name circled.
 
 **Our style**
-- One real photo or frame, one to four words in a heavy serif on a torn red strip, a period at the end.
-- **Show the first thing people see in the video** when you can. The fake slide does that.
-- The best picture argues with the words: an NFL draft hat and "Zero NFL games."
-- A before and after works when the same person changed a lot (David Carr). Don't use a sad photo of today for someone who is doing well now (Maurice Clarett).
+- **Start from one sharp press photo.** That is the whole difference. A screenshot of TV footage can't match it, whatever goes on top.
+- Face or player fills about half the picture and looks toward the words.
+- Plain dark textured wall in one color, or the photo's own background, dark and blurred.
+- One to four big white serif words inside the picture. Small line, then one giant word. No strips, no stickers.
+- Show the first thing people see in the video when you can. The fake slide does that.
+- The best picture argues with the words: a 49ers cap and "Zero NFL games."
+- Don't use a sad photo of today for someone who is doing well now (Maurice Clarett).
 - Go easy on AI enlarging. Zoom in on the finished cover: smeared jersey numbers or painted skin mean turn it down and keep more of the real frame.
 - Words on a picture of a gesture must match the gesture. A referee with both hands on the head is calling too many men on the field, so "That's legal?" would have been wrong.
 - YouTube lets a channel test up to three covers on one video, once the channel has advanced features. Load A and B there when it does.

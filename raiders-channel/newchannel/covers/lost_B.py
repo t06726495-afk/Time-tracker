@@ -1,9 +1,10 @@
-from T import *
-# Lost Everything, B: three players with zero NFL games. Black and white on bright red, the words on a torn strip of paper across the top (the time badge sits bottom right)
-yy,xx=grid(); r=np.random.default_rng(8); n=sum(cv2.resize(r.normal(0,1,(H//k+2,W//k+2)).astype(np.float32),(W,H),interpolation=cv2.INTER_CUBIC)*v for k,v in((2,3.),(7,3.),(50,4.),(200,5.)))
-F=np.zeros((H,W,3),np.float32)+np.array((30,22,192),np.float32)+n[...,None]; F=vig(F,.30,960,560)
-def add(F,n,cx,top,s,g,c=1.12,fill=0):
-    a,m=cutimg(n); m=solid(m,fill) if fill else m; lo,hi=levels(a,m); A,M=place(a,m,cx,top,s); G=sharp(bw(A,lo,hi,g,c),.45,2.); sh=blur(np.roll(M,(8,0),(0,1)),26)[...,None]; F=F*(1-.55*sh); return over(F,G.clip(4,250),M)
-F=add(F,'la',1590,262,.72,.92,fill=71); F=add(F,'cd',1020,226,.86,.80); F=add(F,'pr',300,232,.68,.74,fill=31)
-q=lambda k,a: np.interp(np.arange(W),np.arange(0,W+k,k),r.normal(0,a,W//k+2)[:len(np.arange(0,W+k,k))]); L=284+q(150,9)+q(40,6)+q(10,3)+q(3,1.2); D=L-17-q(60,6)-q(14,4); pm=np.clip(L[None]-yy,0,1); pap=paper(6,(238,234,226)); sh=blur(np.roll(pm,16,0),18)[...,None]; F=F*(1-.62*sh*(1-pm[...,None])); edge=np.clip(yy-D[None],0,1)[...,None]; pap=pap*(1-edge)+np.array((246,250,252),np.float32)*edge; F=over(F,pap,pm)
-z=fits('Zero NFL games.','B',1740); x=88; b=204; F=over(F,np.zeros_like(F)+np.array((30,20,200),np.float32),line('Zero','B',z,b,x)); F=over(F,np.zeros_like(F)+np.array((24,20,18),np.float32),line('NFL games.','B',z,b,x+wid('Zero ','B',z))); save(grain(F,5),'L2')
+from K import *
+a,m=load('c_lat62.png','m_lat62.png'); m=solid(one(tight(m,.4,.92))); hh,ww=m.shape; a=decon(a,m,5)
+def draft(tag,c0,c1,L=('Done at','23.'),ox=-590,s=1.56):
+    oy=-12*s; F=wall(c0,c1,620,420,1050,760,k=.9); pl=put(sharp(a,.3,1.2),s,ox,oy,rep=cv2.BORDER_REPLICATE); pm=put(m,s,ox,oy,True).clip(0,1)
+    l=g(pl)/255; lift=1+.55*np.clip(1-l/.34,0,1)*glow(1280*s/2+ox+110*s,300*s,230*s,250*s); q=pl*lift   # a little light into the shadow side so his face reads on a phone
+    q=con(sat(q,.96),1.05,92); q=q*(1-.55*np.clip((yy-640)/520,0,1))[...,None]; F=F*(1-.4*blur(pm,50)[...,None]); F=over(F,q,pm)
+    z=fit(L[0],'ser',600); A=word(L[0],'ser',z,1196,404); y=fit(L[1],'ser',620); B=word(L[1],'ser',y,1184,404+y*.80)
+    for X in (A,B): r=np.where(X.max(1)>.5)[0]; F=ink(F,X,(255,255,255),(230,232,235),r[0],r[-1],.5,22,8)
+    save(grain(F,3.),tag)
+draft('lost_B',(7,7,10),(52,48,58)) 

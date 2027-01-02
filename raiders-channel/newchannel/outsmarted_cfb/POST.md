@@ -3,7 +3,7 @@
 **Title:** Every Time Someone Outsmarted College Football
 **Backups if clicks are low after 48 hours:** He Broke the Rules on Purpose... and It Worked | 9 Times Somebody Outsmarted College Football
 
-**Cover (version 2, 2027-01-01):** A, the real frame of Kenny Pickett's fake slide with a circle on the knee, "Banned." The video opens on that same play. B, Dan Lanning with a finger up, "12 men. On purpose?", is the backup. Keep that question mark: Lanning never said it was on purpose. Older covers are retired. The user hasn't picked yet.
+**Cover (version 3, 2027-01-02):** A, a sharp press photo of Kenny Pickett in the middle of the fake slide, "Banned" standing on the grass. The video opens on that same play. B, Dan Lanning looking sideways, "12 men. On purpose?", is the backup. Keep that question mark: outlets disagree on whether it was admitted. Older covers are retired. The user hasn't picked yet.
 - The game was Saturday, December 4, 2021, and [the ban went out Thursday, December 9](https://africa.espn.com/college-football/story/_/id/32835751/fake-slide-pitt-kenny-pickett-blown-dead-new-ncaa-rules-interpretation).
 
 **Description:**

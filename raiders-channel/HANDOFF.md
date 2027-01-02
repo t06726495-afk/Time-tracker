@@ -583,7 +583,17 @@ Taken as examples to learn from. What they showed is in PLAYBOOK.md ("Eight vide
 - **Idea 4: NFL players with a perfect 10 athletic score.** Open, but there are at least 31 of them, so "the only N" isn't true unless it's narrowed (quarterbacks only, or first-rounders only).
 - **Blocked by the 10K rule:** Prairie View's 80 losses, worst head coach ever, highest-paid college players, the end of hard hits (204K), the death of the fullback (282K), how college football lost its soul (302K).
 
-### Covers for all three finished videos, version 2 (2027-01-01, sent, waiting on the user's pick)
+### Covers, version 3 (2027-01-02, sent, waiting on the user's pick)
+The user said of version 2: "i still feel like its not at the same level". Ours were blurry TV frames with a red strip, and their examples are sharp press photos. So every cover was started over from a press photo.
+- **Lost Everything:** A "Zero NFL games." (Lattimore, 49ers cap), B "Done at 23." (Lattimore, head down).
+- **#1 Pick:** A "He went first." (David Carr), B "It's a trap." (Bryce Young).
+- **Outsmarted:** A "Banned" (the fake slide), B "12 men. On purpose?" (Dan Lanning).
+- A is my pick for each. Checked at phone size, for word contrast, and on a page with the user's eight examples.
+- The cap photo of Lattimore has one source (an interview with him, where the other photos show #38). No second source found.
+- Two strong-looking finds were AI-made (gibberish on the helmets) and were thrown out.
+- Code, photo sources and steps: `newchannel/covers/`. It rebuilds all six exactly.
+
+### Covers, version 2 (2027-01-01, replaced by version 3)
 The user asked "can you make better thumbnails", got six, then pasted a list of thumbnail skills and connectors. Version 2 came from using what was free on that list.
 - **Lost Everything:** A "Zero NFL games." (Lattimore's draft day frame in a 49ers hat), B the same words over three players.
 - **#1 Pick:** A "76 sacks later." (David Carr, then and later), B "He went first." (Bryce Young).
