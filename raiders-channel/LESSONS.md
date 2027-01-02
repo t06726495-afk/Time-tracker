@@ -132,3 +132,8 @@
 - 2027-01-02: The biggest jump in any channel we studied came from doing original work, not from better effects (BlitzTalk, 2,200 to 425K).
 - 2027-01-02: "No captions" was wrong as a rule. Several big channels use them. Check a rule against videos that break it.
 - 2027-01-02: Small Gemini models get lengths, captions and voices wrong. Ask one narrow question about a short clip to check.
+- 2027-01-02: Check every "mistake" Gemini reports on a full-size frame before fixing it. In one review it listed 13 titles as cut off at the top and a clock in the corner. None of them were there. Its complaints about sameness (music, one card used too often) were right.
+- 2027-01-02: Give each chapter its own music, quiet parts included. One tense bed between every section made 11 minutes sound like one song, even with the loud parts changing.
+- 2027-01-02: Big numbers go beside a face, never on it. Shift the photo so the person stands on one side.
+- 2027-01-02: If a shot is one small card on a bare background, ask whether a real clip could sit behind it.
+- 2027-01-02: A look is more than colors. Change the lettering, the cards, the way titles arrive and the sounds together, or it still feels like the same video.

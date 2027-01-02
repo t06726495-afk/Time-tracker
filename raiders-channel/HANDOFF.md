@@ -618,3 +618,12 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - Idea that fits the main finding: rank the unluckiest college football teams with our own count. Ten YouTube searches found nothing over 10K on that exact topic (one video on 2021 Nebraska alone has 39K). NFL draft data is free and reachable here. The college game data we tried was blocked (403), so find a source before promising it.
 - Waiting on a yes: re-edit the first minute of Outsmarted with this system (chalkboard and rulebook look, existing voice).
 - YouTube transcripts worked for eight videos, then asked for a sign-in. We stopped there.
+
+### BOTH VIDEOS RE-EDITED (2027-01-02, version 2)
+- The user asked for a Gemini rewatch and a better edit of both. Liam's recordings are the same and no voice credits were used. Version 1 of each is kept in the scratchpad.
+- **Outsmarted:** `outsmarted_v2.mp4`, 12:49. Coach's chalkboard look: rules written on the board in plain English, chalk fields and clocks, a hand-drawn map, longer real clips (the TV calls, the coaches talking). Chalk and film projector sounds.
+- **#1 Pick:** `onepick_v2.mp4`, 11:27. Bright draft room look: index cards, marker, photo prints. No metal teeth, no calendars. Each chapter has its own music.
+- Gemini watched both versions of both videos. Its second scores for Outsmarted: hook 9, sound 8, editing 6, graphics 5. For #1 Pick: hook 9, editing 7, graphics 6, sound 5. Part of those lower scores came from "mistakes" that are not in the video. The real ones were fixed afterwards, so the finished files have not been scored again.
+- Chapter times and end screen times changed. Both `POST.md` files are up to date.
+- Code: `newchannel/engine_v3/`. Use a new look for the next video, not one of these two.
+- Still waiting on the user: an A or B cover for each, the channel name, an OK to post each video, and the next job (perfect game and 0.0 script, or recording the 24 QBs).
