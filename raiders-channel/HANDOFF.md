@@ -606,3 +606,8 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - Close to Lost Everything but a different list: Tapes & Numbers, "College Football Legends Who Never Stood A Chance In The NFL" (219K).
 - Left out: the referee (not sharp, and the signal means something else), and a then-and-now of Clarett (Clarett is doing well now, so a sad photo of today tells the wrong story).
 - **Still open from before:** write the perfect game and 0.0 script next, or record the 24 QBs script (about 6,000 voice credits). Don't start either without a yes.
+
+### Getting away from the AI look (2027-01-02, open)
+- The user says the videos look AI and bland, like early AI websites, and sent BobJuke as an example of it.
+- The user approved Gemini for watching public YouTube videos. It works. Code and prompts: `newchannel/watch/`. Findings are at the end of PLAYBOOK.md.
+- Proposed, waiting on a yes: re-edit the first minute of Outsmarted with the new rules, no new voice credits. Also asked for 2 or 3 videos whose editing the user loves, and for the user's own takes or hands on camera.

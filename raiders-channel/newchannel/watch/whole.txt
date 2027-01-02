@@ -1,0 +1,8 @@
+You are a video editor studying this video to learn how it is edited. Only report what you can really see or hear. If you are not sure, say so. Use MM:SS times.
+1. Title topic and total length you were given.
+2. Structure: each section with start time and what it does.
+3. Visuals: what share is real footage, still photos, graphics, or a person on camera. Describe the recurring look (fonts, colors, captions, backgrounds).
+4. Pacing: typical shot length, the three longest unbroken clips with times, the busiest part with times.
+5. Sound: narrator (human or AI sounding, and why), music changes with times, sound effects with times, every spot where the narrator stops and original audio plays.
+6. Five choices that make it feel made by a person, with times.
+7. Anything that feels like a template or lazy, with times.

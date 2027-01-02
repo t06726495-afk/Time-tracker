@@ -230,3 +230,22 @@ The top rows are 102 hits and 102 flops from 17 story channels, counted by eye.
 - Go easy on AI enlarging. Zoom in on the finished cover: smeared jersey numbers or painted skin mean turn it down and keep more of the real frame.
 - Words on a picture of a gesture must match the gesture. A referee with both hands on the head is calling too many men on the field, so "That's legal?" would have been wrong.
 - YouTube lets a channel test up to three covers on one video, once the channel has advanced features. Load A and B there when it does.
+
+## What makes a video look AI (2027-01-02)
+Gemini watched these through `watch/watch.py`. Times and counts are its own, only partly checked by us.
+
+| | BobJuke (two videos) | The 1.5M cartel video |
+|---|---|---|
+| Uploads | 115 in two weeks, nearly all 7 to 8.5 minutes | small channel |
+| Real person talking | never | about 34 times |
+| Music | one loop the whole way | changes with the story, about 9 times |
+| Pictures | stills with zooms and floating specks, same cards every time | old footage, interviews, documents, phone video |
+| Opening | 2 to 5 seconds a shot | about 1.7 seconds a shot |
+
+BobJuke's middle video has 349 views. One video (117K) is 38% of all the channel's views.
+
+- **Fast cuts are not the problem.** The hit cuts faster than we do. Every shot is a new piece of proof, not an effect on an old one.
+- Let the real person say it: interviews, press conferences, TV calls. Stop the narrator for it.
+- Change the music when the story turns.
+- One joke or format break the viewer hasn't seen from us before (the hit used a game-style "achievement unlocked").
+- Never use: one look for every video, a caption under every line, specks, the same photo twice, a loop under everything.

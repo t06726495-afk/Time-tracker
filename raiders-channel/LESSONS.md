@@ -125,3 +125,5 @@
 - 2027-01-02: Name people from the title, the caption or the jersey number, never from their looks. A team video without his name in it isn't proof.
 - 2027-01-02: Check the inside of a cutout too. One jersey was half see-through and looked like dirt.
 - 2027-01-02: If a check finds nothing, run it on something it must find. Ours missed a photo only because that video wasn't on the list.
+- 2027-01-02: Measure a hit before naming the problem. I blamed fast cuts, and the 1.5M view video cuts faster than ours.
+- 2027-01-02: Gemini can watch public YouTube videos, but it is behind on news. It called the real Myles Garrett trade fiction. Use it for editing, never for facts. Ask the user before sending it an unposted video.
