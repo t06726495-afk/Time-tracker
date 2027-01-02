@@ -127,3 +127,5 @@
 - 2027-01-02: If a check finds nothing, run it on something it must find. Ours missed a photo only because that video wasn't on the list.
 - 2027-01-02: Measure a hit before naming the problem. I blamed fast cuts, and the 1.5M view video cuts faster than ours.
 - 2027-01-02: Gemini can watch public YouTube videos, but it is behind on news. It called the real Myles Garrett trade fiction. Use it for editing, never for facts. Ask the user before sending it an unposted video.
+- 2027-01-02: One hit is not a rule. I wanted 20+ real audio clips from one 1.5M video, then three 700K videos had 9, 2 and 7. Study several before setting a rule.
+- 2027-01-02: Ask Gemini the same thing twice before repeating a claim. It can't reliably tell an AI voice from a human one. Free limits: about 5 requests a minute and 20 a day per model, so send one at a time.

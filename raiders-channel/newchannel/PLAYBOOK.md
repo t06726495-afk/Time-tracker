@@ -267,3 +267,32 @@ BobJuke's middle video has 349 views. One video (117K) is 38% of all the channel
 - "Shorts don't matter" is only true for watch hours. Ours stay at one per long video, as a door to it.
 - Two or three long videos in week one: one good one a week beats that while the channel is new and the look is being fixed.
 - Thirty days to monetized isn't realistic for us.
+
+## First Team Football, studied (2027-01-02)
+40 long videos, 7.3M views, middle video 109K. Gemini watched the top three, the last three and the one the user liked (college money, 235K). Counts are Gemini's.
+
+| Video | Views | Shot length | Real audio | Host on camera |
+|---|---|---|---|---|
+| Joe Burrow | 793K | 1.5 to 2.5 s, 0.7 s in the opening | 9 | no |
+| NFL technology | 765K | 1.5 to 3 s | 2 | no |
+| Manning family | 687K | 2 to 3 s | 7 | no |
+| College money (user's pick) | 235K | 2 to 4 s | 1 | no |
+| Stadiums | 22K, one day old | 3 to 6 s | 3 | about 35% |
+| Cold weather | 85K | 2 to 4 s | 10 in the first 6 minutes | about 15% |
+| TV deals | 3.3K | 2 to 4 s | about 30, not checked | about 10% |
+
+**Same in all seven**
+- No word-by-word captions. Words on screen are only numbers, names, dates and highlighted article lines.
+- The music changes with the story.
+- Graphics explain something: family tree, map, trade diagram, how the SkyCam cables work, salary chart. None are decoration.
+
+**Best ideas to borrow**
+- One big question in the first 20 seconds, answered near the end. Burrow promises a "scary situation" at 0:05 and pays it off at 18:54.
+- A strange true detail nobody knows (his dad's 200-to-1 Heisman bet).
+- The line that closes one part opens the next ("And at LSU, he got his shot").
+- Each video has its own paper, color and graphic style.
+
+**Corrections to our own notes**
+- Lots of real audio is good but not required: the top three have 9, 2 and 7. Ours have 8 and 9. Use it where it is the best moment, no quota.
+- A face on camera is not required either.
+- Voice: Gemini called the top three AI, then human, then AI again. Unknown.

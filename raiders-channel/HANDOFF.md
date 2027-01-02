@@ -611,3 +611,4 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - The user says the videos look AI and bland, like early AI websites, and sent BobJuke as an example of it.
 - The user approved Gemini for watching public YouTube videos. It works. Code and prompts: `newchannel/watch/`. Findings are at the end of PLAYBOOK.md.
 - Proposed, waiting on a yes: re-edit the first minute of Outsmarted with the new rules, no new voice credits. Also asked for 2 or 3 videos whose editing the user loves, and for the user's own takes or hands on camera.
+- The user likes First Team Football (youtube.com/@firstteamfootball). Studied, see the end of PLAYBOOK.md. The Outsmarted first minute test is still waiting on a yes.
