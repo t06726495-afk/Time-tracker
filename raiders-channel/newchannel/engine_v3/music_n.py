@@ -61,4 +61,5 @@ def _re(x):
     if st!='low' or b_-a_<3.6 or not k: return x
     st2,bp,c2,L2=BED[k[-1]]; return (st2,a_,b_,bp,c2,g*.95,dict(p,L=L2))
 S=[_re(x) for x in S]
+S=[('synth',x[1],x[2],104,Mj,x[5],dict(x[6],L={'bs','arp','pad','dr'} if x[2]-x[1]>3 else {'arp','pad'})) if x[0]=='trap' and CT['g']-.5<=x[1]<CT['h']-.3 else x for x in S]   # the one good story gets the only bright music in the video
 if __name__=='__main__': build(S,TOT,'mu/music_n.npy',H,U,K)

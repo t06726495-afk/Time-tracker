@@ -129,7 +129,7 @@ def clockticks(t0,t1,db=-29,bpm=60.,k='click-toggle-soft'): [fx(k,t,db+(1.5 if i
 def titles(AN,offs,riser=True,quietk=(),page=True):   # a title is written, not slammed: a soft low note under it, then the hand
     FREE[0]=True
     for k,t in CT.items():
-        d=Q.w if 0 else None; fx('whoosh-medium-soft',t+.08,-26); HARD.append(t)
+        d=Q.w if 0 else None; VID=='o' and fx('whoosh-medium-soft',t+.08,-28); HARD.append(t)
         if k not in quietk: fx('boom-drop-medium',t+.05,-20,cutoff=1.1)
         if VID=='o': chalk(t+.02,.34,-22); chalk(t+.40,.85,-21); chalk(t+1.3,.7,-25,.25)
         else: fx('click-latch-firm',t+.05,-20); fx('foley-card-touch',t+.05,-18); pen(t+.28,.45,-20); pen(t+.64,.5,-20)
@@ -149,7 +149,7 @@ def finish(AN,offs,music,out,mg=.30,quietk=(),sub_f=.90,sub_open=.55,base='../an
     gm=np.ones(N,np.float32); gf=np.ones(N,np.float32)   # the real quotes: same loudness as the narration, music and effects step back while they play
     for b in (json.load(open(f'bites_{VID}.json')) if os.path.exists(f'bites_{VID}.json') else []):
         z=rd(f"bt/{b['k']}.wav"); i0=int((b['t']-b['lead'])*SR); m=min(len(z),N-i0); A[i0:i0+m]+=z[:m,None]; a_,c_=int((b['t']-.05)*SR),int((b['t']+b['d']+.03)*SR)
-        for g_,lo_,up in ((gm,0. if b['k'] in ZERO else .34,.9 if b['k'] in ZERO else .30),(gf,.30,.08)): f1,f2=min(int(.07*SR),max(0,a_)),int(up*SR); g_[max(0,a_)-f1:max(0,a_)]=np.minimum(g_[max(0,a_)-f1:max(0,a_)],np.linspace(1,lo_,f1)); g_[max(0,a_):c_]=lo_; g_[c_:c_+f2]=np.minimum(g_[c_:c_+f2],np.linspace(lo_,1,f2))
+        for g_,lo_,up in ((gm,0. if b['k'] in ZERO else .34,2.2 if b['k'] in ZERO else .30),(gf,.30,.08)): f1,f2=min(int(.07*SR),max(0,a_)),int(up*SR); g_[max(0,a_)-f1:max(0,a_)]=np.minimum(g_[max(0,a_)-f1:max(0,a_)],np.linspace(1,lo_,f1)); g_[max(0,a_):c_]=lo_; g_[c_:c_+f2]=np.minimum(g_[c_:c_+f2],np.linspace(lo_,1,f2))
         nx=min(q[1] for q in Q.WD if q[1]>b['t']); pv=max([0.]+[q[2] for q in Q.WD if q[2]<=b['t']+.02]); rep.append(('quote',b['k'],b['t'],'after the voice by',round(b['t']-pv,2),'next word in',round(nx-b['t']-b['d'],2)))
     mm=mm*(ga*gm)[:,None]; FF=FF*(ga*gf)[:,None]; o=np.stack([v,v],1)+mm+FF+A; o=np.tanh(o*.95); wf.write(out,SR,o.astype(np.float32)); json.dump(sorted(LOG),open(out.replace('.wav','_log.json'),'w'))
     r_=lambda x:round(float(10*np.log10((x**2).mean()+1e-12)),1); B=lambda x:r_(sosfiltfilt(butter(4,[25,75],'band',fs=SR,output='sos'),x)); [print('announcer',*r) for r in rep]

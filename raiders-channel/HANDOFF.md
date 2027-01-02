@@ -623,7 +623,7 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - The user asked for a Gemini rewatch and a better edit of both. Liam's recordings are the same and no voice credits were used. Version 1 of each is kept in the scratchpad.
 - **Outsmarted:** `outsmarted_v2.mp4`, 12:49. Coach's chalkboard look: rules written on the board in plain English, chalk fields and clocks, a hand-drawn map, longer real clips (the TV calls, the coaches talking). Chalk and film projector sounds.
 - **#1 Pick:** `onepick_v2.mp4`, 11:27. Bright draft room look: index cards, marker, photo prints. No metal teeth, no calendars. Each chapter has its own music.
-- Gemini watched both versions of both videos. Its second scores for Outsmarted: hook 9, sound 8, editing 6, graphics 5. For #1 Pick: hook 9, editing 7, graphics 6, sound 5. Part of those lower scores came from "mistakes" that are not in the video. The real ones were fixed afterwards, so the finished files have not been scored again.
+- Gemini scores after the edit. Outsmarted: hook 9, sound 8, editing 6, graphics 5. Its picture "mistakes" were mostly not in the video, the real ones were fixed after, and it was not scored again. #1 Pick, scored again after its fixes: hook 9, graphics 8, editing 7, sound 5. After that the music in "The one who got out" was changed to a brighter sound, and that has not been scored.
 - Chapter times and end screen times changed. Both `POST.md` files are up to date.
 - Code: `newchannel/engine_v3/`. Use a new look for the next video, not one of these two.
 - Still waiting on the user: an A or B cover for each, the channel name, an OK to post each video, and the next job (perfect game and 0.0 script, or recording the 24 QBs).
