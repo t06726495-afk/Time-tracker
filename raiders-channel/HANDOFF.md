@@ -651,3 +651,13 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - Research: "What is working right now" in `newchannel/SYSTEM.md`.
 - Chapter times did not move, so the posting packages are still right.
 - Waiting on the user: the channel name, and an OK before each video is posted. Nothing new gets recorded until they say so.
+
+### SIX SHORTS, TWO PER LONG VIDEO (2027-01-02)
+- The user asked for "2 extremley engaging shorts for each video" with "crazy good hooks". All six are cut from Liam's existing lines, so no voice credits were used. Voice B says the closing line.
+- **Lost Everything:** Prothro ("31 to 3. 4th quarter." / "Why?") and Clarett ("Guess who was driving."). These replace the older Prothro and Clarett Shorts.
+- **#1 Pick:** 28 First Picks (28 faces in about 4 seconds, "How many won it all?") and The Trade ("They finished last. No #1 pick.").
+- **Outsmarted:** Fake Slide ("This is now illegal.") and Fake Team ("Undefeated." then "It didn't exist.").
+- Nothing big is given away: Eric Fisher, Dupree, Davis and who played the 15 games are never named as the answer.
+- 1080x1920, 60fps, 41 to 58 seconds. Titles, descriptions, tags and pinned comments: `newchannel/shorts6/POST_SIX_SHORTS.md`. Code: `newchannel/shorts6/`.
+- Post each pair on the two days after its long video, and set Related video to that long video.
+- These have not been sent to Gemini. Ask the user first.

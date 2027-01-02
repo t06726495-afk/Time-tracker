@@ -1,0 +1,24 @@
+# score.py (SHORT=name): the music for one Short, made from scratch with mus.py. Each story keeps the sound of its long video
+import short as Q; from mus import *
+NM,TOT,TC,s0,w=Q.NM,Q.TOT,Q.TC,Q.s0,Q.w; S=[]; H=[(.02,.8),(TC,.8)]; U=[(TC,1.2,.09)]; K=[]; add=lambda *a,**k:S.append(sec(*a,**k)); e=.05
+def go():
+    if NM=='slide':
+        a,l,f,r,p,n=s0('a0.1'),s0('a1.0'),s0('a2.0'),w('a2.1','runs'),s0('a3.0'),s0('a4.0'); tb=w('N0.1','banned')
+        add('march',0,a-e,110,Dm,g=1.2,L={'sn','bd','br','bas','str'}); H.append((tb,.7)); add('trap',a-e,l-e,96,E5,g=1.05,L={'808','clap','hat','str','spc'}); add('low',l-e,f-e,96,Dk,g=.95,L={'low','tik','hrt'}); H.append((f,.7)); add('low',f-e,r-e,96,Dk,g=1.,L={'low','tik','spc'}); U.append((r,1.2,.09)); H.append((r,.8))
+        add('trap',r-e,p-e,96,E5,g=1.15,L={'808','clap','hat','br','str','arp'}); add('trap',p-e,n-e,96,Dm,g=.95,L={'808','hat','pno','clap'}); add('low',n-e,TC,100,Dk,g=1.,L={'low','tik','spc','pul'}); add('trap',TC,TOT,96,E5,g=1.15,L={'808','clap','hat','br','str'})
+    if NM=='fake':
+        x,a,c,d,n,u,l=[s0(k) for k in ('N0.7','d0.0','d0.1','d1.1','d2.0','d3.0','d4.1')]; add('march',0,x-e,112,Hp,g=1.1,L={'sn','bd','br','cr','bas'}); add('drone',x,a-e,60,None,g=.5); H.append((w('N0.7','exist'),.8))
+        add('swing',a-e,d-e,140,g=1.,L={'bs','rd','pn'}); add('low',d-e,s0('d2.0')-e,100,Dk,g=.8,L={'tik','low'}); add('swing',n-e,u-e,142,g=1.1,L={'bs','rd','pn','hn','kk'}); add('low',u-e,l-e,96,Dk,g=.95,L={'low','tik','spc'}); add('swing',l-e,TC,140,g=1.,L={'bs','rd','pn','kk'}); add('swing',TC,TOT,142,g=1.2,L={'bs','rd','pn','hn','kk'})
+    if NM=='picks':
+        o,q,t,c,b,f,l=[s0(k) for k in ('N0.5','N0.6','N0.7','N0.9','N1.0','f4.0','L0.0')]; g=s0('N0.4'); add('trap',0,g-e,104,Am,g=1.2,L={'808','clap','hat','spc','str'}); add('low',g-e,o-.25,104,Dk,g=.95,L={'low','tik','spc'}); U.append((o,1.6,.11)); H.append((o,1.)); add('drone',o+.1,q-e,60,None,g=.5); add('low',q-e,t-e,92,Dk,g=.8,L={'low','hrt'})
+        add('trap',t-e,c-e,96,Hp,g=1.05,L={'808','clap','hat','pno','str'}); add('low',c-e,b-e,104,Dk,g=.95,L={'low','tik','spc','pul'}); add('trap',b-e,f-e,96,Dm,g=.95,L={'808','hat','pno'}); add('trap',f-e,l-e,96,Am,g=1.05,L={'808','clap','hat','pno','str'}); H.append((l,.8)); add('low',l-e,TC,92,Dk,g=.9,L={'low','hrt','tik'}); add('trap',TC,TOT,96,Am,g=1.15,L={'808','clap','hat','br','str'})
+    if NM=='trade':
+        p,a,m,y,x,c,f,z=w('e5.0','and'),s0('e0.0'),s0('e1.0'),s0('e2.0'),s0('e3.0'),s0('e3.2'),s0('e4.0'),s0('e4.1'); add('low',0,p-e,92,Dk,g=1.1,L={'low','tik','hrt','spc'}); H.append((p,.8)); add('trap',p-e,a-e,92,Am,g=1.1,L={'808','clap','hat','str'}); add('funk',a-e,m-e,98,g=1.,L={'cl','bs','dr'}); add('funk',m-e,y-e,98,g=1.08,L={'cl','bs','dr','ep','br'})
+        add('trap',y-e,s0('e2.1')-e,92,Hp,g=1.,L={'808','hat','pno','str'}); add('low',s0('e2.1')-e,x-e,92,Dk,g=.9,L={'low','pul','tik'}); H.append((w('e3.0','already'),.9)); U.append((w('e3.0','already'),1.,.09)); add('low',x-e,c-e,92,Dk,g=.95,L={'low','spc','tik'}); add('trap',c-e,z-e,92,Am,g=1.1,L={'808','clap','hat','br','str','pno'}); add('trap',z-e,TC,92,Am,g=.95,L={'808','hat','pno'}); add('trap',TC,TOT,92,Am,g=1.15,L={'808','clap','hat','br','str'})
+    if NM=='prothro':
+        c,b,f,o,d,h,n=[s0(k) for k in ('60.1','60.5','61.0','62.0','62.1','62.2','63.3')]; add('low',0,c-e,92,Dk,g=1.1,L={'low','hrt','tik','spc'}); U.append((c,1.,.08)); H.append((c,.6)); add('march',c-e,b-e,108,Dm,g=1.,L={'sn','bd','bas','str'}); H.append((w('60.5','catch'),.8)); add('march',b-e,f-e,108,Hp,g=1.12,L={'sn','bd','br','cr','bas'}); add('march',f-e,o-e,108,Hp,g=1.,L={'sn','bd','qd','br','bas'})
+        add('low',o-e,d-e,84,Dk,g=.9,L={'low','tik'}); add('low',d-e,h-e,84,Dk,g=.95,L={'low','tik','hrt'}); add('low',h-e,n-e,60,Am,g=.45,L={'slow'},room=.9); add('low',n-e,TC,62,Am,g=.85,L={'slow','low'}); add('soul',TC,TOT,80,SW,g=1.1,L={'ep','ub','dr','str'}); H.remove((TC,.8)); H.append((TC,.5)); U.clear(); U.append((c,1.,.08))
+    if NM=='clarett':
+        g,t,l,v,j,b=[s0(k) for k in ('31.0','31.3','32.1','35.0','35.1','36.2')]; add('low',0,g-e,100,Dk,g=1.12,L={'low','tik','spc','hrt'}); H.append((w('30.2','four'),.7)); U.append((g,1.,.08)); H.append((g,.6)); add('trap',g-e,t-e,100,E5,g=1.05,L={'808','clap','hat','str','spc'}); add('march',t-e,l-e,108,Hp,g=1.15,L={'sn','bd','br','cr','bas','str'}); H.append((w('31.3','touchdown'),.7))
+        add('soul',l-e,s0('34.3')-e,74,SL,g=.95,L={'pd','ub'}); add('low',s0('34.3')-e,v-e,84,Dk,g=.9,L={'low','pul','tik'}); add('low',v-e,j-e,100,Dk,g=1.,L={'low','tik','hrt','spc'}); add('low',j-e,b-e,84,Dk,g=.9,L={'low','pul','tik'}); add('soul',b-e,TC,80,SW,g=1.1,L={'ep','ub','dr','pn','str'}); add('soul',TC,TOT,84,SW,g=1.25,L={'ep','ub','dr','hn','str','pn'})
+if __name__=='__main__': go(); build(S,TOT,f'mus_{NM}.npy',H,U,K)

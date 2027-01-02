@@ -150,3 +150,8 @@
 - 2027-01-02: No typing cursor after a number. "3" plus the cursor reads as "31".
 - 2027-01-02: Read every on-screen quote against its full text, from the first word. A caption bug dropped the first line of one quote in each video, and it passed several looks because the rest of the words were right.
 - 2027-01-02: Look at fans' jerseys before putting a year on a stadium photo.
+- 2027-01-02: Shorts hook = two or three huge words that raise a question, on screen from frame one, while the voice tells the story under it. The words should not repeat the voice.
+- 2027-01-02: On a Short, keep headlines off the face. Put them low (around 1050 to 1200) when the head is at the top, and high (around 230) when the player is small in the middle.
+- 2027-01-02: A photo that doesn't fill a tall screen gets smeared edges. Crop in until it fills, even if the face gets big.
+- 2027-01-02: If an end card asks "who is it?" over a cover with a face on it, viewers will think the face is the answer. Say "not this guy".
+- 2027-01-02: One photo under a 5 second line about 19 people is dead air. Flash all 19 with a counter.
