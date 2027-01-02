@@ -612,3 +612,9 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - The user approved Gemini for watching public YouTube videos. It works. Code and prompts: `newchannel/watch/`. Findings are at the end of PLAYBOOK.md.
 - Proposed, waiting on a yes: re-edit the first minute of Outsmarted with the new rules, no new voice credits. Also asked for 2 or 3 videos whose editing the user loves, and for the user's own takes or hands on camera.
 - The user likes First Team Football (youtube.com/@firstteamfootball). Studied, see the end of PLAYBOOK.md. The Outsmarted first minute test is still waiting on a yes.
+
+### THE VIDEO SYSTEM (2027-01-02, read this first)
+- The user wants a content machine that makes videos as close to organic as possible. It is in `newchannel/SYSTEM.md`. Check scripts with `newchannel/script_check.py`. Study new videos with `newchannel/watch/`.
+- Idea that fits the main finding: rank the unluckiest college football teams with our own count. Ten YouTube searches found nothing over 10K on that exact topic (one video on 2021 Nebraska alone has 39K). NFL draft data is free and reachable here. The college game data we tried was blocked (403), so find a source before promising it.
+- Waiting on a yes: re-edit the first minute of Outsmarted with this system (chalkboard and rulebook look, existing voice).
+- YouTube transcripts worked for eight videos, then asked for a sign-in. We stopped there.
