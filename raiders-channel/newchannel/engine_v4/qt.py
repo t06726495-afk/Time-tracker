@@ -10,7 +10,7 @@ def phrases(ws,mx=34):   # what fits on one line, cut where a person would breat
     for i,(w_,_) in enumerate(ws):
         if R[-1] and (n+len(w_)+1>mx or (R[-1] and ws[i-1][0][-1] in '.,!?' and n>=12)): R.append([]); n=0
         R[-1].append(i); n+=len(w_)+1
-    if len(R)>1 and len(R[-1])==1 and sum(len(ws[i][0])+1 for i in R[-2])<mx-6: R[-2]+=R.pop()
+    if len(R)>1 and len(R[-1])==1 and sum(len(ws[i][0])+1 for i in R[-2])<mx-6: x_=R.pop(); R[-1]+=x_
     return R
 
 def case(ws): # sentence case

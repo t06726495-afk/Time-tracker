@@ -89,3 +89,20 @@ Our own version can be: counting something ourselves, a test with a surprise ans
 | Dynasty Documentaries, Nebraska | 523K | old TV look, strong last line |
 
 Nobody outside a channel can prove bought views or an AI voice. Gemini gives different answers on voices when asked twice.
+
+## What is working right now (checked 2027-01-02)
+Views and ages are from YouTube search and channel pages on that day.
+
+| Video | Views | Note |
+|---|---|---|
+| Not For Long, 7 NFL Stars Who Lost Everything Within 5 Years | 1.7M, 4 weeks old | the channel's usual video gets 138K. Closest big video to our first one, but theirs is NFL money and ours is college stars who never made it |
+| GameScript, Johnny Manziel's Heisman season | 669K, 3 weeks old | the channel's usual video gets 1.9K. One college star, one season |
+| NFL Stories, The Dumbest Trade Somehow Outsmarted the Entire NFL | 581K | same idea as our Outsmarted video |
+| FieldFlix, Girls Who Killed NFL Careers | 268K, 3 weeks old | not our style, it blames women for it |
+| Trick Play, How a High School Coach Proved the NFL Played Wrong | 78K | only 9 long videos on the channel. Their usual video gets 828 |
+| Trick Play, 100% Legal on Sunday. Outlawed by the NFL Next Season | 9K | closest match found for Outsmarted. Under the 10K line, check again before posting |
+
+- Falling apart beats winning. Most of the small channel hits are about one person or a few people losing it all.
+- A new channel gets a lot of quiet videos and one or two that take off. Trick Play had about 2 hits in 9. Don't judge the channel on the first video.
+- How the 1.7M video is built (Gemini's watch, not checked by hand): 7 people, about 2 to 2.5 minutes each, one strange true detail per person (a diamond chain of his own face, buying out a plane), a short real voice clip for everyone, and every story ends on where he is today. About 60 percent moving clips.
+- Use on the next script: one strange true detail per person in their first 45 seconds, and a "today he" line at the end of each.

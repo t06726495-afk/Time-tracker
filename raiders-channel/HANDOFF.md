@@ -639,3 +639,15 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - Claims that were wrong: it called real photos of Clarett, Lattimore and Sonia Sotomayor AI-made, called 2025 and 2026 dates future errors, and said one beat plays for 11 minutes (measured: it changes with every story, and there are no drums for Ernie Davis).
 - All three finished videos are now on the new system, each with its own look. Use a new look for the next one.
 - Still waiting on the user: an A or B cover for each, the channel name, an OK to post each video, and the next job (recording the 24 QBs, or writing the perfect game and 0.0 script).
+
+### CHANNEL SETUP AND A THIRD PASS ON THE EDITS (2027-01-02)
+- The user said: not another video yet, give name ideas, do the rest of the setup without a name, watch the edits, make the videos better, and do more research. They also said cover A on all three is okay.
+- **Channel kit:** `newchannel/setup/CHANNEL_SETUP.md`. Seven names with free handles, description, keywords, Instagram bio, settings and a Sunday checklist. The pick is Bad Snap. The profile picture and banner wait for the name.
+- **Outsmarted v3:** same length, same voice, same sound. Real photos went behind words that sat on an empty board, a typing cursor that made Winona's 3 look like 31 is gone, and Paterno's name is off his face.
+- **#1 Pick v3:** same length, same voice, same sound. The empty 1936 to 2015 timeline now runs over real draft photos. The Bears stadium photo no longer says 2023, because a fan in it wears a Caleb Williams jersey (drafted 2024).
+- **Lost Everything v3:** same as v2 except the first caption, which now shows "He's still on his feet!" in the first second.
+- **Caption bug, all three videos:** when a quote's last word was merged into the line before it, the first line vanished. It hit one quote in each video. Fixed in `qt.py` in both engines.
+- Gemini's newest scores. Outsmarted (gemini-3.8-flash): hook 9, story 9, editing 8, graphics 8, sound 9. Lost Everything (a lighter model): hook 9, story 10, editing 8, graphics 7, sound 9. #1 Pick (the lighter model): hook 9, story 8, editing 9, graphics 8, sound 9. Different models score differently, so don't read these as gains over the older scores. The last small fixes in all three came after that look.
+- Research: "What is working right now" in `newchannel/SYSTEM.md`.
+- Chapter times did not move, so the posting packages are still right.
+- Waiting on the user: the channel name, and an OK before each video is posted. Nothing new gets recorded until they say so.

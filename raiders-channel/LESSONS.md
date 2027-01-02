@@ -144,3 +144,9 @@
 - 2027-01-02: Measure a sound complaint before acting on it. Gemini said one beat played for 11 minutes. Loudness, bass and drum hits per section showed it changing every time.
 - 2027-01-02: Use each stock photo in one story only. A viewer notices the same hallway twice.
 - 2027-01-02: A frozen photo of someone mid-sentence, zooming slowly, gets mistaken for AI. Use the moving clip or a photo where the mouth is closed.
+- 2027-01-02: Run `newchannel/watch/slow.py` on a finished video. It finds stretches where the picture barely changes. Outsmarted had 62 seconds of them before its end screen, mostly chalk words on an empty board. Real photos behind the words fixed the worst ones.
+- 2027-01-02: If a photo has to be zoomed past about 2 times to hide something, use another photo. A zoomed Elway looked pasted in.
+- 2027-01-02: The free Gemini models each have their own daily limit. When one says 429, try `gemini-3.1-flash-lite`.
+- 2027-01-02: No typing cursor after a number. "3" plus the cursor reads as "31".
+- 2027-01-02: Read every on-screen quote against its full text, from the first word. A caption bug dropped the first line of one quote in each video, and it passed several looks because the rest of the words were right.
+- 2027-01-02: Look at fans' jerseys before putting a year on a stadium photo.

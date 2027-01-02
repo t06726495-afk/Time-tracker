@@ -125,8 +125,8 @@ t=w(p,'A'); S(t,Ph('youngreich',z=(1.05,1.12),fy=.35,gray=.5,dark=.8),[stamp('FI
 # ============ C: TRAP 2, YOUR COACH IS GONE
 card('c','b6',TrapTitle('c','TRAP 2','YOUR COACH IS GONE','hueoffice'),.28)
 p='c0'; t=s0(p); S(t,Ph('berw',z=(1.03,1.10),gray=1.,dark=.72,fy=.35),[label('THE FIRST NFL DRAFT',LX,520,W_('first'),'c',46),words('1936',420,LX,760,W_('1936')-.05,WHT)],tr='jawout',film=True)
-t=w(p,'And'); S(t,montage([(Dm('berw',z=(1.0,1.08),op=.66),0.),(Dm('elway83',fx=.26,fy=.40,z=(1.45,1.55),op=.66),1.25),(Dm('peydraft',op=.66),2.3)]),[drafts(t+.15,1.9,y=420),tc('80 YEARS OF DRAFTS',170,960,720,W_('years')-.05,WHT),note('ACCORDING TO ONE REPORT',960,870,W_('according'),s=42,ax=.5)],fx=[zcut([t+1.25,t+2.3],.5)])
-t=w(p,'no'); S(t,Dm('peydraft',z=(1.10,1.26),op=.60),[drafts(-9,.1,y=170),tc('QUARTERBACK TAKEN FIRST',150,960,390,W_('took'),WHT),tc('+ COACH FIRED THAT SEASON',150,960,545,W_('fired'),WHT),slam('ZERO TIMES',330,960,790,W_('same')-.03,GC)],fx=[shake([W_('same')],16)])
+t=w(p,'And'); S(t,montage([(Ph('berwcard',z=(1.0,1.08),dark=.4),0.),(Ph('peydraft',dark=.4),1.65)]),[drafts(t+.15,1.9,y=640),tc('80 YEARS OF DRAFTS',170,960,850,W_('years')-.05,WHT),note('ACCORDING TO ONE REPORT',960,985,W_('according'),s=42,ax=.5)],fx=[zcut([t+1.65],.5)])
+t=w(p,'no'); S(t,montage([(Ph('vickdraft',z=(1.04,1.12),dark=.4),0.),(Ph('carrdraft',z=(1.04,1.12),dark=.4),W_('fired')-t-.05),(Ph('goodell',z=(1.04,1.12),dark=.36),W_('same')-t-.03)]),[tc('QUARTERBACK TAKEN FIRST',140,960,710,W_('took'),WHT),tc('+ COACH FIRED THAT SEASON',140,960,840,W_('fired'),WHT),slam('ZERO TIMES',200,960,985,W_('same')-.03,GC)],fx=[shake([W_('same')],16)])
 p='c1'; t=s0(p); S(t,Pan('goffdraft',[(0,.5,.34,1.0),(3,.5,.30,1.08)]),low(W_('jared'),'NO. 1 PICK, 2016','JARED GOFF'),tr='whip')
 FI=lambda t0,x=1480,y=330,s=190:stamp('FIRED',x,y,t0,s,RD,-8)
 t=W_('and'); S(t,Cl('fishfire',cs('remember',t,4.4),1.,z=(1.04,1.08),fx=.55,fy=.35),low(W_('jeff'),'DECEMBER 2016, TELLING HIS PLAYERS','JEFF FISHER')+[FI(W_('fired'),470,330)],fx=[shake([W_('fired')+.1],18)])
@@ -182,7 +182,7 @@ p='d5'; t=s0(p); S(t,Cl('mayfans',2.6,1.,z=(1.05,1.12),fy=.5),[corner(t,.95,w=19
 t=w(p,'The'); S(t,Gold((226,90,50),.34),[token([(t-.5,960,430)],170),lambda F,t,a=t:jaws(F,.34+.03*math.sin((t-a)*5),0,0),slam('PAID EXTRA',300,960,790,W_('paid')-.03,WHT)],fx=[shake([W_('paid')],14)])
 # ============ E: TRAP 4, THE PRICE
 card('e','d5',TrapTitle('e','TRAP 4','THE PRICE','youngdraft'),.20)
-p='e0'; t=s0(p); S(t,Ph('soldier',z=(1.03,1.12),fy=.35,dark=.5),[token([(W_('first')-.1,960,300)],150),forsale(960,400,W_("don't"),s=1.05),label('CHICAGO BEARS, 2023',LX,850,t+.3,'e',46)],tr='jawout',fx=[shake([W_("don't")+.22],14)])
+p='e0'; t=s0(p); S(t,Ph('soldier',z=(1.45,1.53),fy=.10,dark=.5),[token([(W_('first')-.1,960,300)],150),forsale(960,400,W_("don't"),s=1.05),label('THE CHICAGO BEARS',LX,960,t+.3,'e',46)],tr='jawout',fx=[shake([W_("don't")+.22],14)])
 t=w(p,'The'); S(t,Pan('polesnews',[(0,.5,.5,1.0),(1.4,.5,.62,1.06)],vig=.2),[],fx=[zcut([t])],cap=False)
 PC=('CAROLINA',CAR); PB=('CHICAGO',CHI); E5=[('DJ MOORE','STAR RECEIVER'),('PICK 9','2023'),('PICK 61','2023, 2ND ROUND'),('2ND-ROUND PICK','2025'),('1ST-ROUND PICK','2024')]
 p='e1'; t=s0(p); t5=[W_('moore'),W_('ninth')-.05,W_('second-rounder')-.05,W_('second-rounder',1)-.05,W_('first')-.05]; S(t,Dm('soldier',op=.6),[plates(PC,PB,t,y=230),token([(t+.1,1440,560),(W_('sends')+.55,480,560)],170)],tr='whip')

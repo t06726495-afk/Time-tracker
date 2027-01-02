@@ -13,7 +13,7 @@ def phrases(ws,mx=34):   # what fits on one line, cut where a person would breat
     for i,(w_,_) in enumerate(ws):
         if R[-1] and (n+len(w_)+1>mx or (R[-1] and ws[i-1][0][-1] in '.,!?' and n>=12)): R.append([]); n=0
         R[-1].append(i); n+=len(w_)+1
-    if len(R)>1 and len(R[-1])==1 and sum(len(ws[i][0])+1 for i in R[-2])<mx-6: R[-2]+=R.pop()
+    if len(R)>1 and len(R[-1])==1 and sum(len(ws[i][0])+1 for i in R[-2])<mx-6: x_=R.pop(); R[-1]+=x_
     return R
 def quote(k,who,hot=(),sz=118,cy=944,mw=1660,col=None,tail=.10,x=W/2):   # one line at a time, the words land as they are said
     b=BT[k]; ws=b['words']; R=phrases(ws); V_='o' if VID=='o' else 'n'; z0=104 if V_=='o' else 92; t0=b['t']-.06; t1=b['t']+b['d']+tail; c=(255,214,92) if V_=='o' else (206,38,34); h0=640
@@ -28,7 +28,7 @@ def quote(k,who,hot=(),sz=118,cy=944,mw=1660,col=None,tail=.10,x=W/2):   # one l
         if t<t0 or t>t1+.3: return
         a=clamp((t-t0)/.10)*clamp((t1+.3-t)/.15); import look as K; K.LIGHT[0]=0; r=max([j for j,p in enumerate(P) if t>=p[0]-.05] or [0]); ts,z,Q,wd=P[r]
         if V_=='o': cv2.multiply(F,G if a>=1 else (255-(255-G)*a).astype(np.uint8),F,1/255.); blit(F,T(who,40,(206,214,204),'B7',.04),x,cy-104,1,0,a)
-        else: rect(F,x-wd/2-44,cy-72,x+wd/2+44,cy+72,(250,249,244),a); rect(F,x-wd/2-44,cy-72,x-wd/2-34,cy+72,c,a); S=T(who,34,(255,255,255),'B7',.04); rect(F,x-wd/2-44,cy-124,x-wd/2-44+S.shape[1]+8,cy-72,(30,32,40),a); blit(F,S,x-wd/2-40,cy-98,1,0,a,0); K.LIGHT[0]=1
+        else: ac=a*clamp((t-ts+.16)/.08) if r==0 else a; rect(F,x-wd/2-44,cy-72,x+wd/2+44,cy+72,(250,249,244),ac); rect(F,x-wd/2-44,cy-72,x-wd/2-34,cy+72,c,ac); S=T(who,34,(255,255,255),'B7',.04); rect(F,x-wd/2-44,cy-124,x-wd/2-44+S.shape[1]+8,cy-72,(30,32,40),a); blit(F,S,x-wd/2-40,cy-98,1,0,a,0); K.LIGHT[0]=1
         for i,X in Q:
             u=t-ws[i][1]+.05
             if u>=0: blit(F,T(ws[i][0],z,c if ws[i][0].strip('.,!?') in hot else ((240,240,232) if V_=='o' else (30,32,40)),'An',0,0 if V_=='n' else .5),X-pads(z),cy,1,0,clamp(u/.08)*a,0)
