@@ -627,3 +627,15 @@ The user asked "can you make better thumbnails", got six, then pasted a list of 
 - Chapter times and end screen times changed. Both `POST.md` files are up to date.
 - Code: `newchannel/engine_v3/`. Use a new look for the next video, not one of these two.
 - Still waiting on the user: an A or B cover for each, the channel name, an OK to post each video, and the next job (perfect game and 0.0 script, or recording the 24 QBs).
+
+### LOST EVERYTHING RE-EDITED (2027-01-02, version 2 on the new system)
+- The user said yes to re-editing it like the other two. Liam's recordings are the same and no voice credits were used. The old version (v5) is kept in the scratchpad.
+- **Look: the contact sheet.** A light table with a strip of seven film frames. Players are negatives until their turn, and the last two frames stay blank so nothing is given away. Red grease pencil, a film countdown for Perrilloux's three numbers, real photos and clips that fill the screen. No stamps, no calendars, no silhouettes, no cartoon car.
+- **Sound:** a different music feel for each player, piano and strings only for Ernie Davis, and camera, pencil, film and card sounds. None over injury, illness or death.
+- New real footage of the 2002 title game: the interception, Clarett's strip, the winning touchdown and the scoreboard.
+- 11:59 long. Like and subscribe at 8:08 (68%) and at the end. Chapter times changed, `POST.md` is up to date.
+- Code: `newchannel/engine_v4/`.
+- Gemini scores (two looks): hook 9 and 9, graphics 7 and 7, editing 6 and 6, sound 5 and then 4. Real problems it found were fixed: a ten second number screen, two long dark stretches, a small photo, the same hospital hallway twice, loud pencil and shutter sounds, and a silent gap. The last three fixes came after its second look, so they have not been scored.
+- Claims that were wrong: it called real photos of Clarett, Lattimore and Sonia Sotomayor AI-made, called 2025 and 2026 dates future errors, and said one beat plays for 11 minutes (measured: it changes with every story, and there are no drums for Ernie Davis).
+- All three finished videos are now on the new system, each with its own look. Use a new look for the next one.
+- Still waiting on the user: an A or B cover for each, the channel name, an OK to post each video, and the next job (recording the 24 QBs, or writing the perfect game and 0.0 script).

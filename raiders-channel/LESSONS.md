@@ -137,3 +137,10 @@
 - 2027-01-02: Big numbers go beside a face, never on it. Shift the photo so the person stands on one side.
 - 2027-01-02: If a shot is one small card on a bare background, ask whether a real clip could sit behind it.
 - 2027-01-02: A look is more than colors. Change the lettering, the cards, the way titles arrive and the sounds together, or it still feels like the same video.
+- 2027-01-02: Look at the finished pieces at one frame a second, not only one frame per shot. Shots that passed on one frame had five empty seconds before the number arrived.
+- 2027-01-02: If the voice takes three or more seconds to reach the word on the graphic, show a real photo first and cut to the graphic on the word.
+- 2027-01-02: White words on an old black and white photo need a shade at the bottom. A label that reads on grass disappears on a white jersey or sky.
+- 2027-01-02: Crop stadium photos above the big screen. Ours had another game's score and clock on it.
+- 2027-01-02: Measure a sound complaint before acting on it. Gemini said one beat played for 11 minutes. Loudness, bass and drum hits per section showed it changing every time.
+- 2027-01-02: Use each stock photo in one story only. A viewer notices the same hallway twice.
+- 2027-01-02: A frozen photo of someone mid-sentence, zooming slowly, gets mistaken for AI. Use the moving clip or a photo where the mouth is closed.
